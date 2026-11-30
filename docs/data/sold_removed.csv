@@ -1,4 +1,11 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-11-30 15:27,Century Communities,606 Landry Lane,Overland Grove,Forney,484900,509900,-25000,42,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/forney/overland-grove/estates-series---70-/lots/2n54-606-landry-lane
+2026-11-30 15:27,Coventry Homes,904 Bluestem Trail,Dominion of Pleasant Valley 60,Wylie,649990,724990,-75000,42,3,https://www.coventryhomes.com/new-homes/tx/wylie/dominion-of-pleasant-valley-60/claude/904-bluestem-trail/
+2026-11-30 15:27,Meritage Homes,2128 Santa Anita Street,,Seagoville,358674,376174,-17500,42,2,https://www.meritagehomes.com/state/tx/dallasft-worth/2128-santa-anita-street
+2026-11-30 15:27,Meritage Homes,13220 Piney Woods Drive,,Rowlett,346924,346924,0,16,0,https://www.meritagehomes.com/state/tx/dallasft-worth/13220-piney-woods-drive
+2026-11-30 15:27,M/I Homes,7025 Paintbrush Lane,Lane Ranch,Sanger,335990,343990,-8000,42,3,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/sanger/lane-ranch/herrera-plan/7025-paintbrush-lane
+2026-11-30 15:27,M/I Homes,7016 Winecup Lane,Lane Ranch,Sanger,361990,367990,-6000,42,3,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/sanger/lane-ranch/livingston-plan/7016-winecup-lane
+2026-11-30 15:27,M/I Homes,110 Rockwood Lane,The Preserve,Justin,345990,354990,-9000,42,2,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/justin/the-preserve/shipton-plan/110-rockwood-lane
 2026-11-30 06:06,Highland Homes,1816 Acoma Way,Furst Ranch,,848000,849000,-1000,42,1,https://www.highlandhomes.com/dfw/bartonville/furst-ranch/1003-024
 2026-11-30 02:15,Highland Homes,2713 Santa Monica Mews,The Parks at Wilson Creek,Celina,450000,499000,-49000,42,1,https://www.highlandhomes.com/dfw/celina/the-parks-at-wilson-creek/829-072
 2026-11-30 02:15,Meritage Homes,903 Angel Street,,Josephine,225311,235311,-10000,42,2,https://www.meritagehomes.com/state/tx/dallasft-worth/903-angel-street
@@ -340,7 +347,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-18 15:37,Riverside Homebuilders,10000 Birchpoint Drive,,Fort Worth,434900,434900,0,30,0,https://www.riversidehomebuilders.com/quick-move-in/10000-birchpoint-drive/
 2026-11-18 15:37,Riverside Homebuilders,1237 Frio Drive,,Springtown,329900,339900,-10000,30,2,https://www.riversidehomebuilders.com/quick-move-in/1237-frio-drive/
 2026-11-18 15:37,Riverside Homebuilders,3512 Helena Street,,Gainesville,319900,319900,0,30,0,https://www.riversidehomebuilders.com/quick-move-in/3512-helena-street/
-2026-11-18 15:37,Riverside Homebuilders,820 Elmstead Drive,,Fort Worth,359900,376900,-17000,30,3,https://www.riversidehomebuilders.com/quick-move-in/820-elmstead-drive/
 2026-11-18 15:37,D.R. Horton,901 Crossvine Dr,Waterbend,Euless,450240,470240,-20000,30,1,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/901-crossvine-dr
 2026-11-18 15:37,D.R. Horton,1620 Denim Street,Hickory Grove,Denton,286990,286990,0,30,0,https://www.drhorton.com/texas/fort-worth/denton/hickory-grove/qmis/1620-denim-street
 2026-11-18 15:37,D.R. Horton,2418 Starlight Street,The Preserve at Forum,Grand Prairie,469000,469000,0,30,0,https://www.drhorton.com/texas/fort-worth/grand-prairie/the-preserve-at-forum/qmis/2418-starlight-st
@@ -391,7 +397,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-17 16:20,D.R. Horton,3617 Bedrock Way,Silverado,Aubrey,393990,388990,5000,29,0,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/3617-bedrock-way
 2026-11-17 16:20,D.R. Horton,9512 Bently Blvd,Silverado,Aubrey,374145,399145,-25000,29,1,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/9512-bently-blvd
 2026-11-17 16:20,D.R. Horton,2009 Whispering Ln,Windchime,Celina,307985,316990,-9005,29,0,https://www.drhorton.com/texas/dallas/celina/windchime/qmis/2009-whispering-ln
-2026-11-17 16:20,D.R. Horton,2028 Whispering Ln,Windchime,Celina,313990,328990,-15000,29,0,https://www.drhorton.com/texas/dallas/celina/windchime/qmis/2028-whispering-ln
 2026-11-17 16:20,D.R. Horton,1939 Serene Springs Rd,Windchime,Celina,346990,341990,5000,29,0,https://www.drhorton.com/texas/dallas/celina/windchime/qmis/1939-serene-springs-rd
 2026-11-17 16:20,D.R. Horton,1717 Patricia Dr,Morning Ridge,Princeton,386490,381490,5000,29,0,https://www.drhorton.com/texas/dallas/princeton/morning-ridge/qmis/1717-patricia-dr
 2026-11-17 16:20,D.R. Horton,1227 Dry Brook Way,Winchester Crossing,Princeton,332490,327490,5000,29,0,https://www.drhorton.com/texas/dallas/princeton/winchester-crossing/qmis/1227-dry-brook-way
@@ -613,7 +618,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-10 16:32,M/I Homes,201 Ogden Drive,Laprelle,Haslet,509990,519990,-10000,22,1,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/fort-worth/laprelle/addison-plan/201-ogden-drive
 2026-11-10 07:11,D.R. Horton,624 Edge Hill Lane,Riverfield,Josephine,274490,279490,-5000,22,1,https://www.drhorton.com/texas/dallas/josephine/riverfield/qmis/624-edge-hill-lane
 2026-11-10 07:11,D.R. Horton,406 American Elm Drive,Waverly Estates,Josephine,270490,275490,-5000,22,1,https://www.drhorton.com/texas/dallas/josephine/waverly-estates/qmis/406-american-elm-drive
-2026-11-10 07:11,D.R. Horton,4836 Silver Strike Rd,Silverado,Aubrey,330990,325990,5000,22,0,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/4836-silver-strike-rd
 2026-11-10 07:11,D.R. Horton,10769 Black Onyx Drive,Rock Creek West,Fort Worth,330765,329990,775,22,0,https://www.drhorton.com/texas/fort-worth/fort-worth/rock-creek-west/qmis/10769-black-onyx-drive
 2026-11-10 07:11,D.R. Horton,208 Rita Dr,Morning Ridge,Princeton,408490,403490,5000,22,0,https://www.drhorton.com/texas/dallas/princeton/morning-ridge/qmis/208-rita-dr
 2026-11-10 07:11,D.R. Horton,1224 Wolfcity Dr,Winchester Crossing,Princeton,320490,315490,5000,22,0,https://www.drhorton.com/texas/dallas/princeton/winchester-crossing/qmis/1224-wolfcity-dr
@@ -1083,7 +1087,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-27 07:02,D.R. Horton,2101 Chloe Ln,Woods at Lindsey Place,Anna,329990,329990,0,8,0,https://www.drhorton.com/texas/dallas/anna/woods-at-lindsey-place/qmis/2101-chloe-ln
 2026-10-27 07:02,D.R. Horton,3289 Grayton Street,Lakeview Pointe,Grand Prairie,492740,492740,0,8,0,https://www.drhorton.com/texas/fort-worth/grand-prairie/lakeview-pointe/qmis/3289-grayton-street
 2026-10-27 07:02,D.R. Horton,1409 Tin Roof Road,Hickory Grove,Denton,314990,314990,0,8,0,https://www.drhorton.com/texas/fort-worth/denton/hickory-grove/qmis/1409-tin-roof-road
-2026-10-27 02:29,First Texas Homes,416 Sequoia Ln,,Denton,534895,534895,0,8,0,https://www.firsttexashomes.com/community/denton/18639/parkside/5000102/416-sequoia-ln-denton-tx-76210/
 2026-10-27 02:29,Perry Homes,10001 Sagehawk Drive,Landmark 60,Denton,804900,804900,0,8,0,https://www.perryhomes.com/new-homes/texas/dallas/landmark/landmark-60/10001-sagehawk-drive
 2026-10-27 02:29,Perry Homes,2129 Grand Avenue,Terraces 62,Rockwall,785900,785900,0,8,0,https://www.perryhomes.com/new-homes/texas/dallas/terraces/terraces-62/2129-grand-avenue
 2026-10-27 02:29,Perry Homes,1832 Forest Park Court,The Parks at Wilson Creek 60,Celina,799900,799900,0,8,0,https://www.perryhomes.com/new-homes/texas/dallas/the-parks-at-wilson-creek/the-parks-at-wilson-creek-60/1832-forest-park-court
@@ -1215,7 +1218,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-25 07:04,Bloomfield Homes,151 Memory Lane,Sunrise at Garden Valley,Waxahachie,650254,650254,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/waxahachie/sunrise-at-garden-valley/lily-iv/151-memory-lane/
 2026-10-25 07:04,Bloomfield Homes,199 Memory Lane,Sunrise at Garden Valley,Waxahachie,529265,529265,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/waxahachie/sunrise-at-garden-valley/hawthorne-ii/199-memory-lane/
 2026-10-25 07:04,Bloomfield Homes,556 Holiday Avenue,The Retreat at North Grove 70 75,Waxahachie,570000,570000,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/waxahachie/the-retreat-at-north-grove-70-75/spring-cress-ii/556-holiday-avenue/
-2026-10-25 05:58,Coventry Homes,1701 Amber Gate Drive,Meadow Vista,Anna,374990,384990,-10000,6,1,https://www.coventryhomes.com/new-homes/tx/anna/meadow-vista/celina/1701-amber-gate-drive/
 2026-10-24 19:32,Highland Homes,2013 Reedgrass Court,Furst Ranch,,998999,998999,0,5,0,https://www.highlandhomes.com/dfw/bartonville/furst-ranch/1003-004
 2026-10-24 16:54,K. Hovnanian Homes,5639 Taylor Trail,,Arlington,625000,625000,0,5,0,
 2026-10-24 07:52,Coventry Homes,3404 Blainville Drive,Painted Tree 60,McKinney,897819,897819,0,5,0,https://www.coventryhomes.com/new-homes/tx/mckinney/painted-tree-60/bandera/3404-blainville-drive/
