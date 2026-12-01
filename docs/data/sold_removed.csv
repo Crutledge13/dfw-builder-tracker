@@ -1,4 +1,9 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-11-30 20:57,D.R. Horton,6207 Silver Maple Way,Arbor Trails,Princeton,211990,211990,0,43,0,https://www.drhorton.com/texas/dallas/princeton/arbor-trails/qmis/6207-silver-maple-way
+2026-11-30 20:57,D.R. Horton,6215 Silver Maple Way,Arbor Trails,Princeton,198490,198490,0,43,0,https://www.drhorton.com/texas/dallas/princeton/arbor-trails/qmis/6215-silver-maple-way
+2026-11-30 20:57,Coventry Homes,711 Meadow Holly Drive,Dominion of Pleasant Valley 50,Wylie,569990,599990,-30000,41,4,https://www.coventryhomes.com/new-homes/tx/wylie/dominion-of-pleasant-valley-50/farnsworth/711-meadow-holly-drive/
+2026-11-30 20:57,Meritage Homes,2708 Teton Street,,Corinth,340000,356000,-16000,43,1,https://www.meritagehomes.com/state/tx/dallasft-worth/2708-teton-street
+2026-11-30 20:57,Meritage Homes,3403 Richmond Dr.,,Farmersville,297490,299990,-2500,43,1,https://www.meritagehomes.com/state/tx/dallasft-worth/3403-richmond-dr
 2026-11-30 15:27,Century Communities,606 Landry Lane,Overland Grove,Forney,484900,509900,-25000,42,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/forney/overland-grove/estates-series---70-/lots/2n54-606-landry-lane
 2026-11-30 15:27,Coventry Homes,904 Bluestem Trail,Dominion of Pleasant Valley 60,Wylie,649990,724990,-75000,42,3,https://www.coventryhomes.com/new-homes/tx/wylie/dominion-of-pleasant-valley-60/claude/904-bluestem-trail/
 2026-11-30 15:27,Meritage Homes,2128 Santa Anita Street,,Seagoville,358674,376174,-17500,42,2,https://www.meritagehomes.com/state/tx/dallasft-worth/2128-santa-anita-street
@@ -111,7 +116,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-25 11:31,Meritage Homes,13216 Piney Woods Drive,,Rowlett,399990,399990,0,11,0,https://www.meritagehomes.com/state/tx/dallasft-worth/13216-piney-woods-drive
 2026-11-25 11:31,M/I Homes,125 East Haymaker Road,Marilee,Celina,419990,421990,-2000,37,1,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/celina/marilee/arlington-plan/125-east-haymaker-road
 2026-11-25 06:50,D.R. Horton,176 Mojave Road,Springhill South,Boyd,239945,254990,-15045,37,1,https://www.drhorton.com/texas/fort-worth/boyd/springhill-south/qmis/176-mojave-road
-2026-11-25 06:50,D.R. Horton,204 Windmill Drive,Bluestem,Rhome,349785,394990,-45205,37,2,https://www.drhorton.com/texas/fort-worth/rhome/bluestem/qmis/204-windmill-drive
 2026-11-25 04:30,Riverside Homebuilders,3951 Southern Oaks Drive,,Royse City,549990,566900,-16910,37,1,https://www.riversidehomebuilders.com/quick-move-in/3951-southern-oaks-drive
 2026-11-25 04:30,Riverside Homebuilders,512 Mitchell Blvd,,Weatherford,514483,514483,0,37,0,https://www.riversidehomebuilders.com/quick-move-in/512-mitchell-blvd
 2026-11-25 04:30,KB Home,2720 Goldfinch Dr.,Eagle Creek,Denton,358899,359999,-1100,37,2,
@@ -155,7 +159,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-24 10:27,D.R. Horton,4589 Bonney Avenue,Cartwright Mays,Crandall,194490,199490,-5000,36,1,https://www.drhorton.com/texas/dallas/crandall/cartwright-mays/qmis/4589-bonney-avenue
 2026-11-24 10:27,D.R. Horton,4597 Bonney Avenue,Cartwright Mays,Crandall,214990,219990,-5000,36,1,https://www.drhorton.com/texas/dallas/crandall/cartwright-mays/qmis/4597-bonney-avenue
 2026-11-24 10:27,D.R. Horton,9524 Bently Blvd,Silverado,Aubrey,402990,427990,-25000,36,1,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/9524-bently-blvd
-2026-11-24 10:27,D.R. Horton,10625 Diamond Mine Drive,Rock Creek West,Fort Worth,292990,307990,-15000,36,1,https://www.drhorton.com/texas/fort-worth/fort-worth/rock-creek-west/qmis/10625-diamond-mine-drive
 2026-11-24 10:27,D.R. Horton,729 Hart Leaf Lane,Elevon,Lavon,320990,320990,0,20,0,https://www.drhorton.com/texas/dallas/lavon/elevon/qmis/729-hart-leaf-lane
 2026-11-24 10:27,D.R. Horton,4832 Silver Vein Ave,Silverado,Aubrey,325990,325990,0,20,0,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/4832-silver-vein-ave
 2026-11-24 10:27,D.R. Horton,4149 Woodhill Bend Drive,Sunnycreek,Crowley,303990,303990,0,19,0,https://www.drhorton.com/texas/fort-worth/crowley/sunnycreek/qmis/4149-woodhill-bend-drive
@@ -921,7 +924,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-31 13:20,Trophy Signature Homes,1943 Paddock Lane,Stonehaven,Seagoville,354990,354990,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/1943-paddock-lane
 2026-10-31 13:20,Trophy Signature Homes,4208 Zoe Lane,Lakehaven,Farmersville,324990,324990,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/farmersville/lakehaven/4208-zoe-lane
 2026-10-31 13:20,Trophy Signature Homes,10656 Dillon Street,Cibolo Hills West,Fort Worth,315990,315990,0,8,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/fort-worth/cibolo-hills-west/10656-dillon-street
-2026-10-31 10:43,D.R. Horton,10613 Diamond Mine Drive,Rock Creek West,Fort Worth,309990,309990,0,12,0,https://www.drhorton.com/texas/fort-worth/fort-worth/rock-creek-west/qmis/10613-diamond-mine-drive
 2026-10-31 10:43,D.R. Horton,10805 Bloodstone Drive,Rock Creek West,Fort Worth,319990,319990,0,12,0,https://www.drhorton.com/texas/fort-worth/fort-worth/rock-creek-west/qmis/10805-bloodstone-drive
 2026-10-31 10:43,Bloomfield Homes,3904 Menard Street,Painted Tree Woodland District 50,McKinney,645000,645000,0,12,0,https://www.bloomfieldhomes.com/new-homes/tx/mckinney/painted-tree-woodland-district-50/violet-iv/3904-menard-street-1/
 2026-10-31 10:43,Bloomfield Homes,561 Red Maple Road,The Retreat at North Grove 60,Waxahachie,435000,435000,0,12,0,https://www.bloomfieldhomes.com/new-homes/tx/waxahachie/the-retreat-at-north-grove-60/jasmine/561-red-maple-road/
