@@ -1,4 +1,13 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-01 15:51,First Texas Homes,2501 Parkway Ave,,Melissa,629950,754724,-124774,43,1,https://www.firsttexashomes.com/community/melissa/16555/brookfield/5000108/2501-parkway-ave-melissa-tx-75454/
+2026-12-01 15:51,First Texas Homes,1115 Willow Lake Drive,,DeSoto,669950,669950,0,43,0,https://www.firsttexashomes.com/community/desoto/16537/hidden-lakes-estates/1737216/1115-willow-lake-drive-desoto-tx-75115/
+2026-12-01 15:51,Century Communities,1545 Sugarberry Lane,Lone Oak 50s,Alvarado,324900,332900,-8000,43,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/alvarado/lone-oak/lone-oak-50s/lots/1a20--
+2026-12-01 15:51,Coventry Homes,1909 Venture Drive,Pecan Square 40,Northlake,474990,474990,0,43,0,https://www.coventryhomes.com/new-homes/tx/northlake/pecan-square-40/karnes/1909-venture-drive/
+2026-12-01 15:51,Coventry Homes,1733 Monarch Haven Way,Chaparral Park 60,Oak Point,574990,596840,-21850,43,1,https://www.coventryhomes.com/new-homes/tx/oak-point/chaparral-park-60/eagle-mountain/1733-monarch-haven-way/
+2026-12-01 15:51,D.R. Horton,2208 Chloe Ln,Woods at Lindsey Place,Anna,288990,283990,5000,43,0,https://www.drhorton.com/texas/dallas/anna/woods-at-lindsey-place/qmis/2208-chloe-ln
+2026-12-01 15:51,D.R. Horton,3320 Hilltop Dr,Sweetwater Springs,Sherman,232490,232490,0,43,0,https://www.drhorton.com/texas/dallas/sherman/sweetwater-springs/qmis/3320-hilltop-dr
+2026-12-01 15:51,D.R. Horton,2046 Pinehurst Pond Road,Walden Pond West,Forney,214990,219990,-5000,13,1,https://www.drhorton.com/texas/dallas/dallas/walden-pond-west/qmis/2046-pinehurst-pond-road
+2026-12-01 15:51,David Weekley Homes,2224 Rolling Oaks Drive,Walsh Cottage,Fort Worth,444558,462558,-18000,42,2,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/fort-worth/walsh-cottage/18960149
 2026-12-01 04:53,Highland Homes,3016 Ryegrass Lane,Pecan Square,Northlake,640180,640180,0,36,0,https://www.highlandhomes.com/dfw/northlake/pecan-square/815-155
 2026-12-01 04:53,Beazer Homes,8625 Acorn Avenue,Treeline,Justin,409990,423688,-13698,27,1,https://www.beazer.com/dallas-TX/justin/treeline/conroe/2216
 2026-12-01 04:53,David Weekley Homes,3739 Bermuda Grass Way,Goodland Classic Series,Prairie Ridge,516990,589990,-73000,41,2,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/grand-prairie/goodland-classic-series/19960023
@@ -346,7 +355,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-19 12:02,Bloomfield Homes,1229 Summer Grove Drive,Villages of Walnut Grove,Midlothian,529000,539000,-10000,31,1,https://www.bloomfieldhomes.com/new-homes/tx/midlothian/villages-of-walnut-grove/daffodil/1229-summer-grove-drive/
 2026-11-19 12:02,Bloomfield Homes,14457 Mietner Street,Creekview Meadows,Pilot Point,509000,514000,-5000,31,1,https://www.bloomfieldhomes.com/new-homes/tx/pilot-point/creekview-meadows/rose-ii/14457-mietner-street/
 2026-11-19 12:02,Bloomfield Homes,1252 Amberwood Lane,The Oaks,Red Oak,448000,455000,-7000,31,1,https://www.bloomfieldhomes.com/new-homes/tx/red-oak/the-oaks/jasmine/1252-amberwood-lane/
-2026-11-19 12:02,Bloomfield Homes,537 Red Maple Road,The Retreat at North Grove 60,Waxahachie,415000,415000,0,10,0,https://www.bloomfieldhomes.com/new-homes/tx/waxahachie/the-retreat-at-north-grove-60/cypress/537-red-maple-road/
 2026-11-19 12:02,Meritage Homes,1200 Morrell Drive,,McKinney,412116,417116,-5000,31,1,https://www.meritagehomes.com/state/tx/dallasft-worth/1200-morrell-drive
 2026-11-19 12:02,Meritage Homes,2222 Currents Road,,Princeton,349987,353987,-4000,31,1,https://www.meritagehomes.com/state/tx/dallasft-worth/2222-currents-road
 2026-11-19 06:10,Perry Homes,233 Woodoat Road,Myrtle Creek 60,Waxahachie,604900,594900,10000,31,0,https://www.perryhomes.com/new-homes/texas/dallas/myrtle-creek/myrtle-creek-60/233-woodoat-road
@@ -1130,6 +1138,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-26 14:17,D.R. Horton,17137 Manzanilla Drive,Wildflower Ranch,Justin,399990,399990,0,7,0,https://www.drhorton.com/texas/fort-worth/justin/wildflower-ranch/qmis/17137-manzanilla-drive
 2026-10-26 14:17,David Weekley Homes,7546 Epiphany Way,Goodland Garden Series,Prairie Ridge,449990,489512,-39522,6,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/grand-prairie/goodland-garden-series/19970005
 2026-10-26 09:29,Coventry Homes,1716 Autumn Sage Drive,Furst Ranch,Flower Mound,672990,672990,0,7,0,https://www.coventryhomes.com/new-homes/tx/flower-mound/furst-ranch/easton/1716-autumn-sage-drive/
+2026-10-26 09:29,Coventry Homes,1733 Monarch Haven Way,Chaparral Park 60,Oak Point,589990,596840,-6850,6,1,https://www.coventryhomes.com/new-homes/tx/oak-point/chaparral-park-60/eagle-mountain/1733-monarch-haven-way/
 2026-10-26 09:29,D.R. Horton,1044 Foxburg Drive,Rosewood at Beltmill,Fort Worth,363685,363685,0,7,0,https://www.drhorton.com/texas/fort-worth/fort-worth/rosewood-at-beltmill/qmis/1044-foxburg-drive
 2026-10-26 04:54,Meritage Homes,3602 Deer Drive,,Princeton,333490,333490,0,7,0,https://www.meritagehomes.com/state/tx/dallasft-worth/3602-deer-drive
 2026-10-26 04:54,Perry Homes,2636 Brooklyn Street,Meraki 45,Forney,519900,514900,5000,7,0,https://www.perryhomes.com/new-homes/texas/dallas/meraki/meraki-45/2636-brooklyn-street
