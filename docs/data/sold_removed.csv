@@ -1,4 +1,35 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-01 18:24,HistoryMaker Homes,6924 Freight Train Lane,Rocky Creek Crossing,Crowley,394900,399990,-5090,43,1,https://www.historymaker.com/new-homes/dallas-fort-worth/fort-worth/rocky-creek-crossing/6924-freight-train-lane
+2026-12-01 18:24,Coventry Homes,1904 Amber Gate Drive,Meadow Vista,Anna,424990,424990,0,43,0,https://www.coventryhomes.com/new-homes/tx/anna/meadow-vista/somerset/1904-amber-gate-drive/
+2026-12-01 18:24,Coventry Homes,2904 Maretic Street,South Pointe 65,Mansfield,770810,770810,0,43,0,https://www.coventryhomes.com/new-homes/tx/mansfield/south-pointe-65/lockhart-ii/2904-maretic-street/
+2026-12-01 18:24,Beazer Homes,2300 Briarbrook Drive,Stark Farms,Denton,389990,399990,-10000,43,1,https://www.beazer.com/dallas-TX/denton/stark-farms/berkshire/0415
+2026-12-01 18:24,Beazer Homes,8716 Treeline Parkway,Treeline,Justin,399990,414276,-14286,43,2,https://www.beazer.com/dallas-TX/justin/treeline/brazos/2321
+2026-12-01 18:24,D.R. Horton,436 Sunday Silence Way,Saratoga,Granbury,326990,326990,0,43,0,https://www.drhorton.com/texas/fort-worth/granbury/saratoga/qmis/436-sunday-silence-way
+2026-12-01 18:24,D.R. Horton,15036 Korob Drive,Morningstar,Aledo,359990,359990,0,43,0,https://www.drhorton.com/texas/fort-worth/aledo/morningstar/qmis/15036-korob-drive
+2026-12-01 18:24,D.R. Horton,1207 Bristlecone Drive,Waverly Estates,Josephine,274990,279990,-5000,43,1,https://www.drhorton.com/texas/dallas/josephine/waverly-estates/qmis/1207-bristlecone-drive
+2026-12-01 18:24,D.R. Horton,1212 Breezy Oak Drive,Waverly Estates,Josephine,274990,279990,-5000,43,1,https://www.drhorton.com/texas/dallas/josephine/waverly-estates/qmis/1212-breezy-oak-drive
+2026-12-01 18:24,D.R. Horton,136 Tributary Lane,Dry Creek,Bridgeport,264990,278990,-14000,43,1,https://www.drhorton.com/texas/fort-worth/bridgeport/dry-creek/qmis/136-tributary-lane
+2026-12-01 18:24,D.R. Horton,215 Desert Willow Way,Wildwood,Royse City,242949,242950,-1,43,1,https://www.drhorton.com/texas/dallas/royse-city/wildwood/qmis/215-desert-willow-way
+2026-12-01 18:24,D.R. Horton,8421 Bluebonnet Bend Road,Rosewood at Beltmill,Fort Worth,299985,329990,-30005,43,1,https://www.drhorton.com/texas/fort-worth/fort-worth/rosewood-at-beltmill/qmis/8421-bluebonnet-bend-road
+2026-12-01 18:24,D.R. Horton,1069 Burnt Ranch Lane,Rosewood at Beltmill,Fort Worth,349990,369990,-20000,43,1,https://www.drhorton.com/texas/fort-worth/fort-worth/rosewood-at-beltmill/qmis/1069-burnt-ranch-lane
+2026-12-01 18:24,D.R. Horton,8401 Bluebonnet Bend Road,Rosewood at Beltmill,Fort Worth,359990,379990,-20000,43,1,https://www.drhorton.com/texas/fort-worth/fort-worth/rosewood-at-beltmill/qmis/8401-bluebonnet-bend-road
+2026-12-01 18:24,D.R. Horton,736 Archer Street,Hadley Farms,Godley,317990,317990,0,43,0,https://www.drhorton.com/texas/fort-worth/godley/hadley-farms/qmis/736-archer-street
+2026-12-01 18:24,D.R. Horton,1508 North Carolina Avenue,Boardwalk,Lancaster,349990,349990,0,43,0,https://www.drhorton.com/texas/dallas/lancaster/boardwalk/qmis/1508-north-carolina-avenue
+2026-12-01 18:24,D.R. Horton,7733 Royal Fern Drive,Monarch at the Meadows,Denton,301990,301990,0,42,0,https://www.drhorton.com/texas/fort-worth/denton/monarch-at-the-meadows/qmis/7733-royal-fern-drive
+2026-12-01 18:24,D.R. Horton,1008 Rountree Ct,Chalk Hill,Celina,392990,392990,0,27,0,https://www.drhorton.com/texas/dallas/celina/chalk-hill/qmis/1008-rountree-ct
+2026-12-01 18:24,D.R. Horton,4216 Sunny Branch Lane,Sunnycreek,Crowley,316990,316990,0,25,0,https://www.drhorton.com/texas/fort-worth/crowley/sunnycreek/qmis/4216-sunny-branch-lane
+2026-12-01 18:24,D.R. Horton,1617 Somerville Dr,Creekside Ranch,Rowlett,298990,298990,0,21,0,https://www.drhorton.com/texas/dallas/blue-ridge/creekside-ranch/qmis/1617-somerville-dr
+2026-12-01 18:24,D.R. Horton,3207 Catamount Dr,Sweetwater Springs,Sherman,260490,285490,-25000,15,1,https://www.drhorton.com/texas/dallas/sherman/sweetwater-springs/qmis/3207-catamount-dr
+2026-12-01 18:24,D.R. Horton,1201 Vista Park Drive,Vista Park,Decatur,320765,320765,0,15,0,https://www.drhorton.com/texas/fort-worth/decatur/vista-park/qmis/1201-vista-park-drive
+2026-12-01 18:24,D.R. Horton,4951 Simmental Drive,Eden Ranch,Arlington,555775,555775,0,10,0,https://www.drhorton.com/texas/fort-worth/arlington/eden-ranch/qmis/4951-simmental-drive
+2026-12-01 18:24,D.R. Horton,2622 Ocean View Drive,Wildcat Ranch,Crandall,261740,261740,0,7,0,https://www.drhorton.com/texas/dallas/crandall/wildcat-ranch/qmis/2622-ocean-view-drive
+2026-12-01 18:24,David Weekley Homes,1205 Roundup Way,Retreat at Harvest Gardens,Argyle,608000,608000,0,42,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/argyle/retreat-at-harvest-gardens/19320002
+2026-12-01 18:24,David Weekley Homes,152 Rock Rose Drive,Myrtle Creek,Waxahachie,537218,536990,228,42,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/waxahachie/myrtle-creek/19830009
+2026-12-01 18:24,David Weekley Homes,4707 Prairie Crest Lane,Elements at Viridian Garden Series,Arlington,497990,497990,0,42,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/arlington/elements-at-viridian-garden-series/19420191
+2026-12-01 18:24,David Weekley Homes,7852 Pondview Lane,Tavolo Park 50,Fort Worth,492343,509762,-17419,42,2,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/fort-worth/tavolo-park-50/19000193
+2026-12-01 18:24,David Weekley Homes,1510 Roundup Way,Retreat at Harvest Gardens,Argyle,429000,459000,-30000,42,2,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/argyle/retreat-at-harvest-gardens/19320060
+2026-12-01 18:24,David Weekley Homes,1019 Harmony Trail,Retreat at Harvest Gardens,Argyle,419000,449000,-30000,42,2,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/argyle/retreat-at-harvest-gardens/19320042
+2026-12-01 18:24,David Weekley Homes,3599 Redbud Flower Trail,Goodland Manor Series,Grand Prairie,589990,644990,-55000,42,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/grand-prairie/goodland-manor-series/19950043
 2026-12-01 15:51,First Texas Homes,2501 Parkway Ave,,Melissa,629950,754724,-124774,43,1,https://www.firsttexashomes.com/community/melissa/16555/brookfield/5000108/2501-parkway-ave-melissa-tx-75454/
 2026-12-01 15:51,First Texas Homes,1115 Willow Lake Drive,,DeSoto,669950,669950,0,43,0,https://www.firsttexashomes.com/community/desoto/16537/hidden-lakes-estates/1737216/1115-willow-lake-drive-desoto-tx-75115/
 2026-12-01 15:51,Century Communities,1545 Sugarberry Lane,Lone Oak 50s,Alvarado,324900,332900,-8000,43,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/alvarado/lone-oak/lone-oak-50s/lots/1a20--
@@ -92,7 +123,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-26 09:11,D.R. Horton,10397 Sarasota Street,Lakeview Pointe,Grand Prairie,457490,457490,0,38,0,https://www.drhorton.com/texas/fort-worth/grand-prairie/lakeview-pointe/qmis/10397-sarasota-street
 2026-11-26 09:11,D.R. Horton,10445 Palmetto Street,Lakeview Pointe,Grand Prairie,484390,484390,0,38,0,https://www.drhorton.com/texas/fort-worth/grand-prairie/lakeview-pointe/qmis/10445-palmetto-street
 2026-11-26 09:11,D.R. Horton,3666 Saguaro Dr,The Preserve at Forum,Grand Prairie,498990,498990,0,38,0,https://www.drhorton.com/texas/fort-worth/grand-prairie/the-preserve-at-forum/qmis/3666-saguaro-dr
-2026-11-26 09:11,D.R. Horton,1017 Hollyn Drive,Vista Park,Decatur,333765,346990,-13225,26,1,https://www.drhorton.com/texas/fort-worth/decatur/vista-park/qmis/1017-hollyn-drive
 2026-11-26 07:11,Bloomfield Homes,4433 Misty Shadows Drive,Hulen Trails Classic 50,Fort Worth,419166,434990,-15824,38,1,https://www.bloomfieldhomes.com/new-homes/tx/fort-worth/hulen-trails-classic-50/hawthorne/4433-misty-shadows-drive/
 2026-11-26 07:11,Bloomfield Homes,188 Ponce De Leon Road,El Dorado,Granbury,570000,559000,11000,38,0,https://www.bloomfieldhomes.com/new-homes/tx/granbury/el-dorado/magnolia-ii-1/188-ponce-de-leon-road/
 2026-11-26 07:11,Bloomfield Homes,840 Blue Fescue Road,Wildflower Ranch 60 65,Justin,584749,591749,-7000,38,1,https://www.bloomfieldhomes.com/new-homes/tx/justin/wildflower-ranch-60-65/rose-ii/840-blue-fescue-road/
@@ -815,6 +845,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-03 13:43,D.R. Horton,2220 Chloe Ln,Woods at Lindsey Place,Anna,331990,331990,0,15,0,https://www.drhorton.com/texas/dallas/anna/woods-at-lindsey-place/qmis/2220-chloe-ln
 2026-11-03 13:43,D.R. Horton,462 Sweet Spring Drive,Elevon,Lavon,242140,252140,-10000,15,1,https://www.drhorton.com/texas/dallas/lavon/elevon/qmis/462-sweet-spring-drive
 2026-11-03 13:43,D.R. Horton,212 Whispering Pine Drive,Wildwood,Royse City,243490,253490,-10000,15,1,https://www.drhorton.com/texas/dallas/royse-city/wildwood/qmis/212-whispering-pine-drive
+2026-11-03 13:43,D.R. Horton,215 Desert Willow Way,Wildwood,Royse City,232950,242950,-10000,15,1,https://www.drhorton.com/texas/dallas/royse-city/wildwood/qmis/215-desert-willow-way
 2026-11-03 13:43,M/I Homes,122 Hudson Lane,The Preserve,Justin,434990,439990,-5000,15,1,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/justin/the-preserve/arlington-plan/122-hudson-lane
 2026-11-03 13:43,M/I Homes,1712 Deciduous Drive,Sanderos,Fort Worth,389990,392990,-3000,15,1,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/fort-worth/sanderos/moscoso-plan/1712-deciduous-drive
 2026-11-03 13:43,M/I Homes,5337 Hybern Avenue,Lily Creek at Sutton Fields,Aubrey,499990,499990,0,15,0,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/celina/lily-creek-at-sutton-fields/balcones-plan/5337-hybern-avenue
