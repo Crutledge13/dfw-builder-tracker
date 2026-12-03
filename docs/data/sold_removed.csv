@@ -1,4 +1,9 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-03 15:50,Highland Homes,3776 Jane Street,Goodland,Venus,515000,540000,-25000,45,1,https://www.highlandhomes.com/dfw/venus/goodland/8002-032
+2026-12-03 15:50,D.R. Horton,3284 Pier View Street,Lakeview Pointe,Grand Prairie,399990,409990,-10000,45,1,https://www.drhorton.com/texas/fort-worth/grand-prairie/lakeview-pointe/qmis/3284-pier-view-street
+2026-12-03 15:50,D.R. Horton,113 Ringtrail Drive,Bluestem,Rhome,349990,379990,-30000,45,1,https://www.drhorton.com/texas/fort-worth/rhome/bluestem/qmis/113-ringtrail-drive
+2026-12-03 15:50,D.R. Horton,2717 Flowers Drive,Eagle Creek,Denton,364990,379990,-15000,43,1,https://www.drhorton.com/texas/fort-worth/denton/eagle-creek/qmis/2717-flowers-drive
+2026-12-03 15:50,D.R. Horton,2709 Flowers Drive,Eagle Creek,Denton,389990,412990,-23000,43,1,https://www.drhorton.com/texas/fort-worth/denton/eagle-creek/qmis/2709-flowers-drive
 2026-12-03 13:51,Highland Homes,1613 Primms Place,Wellington,,480000,494999,-14999,45,2,https://www.highlandhomes.com/dfw/ft-worth/wellington/844-034
 2026-12-03 13:51,K. Hovnanian Homes,1283 Butterfly Dale Drive,Elevon,Lavon,499000,519000,-20000,45,1,https://www.khov.com/new-construction-homes/texas/lavon/elevon/mykonos-1283-butterfly-dale-drive-0111/
 2026-12-03 13:51,D.R. Horton,2801 Flowers Drive,Eagle Creek,Denton,359960,373630,-13670,45,2,https://www.drhorton.com/texas/fort-worth/denton/eagle-creek/qmis/2801-flowers-drive
@@ -155,7 +160,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-30 23:08,K. Hovnanian Homes,2605 Ackley Lane,Kreymer at the Park,Wylie,585000,585000,0,43,0,https://www.khov.com/new-construction-homes/texas/wylie/kreymer-at-the-park/cordoba-2605-ackley-lane-0041/
 2026-11-30 23:08,D.R. Horton,337 Deaf Smith Street,Lonestar at Liberty Trails,Justin,309990,319990,-10000,43,1,https://www.drhorton.com/texas/fort-worth/fort-worth/lonestar-at-liberty-trails/qmis/337-deaf-smith-street
 2026-11-30 23:08,D.R. Horton,411 Range Road,Trailstone,Caddo Mills,280490,280490,0,43,0,https://www.drhorton.com/texas/dallas/caddo-mills/trailstone/qmis/411-range-road
-2026-11-30 23:08,D.R. Horton,3104 Maple Orchard Lane,Orchard Village,Fort Worth,262990,262990,0,43,0,https://www.drhorton.com/texas/fort-worth/fort-worth/orchard-village/qmis/3104-maple-orchard-lane
 2026-11-30 23:08,David Weekley Homes,3760 Jane Street,Goodland Manor Series,Grand Prairie,572990,699990,-127000,41,3,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/grand-prairie/goodland-manor-series/19950047
 2026-11-30 23:08,David Weekley Homes,8213 Autumn Sage Trail,Landmark,Denton,580675,580675,0,41,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/denton/landmark/19980004
 2026-11-30 20:57,D.R. Horton,6207 Silver Maple Way,Arbor Trails,Princeton,211990,211990,0,43,0,https://www.drhorton.com/texas/dallas/princeton/arbor-trails/qmis/6207-silver-maple-way
@@ -332,7 +336,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-23 23:59,D.R. Horton,125 Lantern Road,Trailstone,Caddo Mills,339590,339590,0,36,0,https://www.drhorton.com/texas/dallas/caddo-mills/trailstone/qmis/125-lantern-road
 2026-11-23 23:59,D.R. Horton,1413 Arthur Blvd,Royal Court,Frisco,693990,693990,0,36,0,https://www.drhorton.com/texas/dallas/frisco/royal-court/qmis/1413-arthur-blvd-model
 2026-11-23 23:59,D.R. Horton,3095 Misty Morning Lane,Maplewood Meadows,Rowlett,256990,247500,9490,27,0,https://www.drhorton.com/texas/dallas/talty/maplewood-meadows/qmis/3095-misty-morning-lane
-2026-11-23 23:59,D.R. Horton,336 Wayland Street,The Canyons,Fort Worth,294990,294990,0,27,0,https://www.drhorton.com/texas/fort-worth/keene/the-canyons/qmis/336-wayland-street
 2026-11-23 23:59,David Weekley Homes,5624 Legacy Park,Whyburn 100,Flower Mound,1468761,1468761,0,7,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/flower-mound/whyburn-100/19740016
 2026-11-23 22:59,HistoryMaker Homes,613 Wicklow Court,Hillside Village,Celina,388900,389990,-1090,36,1,https://www.historymaker.com/new-homes/dallas-fort-worth/celina/hillside-village/613-wicklow-court
 2026-11-23 22:59,D.R. Horton,4931 Simmental Drive,Eden Ranch,Arlington,479990,487990,-8000,36,1,https://www.drhorton.com/texas/fort-worth/arlington/eden-ranch/qmis/4931-simmental-drive
