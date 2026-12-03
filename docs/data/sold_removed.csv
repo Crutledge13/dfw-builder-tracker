@@ -1,4 +1,64 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-03 05:32,Bloomfield Homes,1017 Hickory Chase Drive,Star Ranch Classic 60,Godley,360000,367000,-7000,45,2,https://www.bloomfieldhomes.com/new-homes/tx/godley/star-ranch-classic-60/jasmine/1017-hickory-chase-drive/
+2026-12-03 05:32,First Texas Homes,1803 Ranch View Dr,,Cedar Hill,541899,541899,0,45,0,https://www.firsttexashomes.com/community/cedar-hill/16503/bear-creek/5000155/1803-ranch-view-dr-cedar-hill-tx-75104/
+2026-12-03 05:32,Century Communities,615 Landry Lane,Overland Grove,Forney,404900,429900,-25000,45,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/forney/overland-grove/estates-series---70-/lots/2m02-615-landry-lane
+2026-12-03 05:32,Century Communities,1044 Miraverde Trail,Miraverde South,Crowley,349900,364900,-15000,45,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/crowley/miraverde-south/lots/10109-1044-miraverde-trail
+2026-12-03 05:32,Bloomfield Homes,324 Aurora Hills Trail,Parks at Panchasarp Farms 55 60,Burleson,424900,429900,-5000,45,1,https://www.bloomfieldhomes.com/new-homes/tx/burleson/parks-at-panchasarp-farms-55-60/carolina/324-aurora-hills-trail/
+2026-12-03 05:32,Bloomfield Homes,1737 Carlisle Drive,Addison Hills Classic 60s,Cedar Hill,545000,560000,-15000,45,1,https://www.bloomfieldhomes.com/new-homes/tx/cedar-hill/addison-hills-classic-60s/rose-ii/1737-carlisle-drive-1/
+2026-12-03 05:32,Bloomfield Homes,5814 Hadrian Drive,Sutton Fields,Celina,599990,664990,-65000,45,1,https://www.bloomfieldhomes.com/new-homes/tx/celina/sutton-fields/rose-ii/5814-hadrian-drive/
+2026-12-03 05:32,Bloomfield Homes,2407 Drummond Street,Meraki,Forney,514513,534513,-20000,45,1,https://www.bloomfieldhomes.com/new-homes/tx/forney/meraki/bellflower-ii/2407-drummond-street/
+2026-12-03 05:32,Bloomfield Homes,10724 Stanhope Drive,Hulen Trails Classic 60,Fort Worth,479423,479423,0,45,0,https://www.bloomfieldhomes.com/new-homes/tx/fort-worth/hulen-trails-classic-60/caraway/10724-stanhope-drive/
+2026-12-03 05:32,Bloomfield Homes,3716 Brookgreen Lane,Georgetown at Kings Fort 50s,Kaufman,388500,392209,-3709,45,1,https://www.bloomfieldhomes.com/new-homes/tx/kaufman/georgetown-at-kings-fort-50s/hawthorne/3716-brookgreen-lane/
+2026-12-03 05:32,Bloomfield Homes,3104 Deer Lake Lane,Ridge Ranch Classic 60,Mesquite,395990,395990,0,45,0,https://www.bloomfieldhomes.com/new-homes/tx/mesquite/ridge-ranch-classic-60/cypress/3104-deer-lake-lane/
+2026-12-03 05:32,Bloomfield Homes,4029 Eagles Bluff Road,Villages of Walnut Grove,Midlothian,449990,463000,-13010,45,2,https://www.bloomfieldhomes.com/new-homes/tx/midlothian/villages-of-walnut-grove/rockcress/4029-eagles-bluff-road/
+2026-12-03 05:32,Bloomfield Homes,541 Red Maple Road,The Retreat at North Grove 60,Waxahachie,425000,435000,-10000,45,2,https://www.bloomfieldhomes.com/new-homes/tx/waxahachie/the-retreat-at-north-grove-60/carolina/541-red-maple-road/
+2026-12-03 05:32,Bloomfield Homes,545 Red Maple Road,The Retreat at North Grove 60,Waxahachie,425000,435000,-10000,45,2,https://www.bloomfieldhomes.com/new-homes/tx/waxahachie/the-retreat-at-north-grove-60/cypress/545-red-maple-road/
+2026-12-03 05:32,Bloomfield Homes,9117 Wood Duck Drive,Paloma Ranch,New Fairview,669881,719881,-50000,16,1,https://www.bloomfieldhomes.com/new-homes/tx/new-fairview/paloma-ranch/primrose/9117-wood-duck-drive/
+2026-12-03 05:32,Trophy Signature Homes,337 Yellowstar Lane,Trails of Lavon,Lavon,364990,379990,-15000,45,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/trails-of-lavon/337-yellowstar-lane
+2026-12-03 05:32,Trophy Signature Homes,934 Olive Drive,Trails of Lavon,Lavon,319990,339990,-20000,45,3,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/trails-of-lavon/934-olive-drive
+2026-12-03 05:32,Trophy Signature Homes,299 Bright Alcove Court,Elevon,Lavon,299990,319990,-20000,45,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/elevon/299-bright-alcove-court
+2026-12-03 05:32,Trophy Signature Homes,2118 Rowan Drive,Sunset Ranch,Gunter,405990,426990,-21000,45,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/gunter/sunset-ranch/2118-rowan-drive
+2026-12-03 05:32,Trophy Signature Homes,15028 Leighton Creek Court,Terra Vella,Fort Worth,364490,368490,-4000,45,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/dallas-ft-worth/terra-vella/15028-leighton-creek-court
+2026-12-03 05:32,Trophy Signature Homes,477 Hocking Hills Drive,Dove Hollow,Waxahachie,379990,394990,-15000,45,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/waxahachie/dove-hollow/477-hocking-hills-drive
+2026-12-03 05:32,Trophy Signature Homes,6644 Valley Lake Lane,Tesoro at Chisholm Trail Ranch,Crowley,369990,374990,-5000,45,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/crowley/tesoro-at-chisholm-trail-ranch/6644-valley-lake-lane
+2026-12-03 05:32,Trophy Signature Homes,744 Brightstar Drive,Morningstar,Aledo,434990,442990,-8000,45,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/aledo/morningstar/744-brightstar-drive
+2026-12-03 05:32,Trophy Signature Homes,2015 Homestretch Drive,Stonehaven,Seagoville,349990,359990,-10000,45,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/2015-homestretch-drive
+2026-12-03 05:32,Trophy Signature Homes,324 Yellowstar Lane,Trails of Lavon,Lavon,339990,364990,-25000,45,3,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/trails-of-lavon/324-yellowstar-lane
+2026-12-03 05:32,Trophy Signature Homes,707 Edgehurst Drive,Eastridge,McKinney,316990,322990,-6000,45,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/eastridge/707-edgehurst-drive
+2026-12-03 05:32,Trophy Signature Homes,3506 Brompton Drive,Southridge,McKinney,309990,324990,-15000,45,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/southridge/3506-brompton-drive
+2026-12-03 05:32,Trophy Signature Homes,209 Whitlow Drive,Southridge,McKinney,391990,405990,-14000,45,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/southridge/209-whitlow-drive
+2026-12-03 05:32,Trophy Signature Homes,4716 Carina Road,Painted Tree,McKinney,524990,539990,-15000,45,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/painted-tree/4716-carina-road
+2026-12-03 05:32,Trophy Signature Homes,3211 Dahlia Lane,Sunset Ranch,Gunter,433490,437490,-4000,45,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/gunter/sunset-ranch/3211-dahlia-lane
+2026-12-03 05:32,Trophy Signature Homes,4206 Fork Drive,Lakehaven,Farmersville,264990,264990,0,45,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/farmersville/lakehaven/4206-fork-drive
+2026-12-03 05:32,Trophy Signature Homes,4210 Zoe Lane,Lakehaven,Farmersville,287490,287490,0,45,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/farmersville/lakehaven/4210-zoe-lane
+2026-12-03 05:32,Trophy Signature Homes,1100 Old Stead Drive,Eastridge,McKinney,364990,365990,-1000,37,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/eastridge/1100-old-stead-drive
+2026-12-03 05:32,Trophy Signature Homes,4712 Carina Road,Painted Tree,McKinney,644490,649490,-5000,35,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/painted-tree/4712-carina-road
+2026-12-03 05:32,Trophy Signature Homes,704 Talmadge Avenue,Morningstar,Aledo,422990,422990,0,35,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/aledo/morningstar/704-talmadge-avenue
+2026-12-03 05:32,Trophy Signature Homes,720 Pescado Way,Terra Vella,Fort Worth,346990,346990,0,34,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/dallas-ft-worth/terra-vella/720-pescado-way
+2026-12-03 05:32,Trophy Signature Homes,1108 Sundog Drive,Windmore,Princeton,308990,308990,0,34,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/windmore/1108-sundog-drive
+2026-12-03 05:32,Trophy Signature Homes,753 Sierra Ridge,Trails of Lavon,Lavon,319990,334990,-15000,34,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/trails-of-lavon/753-sierra-ridge
+2026-12-03 05:32,Trophy Signature Homes,866 Wisteria Lane,Trails of Lavon,Lavon,319990,334990,-15000,34,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/trails-of-lavon/866-wisteria-lane
+2026-12-03 05:32,Trophy Signature Homes,1935 Paddock Lane,Stonehaven,Seagoville,349990,354990,-5000,34,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/1935-paddock-lane
+2026-12-03 05:32,Trophy Signature Homes,2213 Warm Glow Way,Windmore,Princeton,319990,319990,0,34,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/windmore/2213-warm-glow-way
+2026-12-03 05:32,Trophy Signature Homes,2719 Auburn Court,Lowry Trails,Princeton,342990,342990,0,34,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/lowry-trails/2719-auburn-court
+2026-12-03 05:32,Trophy Signature Homes,896 Wisteria Lane,Trails of Lavon,Lavon,352490,364490,-12000,34,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/trails-of-lavon/896-wisteria-lane
+2026-12-03 05:32,Trophy Signature Homes,4604 Carina Road,Painted Tree,McKinney,559990,564990,-5000,34,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/painted-tree/4604-carina-road
+2026-12-03 05:32,Trophy Signature Homes,709 Brightstar Drive,,Haslet,439990,439990,0,33,0,
+2026-12-03 05:32,Meritage Homes,13215 Piney Woods Drive,,Rowlett,396752,403752,-7000,45,1,https://www.meritagehomes.com/state/tx/dallasft-worth/13215-piney-woods-drive
+2026-12-03 05:32,Meritage Homes,3009 New Chapel Street,,Fort Worth,356843,366343,-9500,45,2,https://www.meritagehomes.com/state/tx/dallasft-worth/3009-new-chapel-street
+2026-12-03 05:32,Meritage Homes,1580 Coldwater Way,,Crandall,285841,288341,-2500,45,1,https://www.meritagehomes.com/state/tx/dallasft-worth/1580-coldwater-way
+2026-12-03 05:32,Meritage Homes,1801 Denali Drive,,Anna,385508,393008,-7500,45,1,https://www.meritagehomes.com/state/tx/dallasft-worth/1801-denali-drive
+2026-12-03 05:32,Meritage Homes,1008 Angel Street,,Josephine,227487,237487,-10000,45,2,https://www.meritagehomes.com/state/tx/dallasft-worth/1008-angel-street
+2026-12-03 05:32,Meritage Homes,7409 Kathy Court,,Denton,387862,387862,0,27,0,https://www.meritagehomes.com/state/tx/dallasft-worth/7409-kathy-court
+2026-12-03 05:32,Meritage Homes,13212 Piney Woods Drive,,Rowlett,352424,352424,0,19,0,https://www.meritagehomes.com/state/tx/dallasft-worth/13212-piney-woods-drive
+2026-12-03 05:32,Meritage Homes,204 Decoursey Drive,,Princeton,330642,330642,0,19,0,https://www.meritagehomes.com/state/tx/dallasft-worth/204-decoursey-drive
+2026-12-03 05:32,Meritage Homes,13208 Piney Woods Drive,,Rowlett,387666,387666,0,13,0,https://www.meritagehomes.com/state/tx/dallasft-worth/13208-piney-woods-drive
+2026-12-03 05:32,Meritage Homes,13124 Piney Woods Drive,,Rowlett,353072,353072,0,13,0,https://www.meritagehomes.com/state/tx/dallasft-worth/13124-piney-woods-drive
+2026-12-03 05:32,Perry Homes,1116 Brookwood Drive,Lakewood Village 70 90,Dallas,953900,936900,17000,45,0,https://www.perryhomes.com/new-homes/texas/dallas/lakewood-village/lakewood-village-70-90/1116-brookwood-drive
+2026-12-03 05:32,Perry Homes,4717 Floral Fields Way,Eliana 50,McKinney,795900,795900,0,45,1,https://www.perryhomes.com/new-homes/texas/dallas/eliana/eliana-50/4717-floral-fields-way
+2026-12-03 05:32,Perry Homes,4369 Flowerpot Drive,Mosaic 50,Celina,825900,814900,11000,45,0,https://www.perryhomes.com/new-homes/texas/dallas/mosaic/mosaic-50/4369-flowerpot-drive
+2026-12-03 05:32,M/I Homes,6921 Wade Park Lane,Aster Park,McKinney,742990,742990,0,45,0,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/mckinney/aster-park/balcones-plan/6921-wade-park-lane
+2026-12-03 05:32,M/I Homes,2920 Tamarack Lane,Vintage Village,Argyle,506739,506739,0,26,0,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/argyle/vintage-village/barbosa-plan/2920-tamarack-lane
 2026-12-02 18:02,Coventry Homes,9317 Deer Meadow Lane,Landmark,Denton,397990,399990,-2000,44,1,https://www.coventryhomes.com/new-homes/tx/denton/landmark/walker/9317-deer-meadow-lane/
 2026-12-02 18:02,Beazer Homes,1425 Topaz Trail,Chalk Hill,Celina,399990,419990,-20000,44,4,https://www.beazer.com/dallas-TX/celina/chalk-hill/rainier/4007
 2026-12-02 18:02,Beazer Homes,503 Alto Avenue,Lovers Landing,Forney,575088,575088,0,16,0,https://www.beazer.com/dallas-TX/forney/lovers-landing/madison/0510
