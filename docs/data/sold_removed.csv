@@ -1,4 +1,14 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-04 15:52,Trophy Signature Homes,875 Sunflower Road,Trails of Lavon,Lavon,284990,279990,5000,15,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/trails-of-lavon/875-sunflower-road
+2026-12-04 15:52,Trophy Signature Homes,2111 Santa Anita Street,Stonehaven,Seagoville,354990,354990,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/2111-santa-anita-street
+2026-12-04 15:52,Trophy Signature Homes,1048 Catalpa Lane,Lone Oak,Alvarado,294990,294990,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1048-catalpa-lane
+2026-12-04 15:52,Trophy Signature Homes,1036 Catalpa Lane,Lone Oak,Alvarado,314990,314990,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1036-catalpa-lane
+2026-12-04 15:52,Trophy Signature Homes,1032 Catalpa Lane,Lone Oak,Alvarado,284900,284900,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1032-catalpa-lane
+2026-12-04 15:52,Trophy Signature Homes,2701 Delevan Drive,Lowry Trails,Princeton,312990,312990,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/lowry-trails/2701-delevan-drive
+2026-12-04 15:52,Trophy Signature Homes,2101 Santa Anita Street,Stonehaven,Seagoville,372490,372490,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/2101-santa-anita-street
+2026-12-04 15:52,Trophy Signature Homes,1040 Catalpa Lane,Lone Oak,Alvarado,352490,352490,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1040-catalpa-lane
+2026-12-04 15:52,Trophy Signature Homes,2118 Gulfstream Drive,Stonehaven,Seagoville,309990,309990,0,2,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/2118-gulfstream-drive
+2026-12-04 15:52,Trophy Signature Homes,1028 Catalpa Lane,Lone Oak,Alvarado,294990,294990,0,2,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1028-catalpa-lane
 2026-12-04 13:22,Highland Homes,5048 Westhaven Circle,Gateway Village the Reserve,Denison,408000,408000,0,46,0,https://www.highlandhomes.com/dfw/denison/gateway-village-the-reserve/812-024
 2026-12-04 13:22,Trophy Signature Homes,15032 Elite Drive,Morningstar,Aledo,408490,408490,0,46,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/aledo/morningstar/15032-elite-drive
 2026-12-04 10:58,D.R. Horton,4168 Waldron Trl,Lakewood Trails,Forney,401590,401590,0,46,0,https://www.drhorton.com/texas/dallas/forney/lakewood-trails/qmis/4168-waldron-trl
@@ -107,7 +117,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-02 18:02,Coventry Homes,9317 Deer Meadow Lane,Landmark,Denton,397990,399990,-2000,44,1,https://www.coventryhomes.com/new-homes/tx/denton/landmark/walker/9317-deer-meadow-lane/
 2026-12-02 18:02,Beazer Homes,1425 Topaz Trail,Chalk Hill,Celina,399990,419990,-20000,44,4,https://www.beazer.com/dallas-TX/celina/chalk-hill/rainier/4007
 2026-12-02 18:02,Beazer Homes,503 Alto Avenue,Lovers Landing,Forney,575088,575088,0,16,0,https://www.beazer.com/dallas-TX/forney/lovers-landing/madison/0510
-2026-12-02 16:05,D.R. Horton,4152 Woodhill Bend Drive,Sunnycreek,Crowley,279990,279990,0,44,0,https://www.drhorton.com/texas/fort-worth/crowley/sunnycreek/qmis/4152-woodhill-bend-drive
 2026-12-02 16:05,D.R. Horton,184 Hibiscus Drive,Springhill South,Boyd,273465,273735,-270,43,1,https://www.drhorton.com/texas/fort-worth/boyd/springhill-south/qmis/184-hibiscus-drive
 2026-12-02 16:05,Meritage Homes,13235 Piney Woods Drive,,Rowlett,405985,412985,-7000,44,1,https://www.meritagehomes.com/state/tx/dallasft-worth/13235-piney-woods-drive
 2026-12-02 16:05,Meritage Homes,3406 Richmond Dr.,,Farmersville,337487,339987,-2500,44,1,https://www.meritagehomes.com/state/tx/dallasft-worth/3406-richmond-dr
