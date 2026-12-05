@@ -1,4 +1,19 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-04 17:54,Highland Homes,4413 Sandbrock Parkway,Sandbrock Ranch,Aubrey,799000,849000,-50000,46,1,https://www.highlandhomes.com/dfw/aubrey/sandbrock-ranch/172-170
+2026-12-04 17:54,Highland Homes,1537 Thicket Hill Drive,Thompson Farms,Van Alstyne,649000,625000,24000,46,0,https://www.highlandhomes.com/dfw/van-alstyne/thompson-farms/895-074
+2026-12-04 17:54,Trophy Signature Homes,453 Hocking Hills Drive,Dove Hollow,Waxahachie,414990,459900,-44910,46,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/waxahachie/dove-hollow/453-hocking-hills-drive
+2026-12-04 17:54,Trophy Signature Homes,2708 Delevan Drive,Lowry Trails,Princeton,264990,264990,0,46,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/lowry-trails/2708-delevan-drive
+2026-12-04 17:54,Trophy Signature Homes,2013 Homestretch Drive,Stonehaven,Seagoville,364990,369990,-5000,46,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/2013-homestretch-drive
+2026-12-04 17:54,Trophy Signature Homes,1282 Wolfsbane Drive,Trails of Lavon,Lavon,294990,309990,-15000,35,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/trails-of-lavon/1282-wolfsbane-drive
+2026-12-04 17:54,D.R. Horton,1105 Belhaven Street,Bella Vista,Granbury,325990,331685,-5695,46,1,https://www.drhorton.com/texas/fort-worth/granbury/bella-vista/qmis/1105-belhaven-street
+2026-12-04 17:54,D.R. Horton,1112 Belhaven Street,Bella Vista,Granbury,329990,332815,-2825,46,1,https://www.drhorton.com/texas/fort-worth/granbury/bella-vista/qmis/1112-belhaven-street
+2026-12-04 17:54,D.R. Horton,1124 Belhaven Street,Bella Vista,Granbury,312940,312940,0,46,0,https://www.drhorton.com/texas/fort-worth/granbury/bella-vista/qmis/1124-belhaven-street
+2026-12-04 17:54,D.R. Horton,1149 Belhaven Street,Bella Vista,Granbury,325990,332280,-6290,46,1,https://www.drhorton.com/texas/fort-worth/granbury/bella-vista/qmis/1149-belhaven-street
+2026-12-04 17:54,D.R. Horton,1156 Belhaven Street,Bella Vista,Granbury,336990,346685,-9695,46,1,https://www.drhorton.com/texas/fort-worth/granbury/bella-vista/qmis/1156-belhaven-street
+2026-12-04 17:54,D.R. Horton,5720 Dunraven Court,Valley Brook,Fort Worth,426990,416990,10000,46,0,https://www.drhorton.com/texas/fort-worth/fort-worth/valley-brook/qmis/5720-dunraven-court
+2026-12-04 17:54,D.R. Horton,2217 Bakersfield Drive,Longhorn Estates,Fort Worth,294490,294490,0,46,0,https://www.drhorton.com/texas/fort-worth/fort-worth/longhorn-estates/qmis/2217-bakersfield-drive
+2026-12-04 17:54,Meritage Homes,3508 Bastrop Drive,,Farmersville,257344,264844,-7500,46,2,https://www.meritagehomes.com/state/tx/dallasft-worth/3508-bastrop-drive
+2026-12-04 17:54,David Weekley Homes,2113 Chance Lane,Pecan Square,Northlake,579000,599000,-20000,45,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/northlake/pecan-square/19160227
 2026-12-04 15:52,Trophy Signature Homes,875 Sunflower Road,Trails of Lavon,Lavon,284990,279990,5000,15,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/trails-of-lavon/875-sunflower-road
 2026-12-04 15:52,Trophy Signature Homes,2111 Santa Anita Street,Stonehaven,Seagoville,354990,354990,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/2111-santa-anita-street
 2026-12-04 15:52,Trophy Signature Homes,1048 Catalpa Lane,Lone Oak,Alvarado,294990,294990,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1048-catalpa-lane
@@ -16,7 +31,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-04 01:54,Trophy Signature Homes,10636 Blakely Creek Road,Ventana,Fort Worth,388990,384990,4000,36,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/fort-worth/ventana/10636-blakely-creek-road
 2026-12-04 01:54,Trophy Signature Homes,3514 Valwood Drive,Southridge,McKinney,279990,280990,-1000,35,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/southridge/3514-valwood-drive
 2026-12-04 01:54,Trophy Signature Homes,7012 Bobtail Lane,Rocky Creek Crossing,Crowley,417990,417990,0,17,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/crowley/rocky-creek-crossing/7012-bobtail-lane
-2026-12-04 01:54,Trophy Signature Homes,10645 Blakely Creek Road,Ventana,Fort Worth,389990,389990,0,1,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/fort-worth/ventana/10645-blakely-creek-road
 2026-12-04 01:54,Trophy Signature Homes,10648 Blakely Creek Road,Ventana,Fort Worth,374990,374990,0,1,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/fort-worth/ventana/10648-blakely-creek-road
 2026-12-04 01:54,D.R. Horton,209 Mlm Parkway,Dry Creek,Bridgeport,274990,286990,-12000,46,1,https://www.drhorton.com/texas/fort-worth/bridgeport/dry-creek/qmis/209-mlm-parkway
 2026-12-04 01:54,D.R. Horton,17136 Manzanilla Drive,Wildflower Ranch,Justin,385140,385140,0,46,0,https://www.drhorton.com/texas/fort-worth/justin/wildflower-ranch/qmis/17136-manzanilla-drive
