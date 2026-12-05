@@ -1,4 +1,9 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-05 17:14,Highland Homes,2907 Messenger Street,Meraki,McLendon-Chisholm,525000,525000,0,47,0,https://www.highlandhomes.com/dfw/mclendon-chisholm/meraki/8017-026
+2026-12-05 17:14,HistoryMaker Homes,1206 Cider Mill Lane,Devonshire,Forney,374900,374900,0,39,0,https://www.historymaker.com/new-homes/dallas-fort-worth/forney/devonshire/1206-cider-mill-lane
+2026-12-05 17:14,D.R. Horton,204 Windmill Drive,Bluestem,Rhome,349785,394990,-45205,47,2,https://www.drhorton.com/texas/fort-worth/rhome/bluestem/qmis/204-windmill-drive
+2026-12-05 17:14,Meritage Homes,3042 O Pines Drive,,Farmersville,243935,246435,-2500,47,1,https://www.meritagehomes.com/state/tx/dallasft-worth/3042-o-pines-drive
+2026-12-05 17:14,M/I Homes,727 Grand Dale Drive,Elevon,Lavon,299990,318990,-19000,47,3,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/lavon/elevon/shipton-plan/727-grand-dale-drive
 2026-12-05 15:46,Highland Homes,2631 Harvest Lane,Star Trail,Prosper,775000,850000,-75000,47,1,https://www.highlandhomes.com/dfw/prosper/star-trail/128-223
 2026-12-05 15:46,Trophy Signature Homes,7712 Kingfisher Road,Belmont,Aubrey,349990,357990,-8000,47,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/aubrey/belmont/7712-kingfisher-road
 2026-12-05 15:46,Trophy Signature Homes,4000 Somerville Drive,Lakehaven,Farmersville,299990,306990,-7000,47,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/farmersville/lakehaven/4000-somerville-drive
@@ -358,6 +363,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-25 11:31,Meritage Homes,13216 Piney Woods Drive,,Rowlett,399990,399990,0,11,0,https://www.meritagehomes.com/state/tx/dallasft-worth/13216-piney-woods-drive
 2026-11-25 11:31,M/I Homes,125 East Haymaker Road,Marilee,Celina,419990,421990,-2000,37,1,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/celina/marilee/arlington-plan/125-east-haymaker-road
 2026-11-25 06:50,D.R. Horton,176 Mojave Road,Springhill South,Boyd,239945,254990,-15045,37,1,https://www.drhorton.com/texas/fort-worth/boyd/springhill-south/qmis/176-mojave-road
+2026-11-25 06:50,D.R. Horton,204 Windmill Drive,Bluestem,Rhome,349785,394990,-45205,37,2,https://www.drhorton.com/texas/fort-worth/rhome/bluestem/qmis/204-windmill-drive
 2026-11-25 04:30,Riverside Homebuilders,3951 Southern Oaks Drive,,Royse City,549990,566900,-16910,37,1,https://www.riversidehomebuilders.com/quick-move-in/3951-southern-oaks-drive
 2026-11-25 04:30,Riverside Homebuilders,512 Mitchell Blvd,,Weatherford,514483,514483,0,37,0,https://www.riversidehomebuilders.com/quick-move-in/512-mitchell-blvd
 2026-11-25 04:30,KB Home,2720 Goldfinch Dr.,Eagle Creek,Denton,358899,359999,-1100,37,2,
