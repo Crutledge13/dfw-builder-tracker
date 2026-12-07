@@ -1,4 +1,11 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-06 21:05,Highland Homes,1905 Channel Island Lane,The Parks at Wilson Creek,Celina,549000,549000,0,49,0,https://www.highlandhomes.com/dfw/celina/the-parks-at-wilson-creek/830-074
+2026-12-06 21:05,Highland Homes,3591 Redbud Flower Trail,Goodland,Venus,620000,635000,-15000,49,1,https://www.highlandhomes.com/dfw/venus/goodland/8003-005
+2026-12-06 21:05,Highland Homes,1515 Lazio Way,Monterra,Fate,445000,460000,-15000,49,1,https://www.highlandhomes.com/dfw/fate/monterra/838-069
+2026-12-06 21:05,Riverside Homebuilders,3519 Columbus Street,,Gainesville,349900,349900,0,49,0,https://www.riversidehomebuilders.com/quick-move-in/3519-columbus-street
+2026-12-06 21:05,Riverside Homebuilders,3531 Helena Street,,Gainesville,349900,349900,0,49,0,https://www.riversidehomebuilders.com/quick-move-in/3531-helena-street
+2026-12-06 21:05,Riverside Homebuilders,3524 Columbus Street,,Gainesville,341150,341150,0,49,0,https://www.riversidehomebuilders.com/quick-move-in/3524-columbus-street
+2026-12-06 21:05,HistoryMaker Homes,1335 Burgess Street,Liberty Crossing,Royse City,359888,379990,-20102,49,1,https://www.historymaker.com/new-homes/dallas-fort-worth/royse-city/liberty-crossing/1335-burgess-street
 2026-12-06 18:32,Highland Homes,4319 Anglers Way,Creekshaw,Royse City,375000,375000,0,48,0,https://www.highlandhomes.com/dfw/royse-city/creekshaw/880-061
 2026-12-06 18:32,Riverside Homebuilders,700 Juneau Street,,Gainesville,346575,346575,0,48,0,https://www.riversidehomebuilders.com/quick-move-in/700-juneau-street
 2026-12-06 18:32,Meritage Homes,213 Winchester Hill Lane,,Princeton,288040,317540,-29500,18,3,https://www.meritagehomes.com/state/tx/dallasft-worth/213-winchester-hill-lane
@@ -915,7 +922,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-10 02:51,Meritage Homes,1752 Onion Creek Place,,Crandall,274656,274656,0,22,0,https://www.meritagehomes.com/state/tx/dallasft-worth/1752-onion-creek-place
 2026-11-10 02:51,D.R. Horton,3423 Basalt Drive,Ponder Farms,Ponder,234990,230990,4000,22,0,https://www.drhorton.com/texas/fort-worth/ponder/ponder-farms/qmis/3423-basalt-drive
 2026-11-09 22:30,HistoryMaker Homes,1262 Falls Rush Way,Waterscape,Royse City,274990,274990,0,13,0,https://www.historymaker.com/new-homes/dallas-fort-worth/royse-city/waterscape/1262-falls-rush-way
-2026-11-09 22:30,D.R. Horton,909 Milkweed Dr,Waterbend,Euless,504240,504240,0,22,0,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/909-milkweed-dr
 2026-11-09 22:30,D.R. Horton,16805 Laguna Vista Street,Lonestar at Liberty Trails,Justin,339990,339990,0,10,0,https://www.drhorton.com/texas/fort-worth/fort-worth/lonestar-at-liberty-trails/qmis/16805-laguna-vista-street
 2026-11-09 19:47,Coventry Homes,2051 Trophy Parkway,Townhomes at Ballpark,Arlington,509440,509440,0,22,0,https://www.coventryhomes.com/new-homes/tx/arlington/townhomes-at-ballpark/wild-card/2051-trophy-parkway/
 2026-11-09 19:47,Coventry Homes,2069 Trophy Parkway,Townhomes at Ballpark,Arlington,411440,411440,0,22,0,https://www.coventryhomes.com/new-homes/tx/arlington/townhomes-at-ballpark/bullpen/2069-trophy-parkway/
