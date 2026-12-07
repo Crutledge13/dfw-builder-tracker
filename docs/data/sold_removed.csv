@@ -1,4 +1,7 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-07 17:19,D.R. Horton,8517 Bluebonnet Bend Road,Rosewood at Beltmill,Fort Worth,365670,386670,-21000,37,1,https://www.drhorton.com/texas/fort-worth/fort-worth/rosewood-at-beltmill/qmis/8517-bluebonnet-bend-road
+2026-12-07 17:19,Meritage Homes,115 Winchester Hill Lane,,Princeton,291060,327560,-36500,49,4,https://www.meritagehomes.com/state/tx/dallasft-worth/115-winchester-hill-lane
+2026-12-07 17:19,M/I Homes,113 East Haymaker Road,Marilee,Celina,415990,417990,-2000,49,1,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/celina/marilee/arlington-plan/113-east-haymaker-road
 2026-12-07 08:50,Coventry Homes,16805 Purpurea Road,Wildflower Ranch,Fort Worth,549990,574990,-25000,49,2,https://www.coventryhomes.com/new-homes/tx/fort-worth/wildflower-ranch/bremond/16805-purpurea-road/
 2026-12-07 02:58,HistoryMaker Homes,4873 Dee Street,Century Farms,Celina,384900,384900,0,41,0,https://www.historymaker.com/new-homes/dallas-fort-worth/celina/century-farms/4873-dee-street-98
 2026-12-07 02:58,Perry Homes,805 Sheldon Mews,The Heights at Uptown Celina 40 45,Celina,488900,488900,0,49,0,https://www.perryhomes.com/new-homes/texas/dallas/the-heights-at-uptown-celina/the-heights-at-uptown-celina-40-45/805-sheldon-mews
@@ -78,23 +81,13 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-04 17:54,D.R. Horton,2217 Bakersfield Drive,Longhorn Estates,Fort Worth,294490,294490,0,46,0,https://www.drhorton.com/texas/fort-worth/fort-worth/longhorn-estates/qmis/2217-bakersfield-drive
 2026-12-04 17:54,Meritage Homes,3508 Bastrop Drive,,Farmersville,257344,264844,-7500,46,2,https://www.meritagehomes.com/state/tx/dallasft-worth/3508-bastrop-drive
 2026-12-04 17:54,David Weekley Homes,2113 Chance Lane,Pecan Square,Northlake,579000,599000,-20000,45,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/northlake/pecan-square/19160227
-2026-12-04 15:52,Trophy Signature Homes,875 Sunflower Road,Trails of Lavon,Lavon,284990,279990,5000,15,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/trails-of-lavon/875-sunflower-road
-2026-12-04 15:52,Trophy Signature Homes,2111 Santa Anita Street,Stonehaven,Seagoville,354990,354990,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/2111-santa-anita-street
-2026-12-04 15:52,Trophy Signature Homes,1048 Catalpa Lane,Lone Oak,Alvarado,294990,294990,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1048-catalpa-lane
-2026-12-04 15:52,Trophy Signature Homes,1036 Catalpa Lane,Lone Oak,Alvarado,314990,314990,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1036-catalpa-lane
-2026-12-04 15:52,Trophy Signature Homes,1032 Catalpa Lane,Lone Oak,Alvarado,284900,284900,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1032-catalpa-lane
 2026-12-04 15:52,Trophy Signature Homes,2701 Delevan Drive,Lowry Trails,Princeton,312990,312990,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/lowry-trails/2701-delevan-drive
-2026-12-04 15:52,Trophy Signature Homes,2101 Santa Anita Street,Stonehaven,Seagoville,372490,372490,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/2101-santa-anita-street
-2026-12-04 15:52,Trophy Signature Homes,1040 Catalpa Lane,Lone Oak,Alvarado,352490,352490,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1040-catalpa-lane
-2026-12-04 15:52,Trophy Signature Homes,2118 Gulfstream Drive,Stonehaven,Seagoville,309990,309990,0,2,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/2118-gulfstream-drive
-2026-12-04 15:52,Trophy Signature Homes,1028 Catalpa Lane,Lone Oak,Alvarado,294990,294990,0,2,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1028-catalpa-lane
 2026-12-04 13:22,Highland Homes,5048 Westhaven Circle,Gateway Village the Reserve,Denison,408000,408000,0,46,0,https://www.highlandhomes.com/dfw/denison/gateway-village-the-reserve/812-024
 2026-12-04 10:58,D.R. Horton,4168 Waldron Trl,Lakewood Trails,Forney,401590,401590,0,46,0,https://www.drhorton.com/texas/dallas/forney/lakewood-trails/qmis/4168-waldron-trl
 2026-12-04 04:24,Bloomfield Homes,14458 Lovelace Street,Creekview Meadows,Pilot Point,498000,499000,-1000,46,1,https://www.bloomfieldhomes.com/new-homes/tx/pilot-point/creekview-meadows/rose-ii/14458-lovelace-street/
 2026-12-04 01:54,Trophy Signature Homes,10636 Blakely Creek Road,Ventana,Fort Worth,388990,384990,4000,36,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/fort-worth/ventana/10636-blakely-creek-road
 2026-12-04 01:54,Trophy Signature Homes,3514 Valwood Drive,Southridge,McKinney,279990,280990,-1000,35,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/southridge/3514-valwood-drive
 2026-12-04 01:54,Trophy Signature Homes,7012 Bobtail Lane,Rocky Creek Crossing,Crowley,417990,417990,0,17,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/crowley/rocky-creek-crossing/7012-bobtail-lane
-2026-12-04 01:54,Trophy Signature Homes,10648 Blakely Creek Road,Ventana,Fort Worth,374990,374990,0,1,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/fort-worth/ventana/10648-blakely-creek-road
 2026-12-04 01:54,D.R. Horton,209 Mlm Parkway,Dry Creek,Bridgeport,274990,286990,-12000,46,1,https://www.drhorton.com/texas/fort-worth/bridgeport/dry-creek/qmis/209-mlm-parkway
 2026-12-04 01:54,D.R. Horton,17136 Manzanilla Drive,Wildflower Ranch,Justin,385140,385140,0,46,0,https://www.drhorton.com/texas/fort-worth/justin/wildflower-ranch/qmis/17136-manzanilla-drive
 2026-12-04 01:54,D.R. Horton,16816 King Salmon Drive,Wildflower Ranch,Justin,549990,549990,0,46,0,https://www.drhorton.com/texas/fort-worth/justin/wildflower-ranch/qmis/16816-king-salmon-drive
@@ -106,7 +99,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-03 19:50,Trophy Signature Homes,2705 Delevan Drive,Lowry Trails,Princeton,274990,274990,0,34,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/lowry-trails/2705-delevan-drive
 2026-12-03 19:50,Trophy Signature Homes,10632 Dillon Street,Cibolo Hills West,Fort Worth,444990,446990,-2000,46,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/fort-worth/cibolo-hills-west/10632-dillon-street
 2026-12-03 19:50,Trophy Signature Homes,10520 Colonial Heights Lane,Cibolo Hills West,Fort Worth,369990,374990,-5000,46,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/fort-worth/cibolo-hills-west/10520-colonial-heights-lane
-2026-12-03 19:50,Trophy Signature Homes,1328 Capecastle Lane,Devonshire,Forney,319990,319990,0,46,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/forney/devonshire/1328-capecastle-lane
 2026-12-03 19:50,Trophy Signature Homes,345 Millwood Lane,Nicholson Ranch,Lavon,239990,259990,-20000,46,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/nicholson-ranch/345-millwood-lane
 2026-12-03 19:50,D.R. Horton,4939 Simmental Drive,Eden Ranch,Arlington,479990,479990,0,46,0,https://www.drhorton.com/texas/fort-worth/arlington/eden-ranch/qmis/4939-simmental-drive
 2026-12-03 19:50,Trophy Signature Homes,4003 Somerville Drive,Lakehaven,Farmersville,314990,324990,-10000,46,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/farmersville/lakehaven/4003-somerville-drive
@@ -249,7 +241,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-01 18:24,D.R. Horton,1008 Rountree Ct,Chalk Hill,Celina,392990,392990,0,27,0,https://www.drhorton.com/texas/dallas/celina/chalk-hill/qmis/1008-rountree-ct
 2026-12-01 18:24,D.R. Horton,4216 Sunny Branch Lane,Sunnycreek,Crowley,316990,316990,0,25,0,https://www.drhorton.com/texas/fort-worth/crowley/sunnycreek/qmis/4216-sunny-branch-lane
 2026-12-01 18:24,D.R. Horton,1617 Somerville Dr,Creekside Ranch,Rowlett,298990,298990,0,21,0,https://www.drhorton.com/texas/dallas/blue-ridge/creekside-ranch/qmis/1617-somerville-dr
-2026-12-01 18:24,D.R. Horton,3207 Catamount Dr,Sweetwater Springs,Sherman,260490,285490,-25000,15,1,https://www.drhorton.com/texas/dallas/sherman/sweetwater-springs/qmis/3207-catamount-dr
 2026-12-01 18:24,D.R. Horton,1201 Vista Park Drive,Vista Park,Decatur,320765,320765,0,15,0,https://www.drhorton.com/texas/fort-worth/decatur/vista-park/qmis/1201-vista-park-drive
 2026-12-01 18:24,D.R. Horton,4951 Simmental Drive,Eden Ranch,Arlington,555775,555775,0,10,0,https://www.drhorton.com/texas/fort-worth/arlington/eden-ranch/qmis/4951-simmental-drive
 2026-12-01 18:24,D.R. Horton,2622 Ocean View Drive,Wildcat Ranch,Crandall,261740,261740,0,7,0,https://www.drhorton.com/texas/dallas/crandall/wildcat-ranch/qmis/2622-ocean-view-drive
@@ -677,7 +668,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-17 16:20,D.R. Horton,4628 Bonney Avenue,Cartwright Mays,Crandall,189490,194490,-5000,29,1,https://www.drhorton.com/texas/dallas/crandall/cartwright-mays/qmis/4628-bonney-avenue
 2026-11-17 16:20,D.R. Horton,506 White Willow Drive,Waverly Estates,Josephine,288990,293990,-5000,29,1,https://www.drhorton.com/texas/dallas/josephine/waverly-estates/qmis/506-white-willow-drive
 2026-11-17 16:20,D.R. Horton,3617 Bedrock Way,Silverado,Aubrey,393990,388990,5000,29,0,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/3617-bedrock-way
-2026-11-17 16:20,D.R. Horton,9512 Bently Blvd,Silverado,Aubrey,374145,399145,-25000,29,1,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/9512-bently-blvd
 2026-11-17 16:20,D.R. Horton,2009 Whispering Ln,Windchime,Celina,307985,316990,-9005,29,0,https://www.drhorton.com/texas/dallas/celina/windchime/qmis/2009-whispering-ln
 2026-11-17 16:20,D.R. Horton,1939 Serene Springs Rd,Windchime,Celina,346990,341990,5000,29,0,https://www.drhorton.com/texas/dallas/celina/windchime/qmis/1939-serene-springs-rd
 2026-11-17 16:20,D.R. Horton,1717 Patricia Dr,Morning Ridge,Princeton,386490,381490,5000,29,0,https://www.drhorton.com/texas/dallas/princeton/morning-ridge/qmis/1717-patricia-dr
@@ -904,7 +894,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-10 07:11,D.R. Horton,208 Rita Dr,Morning Ridge,Princeton,408490,403490,5000,22,0,https://www.drhorton.com/texas/dallas/princeton/morning-ridge/qmis/208-rita-dr
 2026-11-10 07:11,D.R. Horton,1224 Wolfcity Dr,Winchester Crossing,Princeton,320490,315490,5000,22,0,https://www.drhorton.com/texas/dallas/princeton/winchester-crossing/qmis/1224-wolfcity-dr
 2026-11-10 07:11,D.R. Horton,1615 Somerville Dr,Creekside Ranch,Rowlett,242990,237990,5000,22,0,https://www.drhorton.com/texas/dallas/blue-ridge/creekside-ranch/qmis/1615-somerville-dr
-2026-11-10 07:11,D.R. Horton,940 Jefferson Way,Hanolley Hills,Sherman,287990,282990,5000,22,0,https://www.drhorton.com/texas/dallas/sherman/hanolley-hills/qmis/940-jefferson-way
 2026-11-10 07:11,D.R. Horton,408 Epiphany Lane,Elevon,Lavon,318990,328990,-10000,22,1,https://www.drhorton.com/texas/dallas/lavon/elevon/qmis/408-epiphany-lane
 2026-11-10 07:11,Beazer Homes,3032 Hollybrook Lane,The Villages of Hurricane Creek,Anna,409990,434990,-25000,21,1,https://www.beazer.com/dallas-TX/anna/the-villages-of-hurricane-creek/rainier/0814
 2026-11-10 07:11,D.R. Horton,239 Whispering Pine Drive,Wildwood,Royse City,256490,266490,-10000,22,1,https://www.drhorton.com/texas/dallas/royse-city/wildwood/qmis/239-whispering-pine-drive
@@ -1414,7 +1403,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-25 17:44,Highland Homes,3229 Best Bet Court,Mustang Lakes,Celina,1046355,1046355,0,6,0,https://www.highlandhomes.com/dfw/celina/mustang-lakes/286-206
 2026-10-25 16:15,Meritage Homes,3030 O Pines Drive,,Farmersville,229967,229967,0,6,0,https://www.meritagehomes.com/state/tx/dallasft-worth/3030-o-pines-drive
 2026-10-25 14:52,Graham Hart Home Builder,826 Feathergrass Court,,Haslet,729900,729900,0,6,0,https://www.grahamhart.com/communities/826-feathergrass-court
-2026-10-25 14:04,Trophy Signature Homes,10605 Blakely Creek Road,Ventana,Fort Worth,485990,485990,0,6,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/fort-worth/ventana/10605-blakely-creek-road
 2026-10-25 14:04,Trophy Signature Homes,1357 Companero Street,Madero,Haslet,444990,444990,0,6,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/haslet/madero/1357-companero-street
 2026-10-25 14:04,Bloomfield Homes,1136 Meadow Vista Drive,Hunters Ridge,Crowley,489990,489990,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/crowley/hunters-ridge/carolina-iv/1136-meadow-vista-drive/
 2026-10-25 14:04,Bloomfield Homes,3205 Emerald Trace Drive,Glenwood Meadows,Denton,599990,599990,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/denton/glenwood-meadows/rose-ii/3205-emerald-trace-drive/
