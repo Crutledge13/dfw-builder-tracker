@@ -1,4 +1,22 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-08 10:21,Highland Homes,2025 Beavers Bend Drive,The Parks at Wilson Creek,Celina,699000,720278,-21278,50,1,https://www.highlandhomes.com/dfw/celina/the-parks-at-wilson-creek/830-112
+2026-12-08 10:21,Trophy Signature Homes,1521 Wild Plum Way,Lone Oak,Alvarado,306990,314990,-8000,50,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1521-wild-plum-way
+2026-12-08 10:21,Trophy Signature Homes,1942 Paddock Lane,Stonehaven,Seagoville,294990,307990,-13000,50,3,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/1942-paddock-lane
+2026-12-08 10:21,Trophy Signature Homes,6624 Dusty Ridge Road,Tesoro at Chisholm Trail Ranch,Crowley,412490,415490,-3000,50,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/crowley/tesoro-at-chisholm-trail-ranch/6624-dusty-ridge-road
+2026-12-08 10:21,Trophy Signature Homes,1524 Wild Plum Way,Lone Oak,Alvarado,309990,314990,-5000,50,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1524-wild-plum-way
+2026-12-08 10:21,D.R. Horton,1135 Bristlecone Drive,Waverly Estates,Josephine,274990,279990,-5000,50,1,https://www.drhorton.com/texas/dallas/josephine/waverly-estates/qmis/1135-bristlecone-drive
+2026-12-08 10:21,D.R. Horton,1609 Somerville Dr,Creekside Ranch,Rowlett,287990,282990,5000,50,0,https://www.drhorton.com/texas/dallas/blue-ridge/creekside-ranch/qmis/1609-somerville-dr
+2026-12-08 10:21,D.R. Horton,328 Ridan Drive,Saddlebrook,Waxahachie,366490,386490,-20000,50,1,https://www.drhorton.com/texas/dallas/waxahachie/saddlebrook/qmis/328-ridan-drive
+2026-12-08 10:21,D.R. Horton,622 Newland Ct,Crossmill,Princeton,269990,299990,-30000,50,2,https://www.drhorton.com/texas/dallas/princeton/crossmill/qmis/622-newland-ct
+2026-12-08 10:21,D.R. Horton,5709 Dunraven Court,Valley Brook,Fort Worth,426990,421990,5000,40,0,https://www.drhorton.com/texas/fort-worth/fort-worth/valley-brook/qmis/5709-dunraven-court
+2026-12-08 10:21,D.R. Horton,4110 Olivia Ln,Sanger Circle Phase 7,Sanger,325990,323890,2100,13,0,https://www.drhorton.com/texas/dallas/sanger/sanger-circle-phase-7/qmis/4110-olivia-ln
+2026-12-08 10:21,D.R. Horton,9517 Dugout Dr,Silverado,Aubrey,391845,391845,0,27,0,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/9517-dugout-dr
+2026-12-08 10:21,D.R. Horton,2357 32nd SE St,Forestbrook Estates,Rowlett,263940,263940,0,21,0,https://www.drhorton.com/texas/dallas/paris/forestbrook-estates/qmis/2357-32nd-se-st
+2026-12-08 10:21,D.R. Horton,1000 Rustler Drive,Waverly Estates,Josephine,273990,293990,-20000,19,1,https://www.drhorton.com/texas/dallas/josephine/waverly-estates/qmis/1000-rustler-drive
+2026-12-08 10:21,Coventry Homes,3941 Attwater Street,Painted Tree 50,McKinney,678880,698880,-20000,50,1,https://www.coventryhomes.com/new-homes/tx/mckinney/painted-tree-50/easton/3941-attwater-street/
+2026-12-08 10:21,Coventry Homes,2112 Havannah Court,Mustang Lakes 74,Celina,899990,927175,-27185,50,2,https://www.coventryhomes.com/new-homes/tx/celina/mustang-lakes-74/tuscola/2112-havannah-court/
+2026-12-08 10:21,D.R. Horton,902 Milkweed Dr,Waterbend,Euless,434240,454240,-20000,50,1,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/902-milkweed-dr
+2026-12-08 10:21,Meritage Homes,10545 Colonial Heights Lane,,Fort Worth,470613,472113,-1500,24,1,https://www.meritagehomes.com/state/tx/dallasft-worth/10545-colonial-heights-lane
 2026-12-08 05:09,D.R. Horton,164 Hibiscus Drive,Springhill South,Boyd,265990,265990,0,50,0,https://www.drhorton.com/texas/fort-worth/boyd/springhill-south/qmis/164-hibiscus-drive
 2026-12-08 05:09,D.R. Horton,152 Hibiscus Drive,Springhill South,Boyd,266990,266990,0,50,0,https://www.drhorton.com/texas/fort-worth/boyd/springhill-south/qmis/152-hibiscus-drive
 2026-12-08 05:09,D.R. Horton,901 Boll Weevil Drive,Lankford Farms,Cleburne,269990,274990,-5000,50,1,https://www.drhorton.com/texas/fort-worth/cleburne/lankford-farms/qmis/901-boll-weevil-drive
@@ -145,7 +163,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-03 15:50,D.R. Horton,2709 Flowers Drive,Eagle Creek,Denton,389990,412990,-23000,43,1,https://www.drhorton.com/texas/fort-worth/denton/eagle-creek/qmis/2709-flowers-drive
 2026-12-03 13:51,Highland Homes,1613 Primms Place,Wellington,,480000,494999,-14999,45,2,https://www.highlandhomes.com/dfw/ft-worth/wellington/844-034
 2026-12-03 13:51,K. Hovnanian Homes,1283 Butterfly Dale Drive,Elevon,Lavon,499000,519000,-20000,45,1,https://www.khov.com/new-construction-homes/texas/lavon/elevon/mykonos-1283-butterfly-dale-drive-0111/
-2026-12-03 13:51,D.R. Horton,2801 Flowers Drive,Eagle Creek,Denton,359960,373630,-13670,45,2,https://www.drhorton.com/texas/fort-worth/denton/eagle-creek/qmis/2801-flowers-drive
 2026-12-03 13:51,D.R. Horton,2700 Flowers Drive,Eagle Creek,Denton,369990,384990,-15000,45,1,https://www.drhorton.com/texas/fort-worth/denton/eagle-creek/qmis/2700-flowers-drive
 2026-12-03 13:51,D.R. Horton,2901 Hornbill Street,Eagle Creek,Denton,369950,386990,-17040,45,2,https://www.drhorton.com/texas/fort-worth/denton/eagle-creek/qmis/2901-hornbill-street
 2026-12-03 13:51,D.R. Horton,185 Sage Road,Springhill South,Boyd,280990,280990,0,37,0,https://www.drhorton.com/texas/fort-worth/boyd/springhill-south/qmis/185-sage-road
@@ -474,6 +491,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-23 23:59,David Weekley Homes,5624 Legacy Park,Whyburn 100,Flower Mound,1468761,1468761,0,7,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/flower-mound/whyburn-100/19740016
 2026-11-23 22:59,HistoryMaker Homes,613 Wicklow Court,Hillside Village,Celina,388900,389990,-1090,36,1,https://www.historymaker.com/new-homes/dallas-fort-worth/celina/hillside-village/613-wicklow-court
 2026-11-23 22:59,D.R. Horton,4931 Simmental Drive,Eden Ranch,Arlington,479990,487990,-8000,36,1,https://www.drhorton.com/texas/fort-worth/arlington/eden-ranch/qmis/4931-simmental-drive
+2026-11-23 22:59,D.R. Horton,902 Milkweed Dr,Waterbend,Euless,434240,454240,-20000,36,1,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/902-milkweed-dr
 2026-11-23 22:59,D.R. Horton,1509 Sheldon Drive,Parkerville Meadows,DeSoto,364990,364990,0,36,0,https://www.drhorton.com/texas/dallas/desoto/parkerville-meadows/qmis/1509-sheldon-drive
 2026-11-23 22:59,D.R. Horton,154 Davis Lane,The Hills at Reunion,Newark,284990,284990,0,36,0,https://www.drhorton.com/texas/fort-worth/newark/the-hills-at-reunion/qmis/154-davis-lane
 2026-11-23 22:59,D.R. Horton,9521 Sage Wood Lane,Prairie Oaks,Oak Point,369990,369990,0,36,0,https://www.drhorton.com/texas/dallas/oak-point/prairie-oaks/qmis/9521-sage-wood-ln
@@ -709,7 +727,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-17 16:20,Beazer Homes,3908 Turquoise Avenue,Chalk Hill,Celina,337990,363404,-25414,29,3,https://www.beazer.com/dallas-TX/celina/chalk-hill/teton/3813
 2026-11-17 16:20,Beazer Homes,2220 Corbera Drive,Valencia on the Lake,Little Elm,469990,490080,-20090,29,1,https://www.beazer.com/dallas-TX/little-elm/valencia-on-the-lake/avalon/1330
 2026-11-17 16:20,Meritage Homes,3224 Scorpion Lane,,Fort Worth,353343,362843,-9500,29,2,https://www.meritagehomes.com/state/tx/dallasft-worth/3224-scorpion-lane
-2026-11-17 12:17,Coventry Homes,3200 Philly Street,Mustang Lakes 40,Celina,528888,547990,-19102,29,1,https://www.coventryhomes.com/new-homes/tx/celina/mustang-lakes-40/kenedy/3200-philly-street/
 2026-11-17 12:17,M/I Homes,1705 Deciduous Drive,Sanderos,Fort Worth,369990,382990,-13000,29,3,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/fort-worth/sanderos/moscoso-plan/1705-deciduous-drive
 2026-11-17 08:47,Highland Homes,9809 Oak Glade Drive,Landmark,Denton,599000,624000,-25000,29,1,https://www.highlandhomes.com/dfw/denton/landmark/8005-014
 2026-11-17 08:47,D.R. Horton,4158 Waldron Trl,Lakewood Trails,Forney,376590,376590,0,29,0,https://www.drhorton.com/texas/dallas/forney/lakewood-trails/qmis/4158-waldron-trl
