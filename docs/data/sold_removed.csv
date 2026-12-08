@@ -1,4 +1,24 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-08 14:53,Trophy Signature Homes,928 Dewy Lake Place,Elevon,Lavon,389990,419990,-30000,50,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/elevon/928-dewy-lake-place
+2026-12-08 14:53,D.R. Horton,1667 Mantle Road,Crane Crossing,Crandall,268740,278740,-10000,50,1,https://www.drhorton.com/texas/dallas/crandall/crane-crossing/qmis/1667-mantle-road
+2026-12-08 14:53,D.R. Horton,1822 Nestling Street,Crane Crossing,Crandall,287890,297890,-10000,50,1,https://www.drhorton.com/texas/dallas/crandall/crane-crossing/qmis/1822-nestling-street
+2026-12-08 14:53,D.R. Horton,10765 Black Onyx Drive,Rock Creek West,Fort Worth,354990,363990,-9000,50,1,https://www.drhorton.com/texas/fort-worth/fort-worth/rock-creek-west/qmis/10765-black-onyx-drive
+2026-12-08 14:53,D.R. Horton,131 Pheasant Run Road,Northspur,Terrell,298990,303990,-5000,50,1,https://www.drhorton.com/texas/dallas/terrell/northspur/qmis/131-pheasant-run-road
+2026-12-08 14:53,D.R. Horton,201 Van Horn Drive,Northspur,Terrell,307490,312490,-5000,50,1,https://www.drhorton.com/texas/dallas/terrell/northspur/qmis/201-van-horn-drive
+2026-12-08 14:53,D.R. Horton,1205 Dry Brook Way,Winchester Crossing,Princeton,276490,271490,5000,50,0,https://www.drhorton.com/texas/dallas/princeton/winchester-crossing/qmis/1205-dry-brook-way
+2026-12-08 14:53,D.R. Horton,2101 Crockett Way,Woods at Lindsey Place,Anna,304990,327990,-23000,50,1,https://www.drhorton.com/texas/dallas/anna/woods-at-lindsey-place/qmis/2101-crockett-way
+2026-12-08 14:53,D.R. Horton,121 Ringtrail Drive,Bluestem,Rhome,399985,436240,-36255,50,1,https://www.drhorton.com/texas/fort-worth/rhome/bluestem/qmis/121-ringtrail-drive
+2026-12-08 14:53,D.R. Horton,205 Tall Cedar Way,Arbor Trails South,Princeton,210975,212975,-2000,50,1,https://www.drhorton.com/texas/dallas/princeton/arbor-trails-south/qmis/205-tall-cedar-way
+2026-12-08 14:53,D.R. Horton,2013 Whispering Ln,Windchime,Celina,299990,331890,-31900,49,2,https://www.drhorton.com/texas/dallas/celina/windchime/qmis/2013-whispering-ln
+2026-12-08 14:53,D.R. Horton,1203 Dry Brook Way,Winchester Crossing,Princeton,330990,405990,-75000,49,1,https://www.drhorton.com/texas/dallas/princeton/winchester-crossing/qmis/1203-dry-brook-way
+2026-12-08 14:53,D.R. Horton,2620 Ocean View Drive,Wildcat Ranch,Crandall,282740,319740,-37000,46,2,https://www.drhorton.com/texas/dallas/crandall/wildcat-ranch/qmis/2620-ocean-view-drive
+2026-12-08 14:53,D.R. Horton,5743 Sunshine Lane,Wildcat Ranch,Crandall,248740,288740,-40000,46,2,https://www.drhorton.com/texas/dallas/crandall/wildcat-ranch/qmis/5743-sunshine-lane
+2026-12-08 14:53,D.R. Horton,189 Sage Road,Springhill South,Boyd,263990,263990,0,42,0,https://www.drhorton.com/texas/fort-worth/boyd/springhill-south/qmis/189-sage-road
+2026-12-08 14:53,D.R. Horton,6969 Burning Way,Fireside By the Lake,Garland,523510,523510,0,21,0,https://www.drhorton.com/texas/dallas/garland/fireside-by-the-lake/qmis/6969-burning-way
+2026-12-08 14:53,Coventry Homes,4309 Boykin Avenue,Painted Tree 70,McKinney,929990,949990,-20000,50,1,https://www.coventryhomes.com/new-homes/tx/mckinney/painted-tree-70/ames/4309-boykin-avenue/
+2026-12-08 14:53,Meritage Homes,3224 Romero Plaza,,Fort Worth,292593,295093,-2500,50,1,https://www.meritagehomes.com/state/tx/dallasft-worth/3224-romero-plaza
+2026-12-08 14:53,Meritage Homes,1579 Coldwater Way,,Crandall,320103,326603,-6500,50,2,https://www.meritagehomes.com/state/tx/dallasft-worth/1579-coldwater-way
+2026-12-08 14:53,David Weekley Homes,4235 Elk Hair Drive,Creekshaw Gardens,Royse City,384990,384990,0,49,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/royse-city/creekshaw-gardens/19370064
 2026-12-08 10:21,Highland Homes,2025 Beavers Bend Drive,The Parks at Wilson Creek,Celina,699000,720278,-21278,50,1,https://www.highlandhomes.com/dfw/celina/the-parks-at-wilson-creek/830-112
 2026-12-08 10:21,Trophy Signature Homes,1521 Wild Plum Way,Lone Oak,Alvarado,306990,314990,-8000,50,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1521-wild-plum-way
 2026-12-08 10:21,Trophy Signature Homes,1942 Paddock Lane,Stonehaven,Seagoville,294990,307990,-13000,50,3,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/1942-paddock-lane
@@ -940,6 +960,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-10 07:11,Beazer Homes,3032 Hollybrook Lane,The Villages of Hurricane Creek,Anna,409990,434990,-25000,21,1,https://www.beazer.com/dallas-TX/anna/the-villages-of-hurricane-creek/rainier/0814
 2026-11-10 07:11,D.R. Horton,239 Whispering Pine Drive,Wildwood,Royse City,256490,266490,-10000,22,1,https://www.drhorton.com/texas/dallas/royse-city/wildwood/qmis/239-whispering-pine-drive
 2026-11-10 07:11,D.R. Horton,304 Buttonwood Drive,Wildwood,Royse City,256490,266490,-10000,22,1,https://www.drhorton.com/texas/dallas/royse-city/wildwood/qmis/304-buttonwood-drive
+2026-11-10 07:11,D.R. Horton,205 Tall Cedar Way,Arbor Trails South,Princeton,255130,212975,42155,22,1,https://www.drhorton.com/texas/dallas/princeton/arbor-trails-south/qmis/205-tall-cedar-way
 2026-11-10 07:11,D.R. Horton,221 Tall Cedar Way,Arbor Trails South,Princeton,214990,213990,1000,22,1,https://www.drhorton.com/texas/dallas/princeton/arbor-trails-south/qmis/221-tall-cedar-way
 2026-11-10 07:11,D.R. Horton,6929 Jessamine Dr,Arbor Trails South,Princeton,235990,240990,-5000,22,1,https://www.drhorton.com/texas/dallas/princeton/arbor-trails-south/qmis/6929-jessamine-dr
 2026-11-10 07:11,D.R. Horton,122 Pheasant Run Road,Northspur,Terrell,267490,293990,-26500,19,1,https://www.drhorton.com/texas/dallas/terrell/northspur/qmis/122-pheasant-run-road
@@ -1282,6 +1303,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-29 16:38,D.R. Horton,910 Milkweed Dr,Waterbend,Euless,429990,429990,0,10,0,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/910-milkweed-dr
 2026-10-29 16:38,David Weekley Homes,9504 Dahlia Boulevard,Talia,Mesquite,359990,359990,0,9,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/mesquite/talia/19810031
 2026-10-29 14:40,D.R. Horton,928 Jefferson Way,Hanolley Hills,Sherman,274990,274990,0,10,0,https://www.drhorton.com/texas/dallas/sherman/hanolley-hills/qmis/928-jefferson-way
+2026-10-29 14:40,D.R. Horton,205 Tall Cedar Way,Arbor Trails South,Princeton,205975,212975,-7000,10,1,https://www.drhorton.com/texas/dallas/princeton/arbor-trails-south/qmis/205-tall-cedar-way
 2026-10-29 08:32,Coventry Homes,211 Harmony Way,Pecan Square 60,Northlake,815436,815436,0,10,0,https://www.coventryhomes.com/new-homes/tx/northlake/pecan-square-60/lockhart/211-harmony-way/
 2026-10-29 08:32,Bloomfield Homes,1320 Clear Fork Street,Arrowbrooke,Aubrey,669000,669000,0,10,0,https://www.bloomfieldhomes.com/new-homes/tx/aubrey/arrowbrooke/bellflower-iv/1320-clear-fork-street/
 2026-10-29 08:32,Bloomfield Homes,837 Turnbull Avenue,Wildflower Ranch 60 65,Justin,569782,569782,0,10,0,https://www.bloomfieldhomes.com/new-homes/tx/fort-worth/wildflower-ranch-60-65/spring-cress-ii/837-turnbull-avenue/
