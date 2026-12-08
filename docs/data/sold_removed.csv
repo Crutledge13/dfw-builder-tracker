@@ -1,4 +1,17 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-08 05:09,D.R. Horton,164 Hibiscus Drive,Springhill South,Boyd,265990,265990,0,50,0,https://www.drhorton.com/texas/fort-worth/boyd/springhill-south/qmis/164-hibiscus-drive
+2026-12-08 05:09,D.R. Horton,152 Hibiscus Drive,Springhill South,Boyd,266990,266990,0,50,0,https://www.drhorton.com/texas/fort-worth/boyd/springhill-south/qmis/152-hibiscus-drive
+2026-12-08 05:09,D.R. Horton,901 Boll Weevil Drive,Lankford Farms,Cleburne,269990,274990,-5000,50,1,https://www.drhorton.com/texas/fort-worth/cleburne/lankford-farms/qmis/901-boll-weevil-drive
+2026-12-08 05:09,D.R. Horton,2800 Hawk Drive,Eagle Creek,Denton,404485,417990,-13505,50,1,https://www.drhorton.com/texas/fort-worth/denton/eagle-creek/qmis/2800-hawk-drive
+2026-12-08 05:09,D.R. Horton,2513 Fairweather Dr,Legacy Hills,Celina,304990,321490,-16500,50,1,https://www.drhorton.com/texas/dallas/celina/legacy-hills/qmis/2513-fairweather-dr
+2026-12-08 05:09,D.R. Horton,2521 Pikes Peak Way,Legacy Hills,Celina,346490,341490,5000,50,0,https://www.drhorton.com/texas/dallas/celina/legacy-hills/qmis/2521-pikes-peak-way
+2026-12-08 05:09,D.R. Horton,160 Tributary Lane,Dry Creek,Bridgeport,259990,272990,-13000,50,1,https://www.drhorton.com/texas/fort-worth/bridgeport/dry-creek/qmis/160-tributary-lane
+2026-12-08 05:09,D.R. Horton,168 Tributary Lane,Dry Creek,Bridgeport,264990,280990,-16000,50,1,https://www.drhorton.com/texas/fort-worth/bridgeport/dry-creek/qmis/168-tributary-lane
+2026-12-08 05:09,D.R. Horton,150 Davis Lane,The Hills at Reunion,Newark,314990,314990,0,50,0,https://www.drhorton.com/texas/fort-worth/newark/the-hills-at-reunion/qmis/150-davis-lane
+2026-12-08 05:09,D.R. Horton,157 Tumbleweed Drive,The Hills at Reunion,Newark,343590,339990,3600,50,0,https://www.drhorton.com/texas/fort-worth/newark/the-hills-at-reunion/qmis/157-tumbleweed-drive
+2026-12-08 05:09,D.R. Horton,2540 Pikes Peak Way,Legacy Hills,Celina,304990,324390,-19400,42,2,https://www.drhorton.com/texas/dallas/celina/legacy-hills/qmis/2540-pikes-peak-way
+2026-12-08 05:09,D.R. Horton,2008 Reveille Way,Northspur,Terrell,357990,357990,0,38,0,http://www.drhorton.com/texas/dallas/terrell/northspur/qmis/2008-reveille-way
+2026-12-08 05:09,David Weekley Homes,1100 Rosemary Lane,Karis Cottage Series,Crowley,390000,390000,0,48,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/crowley/karis-cottage-series/19840030
 2026-12-07 22:04,Highland Homes,5948 Ruth Anne Lane,Ventana,,595925,595925,0,5,0,https://www.highlandhomes.com/dfw/ft-worth/ventana/862-001
 2026-12-07 22:04,Highland Homes,5960 Ruth Anne Lane,Ventana,,747540,747540,0,5,0,https://www.highlandhomes.com/dfw/ft-worth/ventana/854-001
 2026-12-07 22:04,Trophy Signature Homes,860 Wisteria Lane,Trails of Lavon,Lavon,284990,294990,-10000,39,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/trails-of-lavon/860-wisteria-lane
@@ -453,7 +466,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-23 23:59,Highland Homes,3333 Pink Petal Drive,Goodland,Venus,645000,660000,-15000,36,1,https://www.highlandhomes.com/dfw/venus/goodland/8003-018
 2026-11-23 23:59,Highland Homes,4444 Lamplights Drive,Mosaic,Celina,669998,669998,0,36,0,https://www.highlandhomes.com/dfw/celina/mosaic/8009-013
 2026-11-23 23:59,D.R. Horton,1640 Mantle Road,Crane Crossing,Crandall,313740,313740,0,36,0,https://www.drhorton.com/texas/dallas/crandall/crane-crossing/qmis/1640-mantle-road
-2026-11-23 23:59,D.R. Horton,1644 Mantle Road,Crane Crossing,Crandall,279740,279740,0,36,0,https://www.drhorton.com/texas/dallas/crandall/crane-crossing/qmis/1644-mantle-road
 2026-11-23 23:59,D.R. Horton,3310 Twilight Trail,Maplewood Meadows,Rowlett,238490,238490,0,36,0,https://www.drhorton.com/texas/dallas/talty/maplewood-meadows/qmis/3310-twilight-trail
 2026-11-23 23:59,D.R. Horton,3344 Pier View Street,Lakeview Pointe,Grand Prairie,454340,454340,0,36,0,https://www.drhorton.com/texas/fort-worth/grand-prairie/lakeview-pointe/qmis/3344-pier-view-street
 2026-11-23 23:59,D.R. Horton,125 Lantern Road,Trailstone,Caddo Mills,339590,339590,0,36,0,https://www.drhorton.com/texas/dallas/caddo-mills/trailstone/qmis/125-lantern-road
