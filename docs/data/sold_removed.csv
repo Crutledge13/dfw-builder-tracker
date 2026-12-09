@@ -1,4 +1,21 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-09 10:06,Century Communities,1017 Park Oak Lane,Miraverde South,Crowley,324888,349900,-25012,51,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/crowley/miraverde-south/lots/20214-1017-park-oak-lane
+2026-12-09 10:06,D.R. Horton,1049 Standing Point Drive,Rosewood at Beltmill,Fort Worth,367250,390250,-23000,39,1,https://www.drhorton.com/texas/fort-worth/fort-worth/rosewood-at-beltmill/qmis/1049-standing-point-drive
+2026-12-09 10:06,Bloomfield Homes,215 Navajo Trail,Sunset Ridge,Alvarado,397990,404900,-6910,51,2,https://www.bloomfieldhomes.com/new-homes/tx/alvarado/sunset-ridge/rockcress/215-navajo-trail/
+2026-12-09 10:06,Bloomfield Homes,3309 Creekhollow Court,Glenwood Meadows,Denton,609990,619990,-10000,51,1,https://www.bloomfieldhomes.com/new-homes/tx/denton/glenwood-meadows/magnolia-ii/3309-creekhollow-court/
+2026-12-09 10:06,Bloomfield Homes,321 Atlas Cedar Drive,Maplewood,Glenn Heights,504990,509990,-5000,51,1,https://www.bloomfieldhomes.com/new-homes/tx/glenn-heights/maplewood/violet-iv/321-atlas-cedar-drive/
+2026-12-09 10:06,Bloomfield Homes,550 Pearly Top Drive,Maplewood,Glenn Heights,449990,458990,-9000,51,1,https://www.bloomfieldhomes.com/new-homes/tx/glenn-heights/maplewood/cypress-ii/550-pearly-top-drive/
+2026-12-09 10:06,Bloomfield Homes,1951 Evergreen Lane,Maplewood,Glenn Heights,422990,422990,0,51,0,https://www.bloomfieldhomes.com/new-homes/tx/glenn-heights/maplewood/hawthorne/1951-evergreen-lane/
+2026-12-09 10:06,Bloomfield Homes,153 Chapowits Drive,Coyote Crossing,Godley,589990,599990,-10000,51,1,https://www.bloomfieldhomes.com/new-homes/tx/godley/coyote-crossing/bellflower-iii/153-chapowits-drive/
+2026-12-09 10:06,Bloomfield Homes,12713 Buckshot Drive,Coyote Crossing,Godley,509990,509990,0,51,0,https://www.bloomfieldhomes.com/new-homes/tx/godley/coyote-crossing/primrose-fe/12713-buckshot-drive/
+2026-12-09 10:06,Bloomfield Homes,2003 Ainsley Drive,Somerset Classic 70s 80s,Mansfield,529990,589990,-60000,51,6,https://www.bloomfieldhomes.com/new-homes/tx/mansfield/somerset-classic-70s-80s/caraway/2003-ainsley-drive/
+2026-12-09 10:06,Bloomfield Homes,3344 Hollow Falls Place,Ridge Ranch Classic 60,Mesquite,485990,485990,0,51,0,https://www.bloomfieldhomes.com/new-homes/tx/mesquite/ridge-ranch-classic-60/rockcress/3344-hollow-falls-place/
+2026-12-09 10:06,Meritage Homes,3506 Buffalo Creek Drive,,Farmersville,377597,407097,-29500,51,3,https://www.meritagehomes.com/state/tx/dallasft-worth/3506-buffalo-creek-drive
+2026-12-09 10:06,Meritage Homes,3519 Bastrop Drive,,Farmersville,293018,312018,-19000,51,4,https://www.meritagehomes.com/state/tx/dallasft-worth/3519-bastrop-drive
+2026-12-09 10:06,Meritage Homes,907 Angel Street,,Josephine,309794,322294,-12500,51,2,https://www.meritagehomes.com/state/tx/dallasft-worth/907-angel-street
+2026-12-09 10:06,Meritage Homes,3409 Richmond Dr.,,Farmersville,285728,307228,-21500,51,4,https://www.meritagehomes.com/state/tx/dallasft-worth/3409-richmond-dr
+2026-12-09 10:06,Meritage Homes,3514 Bastrop Drive,,Farmersville,256344,270344,-14000,45,4,https://www.meritagehomes.com/state/tx/dallasft-worth/3514-bastrop-drive
+2026-12-09 10:06,David Weekley Homes,8717 Chestnut Lane,Treeline,Justin,499000,525000,-26000,50,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/justin/treeline/19460023
 2026-12-09 01:50,Highland Homes,2716 Railway Street,Meraki,McLendon-Chisholm,575000,575000,0,51,0,https://www.highlandhomes.com/dfw/mclendon-chisholm/meraki/8017-020
 2026-12-09 01:50,David Weekley Homes,9512 Dahlia Boulevard,Talia Cottage Series,Mesquite,409990,409990,0,49,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/mesquite/talia-cottage-series/19820021
 2026-12-09 00:11,Trophy Signature Homes,884 Wisteria Lane,Trails of Lavon,Lavon,284990,299990,-15000,40,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/trails-of-lavon/884-wisteria-lane
@@ -724,6 +741,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-17 22:17,Beazer Homes,2601 Spade Street,Churchill,Anna,374990,399990,-25000,12,1,https://www.beazer.com/dallas-TX/anna/churchill/sage/2225
 2026-11-17 22:17,Perry Homes,2921 Genuine Risk Court,Mustang Lakes 50,Celina,816900,806900,10000,30,0,https://www.perryhomes.com/new-homes/texas/dallas/mustang-lakes/mustang-lakes-50/2921-genuine-risk-court
 2026-11-17 22:17,Perry Homes,1020 Canyon Drive,Terraces 62,Rockwall,736900,757900,-21000,13,1,https://www.perryhomes.com/new-homes/texas/dallas/terraces/terraces-62/1020-canyon-drive
+2026-11-17 22:17,David Weekley Homes,8717 Chestnut Lane,Treeline,Justin,499000,525000,-26000,28,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/justin/treeline/19460023
 2026-11-17 19:31,Coventry Homes,2625 Starlight Trail,Pecan Square 50,Northlake,574990,624990,-50000,30,2,https://www.coventryhomes.com/new-homes/tx/northlake/pecan-square-50/mineola/2625-starlight-trail/
 2026-11-17 19:31,Beazer Homes,2224 Corbera Drive,Valencia on the Lake,Little Elm,569990,599990,-30000,29,1,https://www.beazer.com/dallas-TX/little-elm/valencia-on-the-lake/summerfield/1329
 2026-11-17 19:31,Beazer Homes,7123 Mallow Lane,Goodland,Midlothian,485990,489990,-4000,29,1,https://www.beazer.com/dallas-TX/midlothian/goodland/avalon3/1504
