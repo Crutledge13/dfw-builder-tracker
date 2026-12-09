@@ -1,4 +1,12 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-09 15:44,Trophy Signature Homes,705 Sierra Ridge,Trails of Lavon,Lavon,383490,393490,-10000,40,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/trails-of-lavon/705-sierra-ridge
+2026-12-09 15:44,D.R. Horton,401 Sunday Silence Way,Saratoga,Granbury,307990,307990,0,51,0,https://www.drhorton.com/texas/fort-worth/granbury/saratoga/qmis/401-sunday-silence-way
+2026-12-09 15:44,D.R. Horton,509 Saddle Blanket Drive,Waverly Estates,Josephine,272600,282600,-10000,51,1,https://www.drhorton.com/texas/dallas/josephine/waverly-estates/qmis/509-saddle-blanket-drive
+2026-12-09 15:44,Coventry Homes,3021 Keenland Parkway,South Pointe 55,Mansfield,499990,539990,-40000,51,1,https://www.coventryhomes.com/new-homes/tx/mansfield/south-pointe-55/tatum/3021-keenland-parkway/
+2026-12-09 15:44,Coventry Homes,2307 Burton Street,South Pointe 55,Mansfield,494990,524990,-30000,51,1,https://www.coventryhomes.com/new-homes/tx/mansfield/south-pointe-55/tatum/2307-burton-street/
+2026-12-09 15:44,Coventry Homes,4817 Sandbrock Parkway,Sandbrock Ranch,Aubrey,539990,599990,-60000,51,4,https://www.coventryhomes.com/new-homes/tx/aubrey/sandbrock-ranch/easton/4817-sandbrock-parkway/
+2026-12-09 15:44,Beazer Homes,8604 Treeline Parkway,Treeline,Justin,430105,430105,0,51,0,https://www.beazer.com/dallas-TX/justin/treeline/brazos/2210
+2026-12-09 15:44,David Weekley Homes,7542 Epiphany Way,Goodland Garden Series,Prairie Ridge,363990,399990,-36000,50,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/grand-prairie/goodland-garden-series/19970006
 2026-12-09 10:06,Century Communities,1017 Park Oak Lane,Miraverde South,Crowley,324888,349900,-25012,51,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/crowley/miraverde-south/lots/20214-1017-park-oak-lane
 2026-12-09 10:06,D.R. Horton,1049 Standing Point Drive,Rosewood at Beltmill,Fort Worth,367250,390250,-23000,39,1,https://www.drhorton.com/texas/fort-worth/fort-worth/rosewood-at-beltmill/qmis/1049-standing-point-drive
 2026-12-09 10:06,Bloomfield Homes,215 Navajo Trail,Sunset Ridge,Alvarado,397990,404900,-6910,51,2,https://www.bloomfieldhomes.com/new-homes/tx/alvarado/sunset-ridge/rockcress/215-navajo-trail/
@@ -1606,6 +1614,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-22 19:05,First Texas Homes,200 Cheyenne Mountain Dr,,Ovilla,799950,799950,0,4,0,https://www.firsttexashomes.com/community/ovilla/16519/broadmoor-estates/5000154/200-cheyenne-mountain-dr-ovilla-tx-75154/
 2026-10-22 19:05,Meritage Homes,3057 O Pines Drive,,Farmersville,241690,241690,0,4,0,https://www.meritagehomes.com/state/tx/dallasft-worth/3057-o-pines-drive
 2026-10-22 19:05,Meritage Homes,6002 Timberhurst Drive,,McKinney,350688,350688,0,3,0,https://www.meritagehomes.com/state/tx/dallasft-worth/6002-timberhurst-drive
+2026-10-22 17:19,David Weekley Homes,7542 Epiphany Way,Goodland Garden Series,Prairie Ridge,399990,399990,0,2,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/grand-prairie/goodland-garden-series/19970006
 2026-10-22 15:45,Highland Homes,1951 Benedetto Way,Sonoma Verde,McLendon-Chisholm,575000,575000,0,3,0,https://www.highlandhomes.com/dfw/mclendon-chisholm/sonoma-verde/807-112
 2026-10-22 15:45,D.R. Horton,2233 Johnny Cash Drive,Longhorn Estates,Fort Worth,325290,325290,0,3,0,https://www.drhorton.com/texas/fort-worth/fort-worth/longhorn-estates/qmis/2233-johnny-cash-drive
 2026-10-22 15:45,D.R. Horton,1312 Denim Street,Hickory Grove,Denton,269990,269990,0,3,0,https://www.drhorton.com/texas/fort-worth/denton/hickory-grove/qmis/1312-denim-street
