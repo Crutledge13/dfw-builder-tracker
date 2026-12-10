@@ -1,4 +1,12 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-10 08:45,Trophy Signature Homes,2720 Auburn Court,Lowry Trails,Princeton,284990,284990,0,52,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/lowry-trails/2720-auburn-court
+2026-12-10 08:45,D.R. Horton,1405 Wood Vine Drive,Prairie Oaks,Oak Point,364990,364990,0,52,0,https://www.drhorton.com/texas/dallas/oak-point/prairie-oaks/qmis/1405-wood-vine-dr
+2026-12-10 08:45,D.R. Horton,1624 Buckskin Road,Prairie Oaks,Oak Point,379990,379990,0,37,0,https://www.drhorton.com/texas/dallas/oak-point/prairie-oaks/qmis/1624-buckskin-road
+2026-12-10 08:45,Coventry Homes,1009 Malachite Way,Chaparral Park 50,Oak Point,499990,523990,-24000,52,3,https://www.coventryhomes.com/new-homes/tx/oak-point/chaparral-park-50/goodlow/1009-malachite-way/
+2026-12-10 08:45,Coventry Homes,4449 Misty Shadows Drive,Hulen Trails 60,Fort Worth,449990,474990,-25000,52,1,https://www.coventryhomes.com/new-homes/tx/fort-worth/hulen-trails-60/delta-1/4449-misty-shadows-drive/
+2026-12-10 08:45,Bloomfield Homes,4516 Brentfield Drive,Hulen Trails,Fort Worth,364990,380152,-15162,52,1,https://www.bloomfieldhomes.com/new-homes/tx/fort-worth/hulen-trails/redbud/4516-brentfield-drive/
+2026-12-10 08:45,Meritage Homes,6107 Cow Town Trail,,McKinney,357836,357836,0,4,0,https://www.meritagehomes.com/state/tx/dallasft-worth/6107-cow-town-trail
+2026-12-10 08:45,M/I Homes,2909 Classical Drive,Vintage Village,Argyle,547990,547990,0,52,0,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/argyle/vintage-village/addison-plan/2909-classical-drive
 2026-12-10 03:58,Trophy Signature Homes,2726 Auburn Court,Lowry Trails,Princeton,319990,324990,-5000,41,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/lowry-trails/2726-auburn-court
 2026-12-10 03:58,D.R. Horton,1605 Denim Street,Hickory Grove,Denton,299535,313035,-13500,27,1,https://www.drhorton.com/texas/fort-worth/denton/hickory-grove/qmis/1605-denim-street
 2026-12-10 03:58,D.R. Horton,10409 Sunset Shore Drive,Lakeview Pointe,Grand Prairie,473240,473240,0,23,0,https://www.drhorton.com/texas/fort-worth/grand-prairie/lakeview-pointe/qmis/10409-sunset-shore-drive
@@ -385,7 +393,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-30 23:08,Highland Homes,2691 Douglas Lane,Star Trail,Prosper,980120,1099120,-119000,43,2,https://www.highlandhomes.com/dfw/prosper/star-trail/137-263
 2026-11-30 23:08,HistoryMaker Homes,10929 Cacao Drive,Palmilla Springs,Fort Worth,364900,364900,0,34,0,https://www.historymaker.com/new-homes/dallas-fort-worth/fort-worth/palmilla-springs/10929-cacao-drive-70
 2026-11-30 23:08,K. Hovnanian Homes,912 Wood Duck Ct.,Heath Golf Yacht,Heath,599000,639000,-40000,43,1,https://www.khov.com/new-construction-homes/texas/heath/heath-golf-yacht/mykonos-912-wood-duck-ct-0027/
-2026-11-30 23:08,K. Hovnanian Homes,2605 Ackley Lane,Kreymer at the Park,Wylie,585000,585000,0,43,0,https://www.khov.com/new-construction-homes/texas/wylie/kreymer-at-the-park/cordoba-2605-ackley-lane-0041/
 2026-11-30 23:08,D.R. Horton,337 Deaf Smith Street,Lonestar at Liberty Trails,Justin,309990,319990,-10000,43,1,https://www.drhorton.com/texas/fort-worth/fort-worth/lonestar-at-liberty-trails/qmis/337-deaf-smith-street
 2026-11-30 23:08,D.R. Horton,411 Range Road,Trailstone,Caddo Mills,280490,280490,0,43,0,https://www.drhorton.com/texas/dallas/caddo-mills/trailstone/qmis/411-range-road
 2026-11-30 23:08,David Weekley Homes,3760 Jane Street,Goodland Manor Series,Grand Prairie,572990,699990,-127000,41,3,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/grand-prairie/goodland-manor-series/19950047
