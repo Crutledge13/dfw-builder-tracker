@@ -1,4 +1,14 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-11 15:28,Trophy Signature Homes,4736 Carina Road,Painted Tree,McKinney,584490,599490,-15000,44,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/painted-tree/4736-carina-road
+2026-12-11 15:28,Trophy Signature Homes,6004 Broadacre Drive,Eastridge,McKinney,314990,322990,-8000,43,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/eastridge/6004-broadacre-drive
+2026-12-11 15:28,Coventry Homes,1149 Hitching Post Way,Chaparral Park 50,Oak Point,464990,499990,-35000,53,3,https://www.coventryhomes.com/new-homes/tx/oak-point/chaparral-park-50/carson/1149-hitching-post-way/
+2026-12-11 15:28,Coventry Homes,1309 Whitetail Road,Ramble 50,Celina,626879,626879,0,53,0,https://www.coventryhomes.com/new-homes/tx/celina/ramble-50/mineola/1309-whitetail-road/
+2026-12-11 15:28,Bloomfield Homes,4508 Norcross Lane,Hulen Trails,Fort Worth,424386,440715,-16329,53,1,https://www.bloomfieldhomes.com/new-homes/tx/fort-worth/hulen-trails/woodrose/4508-norcross-lane/
+2026-12-11 15:28,Bloomfield Homes,2509 Carpano Lane,Sonoma Verde,Rockwall,589882,589882,0,53,0,https://www.bloomfieldhomes.com/new-homes/tx/mclendon-chisholm/sonoma-verde/bellflower-ii/2509-carpano-lane/
+2026-12-11 15:28,Bloomfield Homes,4015 Grotto Drive,Waterscape Classic 50s,Royse City,498700,514700,-16000,53,2,https://www.bloomfieldhomes.com/new-homes/tx/royse-city/waterscape-classic-50s/rose-ii/4015-grotto-drive/
+2026-12-11 15:28,Bloomfield Homes,1897 Wellspring Way,The Oasis at North Grove 60,Waxahachie,425000,430000,-5000,32,1,https://www.bloomfieldhomes.com/new-homes/tx/waxahachie/the-oasis-at-north-grove-60/rockcress/1897-wellspring-way/
+2026-12-11 15:28,David Weekley Homes,1424 Dolcetto Drive,Monterra Classics,Fate,574990,579990,-5000,52,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/fate/monterra-classics/19560037
+2026-12-11 15:28,David Weekley Homes,,Encore at Viridian Traditional Series,Arlington,638853,638853,0,2,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/arlington/encore-at-viridian-traditional-series/19100075
 2026-12-11 09:00,Trophy Signature Homes,1941 Paddock Lane,Stonehaven,Seagoville,334990,347490,-12500,53,3,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/1941-paddock-lane
 2026-12-11 09:00,Trophy Signature Homes,1401 Companero Street,Madero,Haslet,351990,362990,-11000,53,3,https://trophysignaturehomes.com/homes/dallas-ft-worth/haslet/madero/1401-companero-street
 2026-12-11 09:00,Trophy Signature Homes,6656 Coyote Valley Trail,Tesoro at Chisholm Trail Ranch,Crowley,424990,424990,0,53,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/crowley/tesoro-at-chisholm-trail-ranch/6656-coyote-valley-trail
@@ -1648,6 +1658,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-25 07:04,Bloomfield Homes,1017 Bearing Street,Waterscape Classic 50s,Royse City,389900,389900,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/royse-city/waterscape-classic-50s/dogwood-iii/1017-bearing-street/
 2026-10-25 07:04,Bloomfield Homes,1034 Watercourse Place,Waterscape Classic 60s,Royse City,549900,549900,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/royse-city/waterscape-classic-60s/rose-ii/1034-watercourse-pl/
 2026-10-25 07:04,Bloomfield Homes,2120 Saint Annes Boulevard,Stone River Glen 50s,Royse City,379076,379076,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/royse-city/stone-river-glen-50s/dogwood/2120-saint-annes-boulevard/
+2026-10-25 07:04,Bloomfield Homes,4015 Grotto Drive,Waterscape Classic 50s,Royse City,514700,514700,0,6,2,https://www.bloomfieldhomes.com/new-homes/tx/royse-city/waterscape-classic-50s/rose-ii/4015-grotto-drive/
 2026-10-25 07:04,Bloomfield Homes,179 Creekside Drive,Sable Creek,Sanger,400000,400000,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/sanger/sable-creek/hawthorne/179-creekside-drive/
 2026-10-25 07:04,Bloomfield Homes,151 Memory Lane,Sunrise at Garden Valley,Waxahachie,650254,650254,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/waxahachie/sunrise-at-garden-valley/lily-iv/151-memory-lane/
 2026-10-25 07:04,Bloomfield Homes,199 Memory Lane,Sunrise at Garden Valley,Waxahachie,529265,529265,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/waxahachie/sunrise-at-garden-valley/hawthorne-ii/199-memory-lane/
