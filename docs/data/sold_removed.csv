@@ -1,4 +1,12 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-11 01:45,Highland Homes,1005 Mumms Field Drive,Wildflower Ranch,Fort Worth,599000,624990,-25990,53,1,https://www.highlandhomes.com/dfw/ft-worth/wildflower-ranch/818-050
+2026-12-11 01:45,Highland Homes,2405 Red Hen Lane,Walsh,Aledo,794000,794000,0,53,0,https://www.highlandhomes.com/dfw/aledo/walsh/214-195
+2026-12-11 01:45,HistoryMaker Homes,3525 Fathia Lane,Bluffs at Northpointe,Fort Worth,379888,414764,-34876,45,3,https://www.historymaker.com/new-homes/dallas-fort-worth/fort-worth/bluffs-at-northpointe/3525-fathia-lane-63
+2026-12-11 01:45,K. Hovnanian Homes,208 Newman Court,Kreymer at the Park,Wylie,599000,649000,-50000,53,1,https://www.khov.com/new-construction-homes/texas/wylie/kreymer-at-the-park/santa-fe-208-newman-court-0015/
+2026-12-11 01:45,Beazer Homes,1408 Kade Avenue,Chalk Hill,Celina,389990,419990,-30000,52,1,https://www.beazer.com/dallas-TX/celina/chalk-hill/rainier/3503
+2026-12-11 01:45,Meritage Homes,3228 Dustbend Plaza,,Fort Worth,412990,419990,-7000,53,2,https://www.meritagehomes.com/state/tx/dallasft-worth/3228-dustbend-plaza
+2026-12-11 01:45,David Weekley Homes,11725 Wildwood Street,Treeline,Justin,469000,526000,-57000,51,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/justin/treeline/19460043
+2026-12-11 01:45,David Weekley Homes,7534 Anastasia Street,Goodland Garden Series,Prairie Ridge,410444,456706,-46262,51,2,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/grand-prairie/goodland-garden-series/19970025
 2026-12-10 21:53,Highland Homes,7860 Switchwood Lane,Tavolo Park,,667000,669000,-2000,53,2,https://www.highlandhomes.com/dfw/ft-worth/tavolo-park/8007-017
 2026-12-10 21:53,HistoryMaker Homes,1709 Meadow Crest Drive,Keeneland,Aubrey,349900,354990,-5090,44,1,https://www.historymaker.com/new-homes/dallas-fort-worth/aubrey/keeneland/1709-meadow-crest-drive
 2026-12-10 21:53,HistoryMaker Homes,1648 Edgeway Drive,Keeneland,Aubrey,349990,349990,0,44,0,https://www.historymaker.com/new-homes/dallas-fort-worth/aubrey/keeneland/1648-edgeway-drive
@@ -1256,6 +1264,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-02 18:02,D.R. Horton,1915 Glory Dr,Asher Oaks,Dallas,250490,279325,-28835,14,1,https://www.drhorton.com/texas/dallas/bonham/asher-oaks/qmis/1915-glory-dr
 2026-11-02 18:02,Meritage Homes,201 Decoursey Drive,,Princeton,322660,322660,0,14,0,https://www.meritagehomes.com/state/tx/dallasft-worth/201-decoursey-drive
 2026-11-02 18:02,Meritage Homes,3502 Bridgeport Drive,,Farmersville,232389,242389,-10000,14,1,https://www.meritagehomes.com/state/tx/dallasft-worth/3502-bridgeport-drive
+2026-11-02 15:52,K. Hovnanian Homes,208 Newman Court,,Wylie,649000,649000,0,14,1,
 2026-11-02 15:52,Meritage Homes,3045 O Pines Drive,,Farmersville,245435,245435,0,14,0,https://www.meritagehomes.com/state/tx/dallasft-worth/3045-o-pines-drive
 2026-11-02 15:52,D.R. Horton,2023 Ketchum Lane,Liberty Crossing,Royse City,371490,371490,0,1,0,http://www.drhorton.com/texas/dallas/royse-city/liberty-crossing/qmis/2023-ketchum-lane
 2026-11-02 15:52,D.R. Horton,1325 North Carolina Avenue,Boardwalk,Lancaster,348990,348990,0,14,0,https://www.drhorton.com/texas/dallas/lancaster/boardwalk/qmis/1325-north-carolina-avenue
