@@ -1,4 +1,9 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-11 08:10,Riverside Homebuilders,820 Elmstead Drive,,Fort Worth,359900,376900,-17000,53,3,https://www.riversidehomebuilders.com/quick-move-in/820-elmstead-drive/
+2026-12-11 08:10,Riverside Homebuilders,1007 Perrin Lane,,Van Alstyne,660460,658285,2175,53,0,https://www.riversidehomebuilders.com/quick-move-in/1007-perrin-lane
+2026-12-11 08:10,Riverside Homebuilders,2208 Shamrock Lane,,Weatherford,469900,469900,0,53,0,https://www.riversidehomebuilders.com/quick-move-in/2208-shamrock-lane
+2026-12-11 08:10,D.R. Horton,10625 Diamond Mine Drive,Rock Creek West,Fort Worth,292990,307990,-15000,53,1,https://www.drhorton.com/texas/fort-worth/fort-worth/rock-creek-west/qmis/10625-diamond-mine-drive
+2026-12-11 08:10,Meritage Homes,3413 Richmond Dr.,,Farmersville,281490,297990,-16500,53,3,https://www.meritagehomes.com/state/tx/dallasft-worth/3413-richmond-dr
 2026-12-11 01:45,Highland Homes,1005 Mumms Field Drive,Wildflower Ranch,Fort Worth,599000,624990,-25990,53,1,https://www.highlandhomes.com/dfw/ft-worth/wildflower-ranch/818-050
 2026-12-11 01:45,Highland Homes,2405 Red Hen Lane,Walsh,Aledo,794000,794000,0,53,0,https://www.highlandhomes.com/dfw/aledo/walsh/214-195
 2026-12-11 01:45,HistoryMaker Homes,3525 Fathia Lane,Bluffs at Northpointe,Fort Worth,379888,414764,-34876,45,3,https://www.historymaker.com/new-homes/dallas-fort-worth/fort-worth/bluffs-at-northpointe/3525-fathia-lane-63
@@ -577,6 +582,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-24 10:27,D.R. Horton,4589 Bonney Avenue,Cartwright Mays,Crandall,194490,199490,-5000,36,1,https://www.drhorton.com/texas/dallas/crandall/cartwright-mays/qmis/4589-bonney-avenue
 2026-11-24 10:27,D.R. Horton,4597 Bonney Avenue,Cartwright Mays,Crandall,214990,219990,-5000,36,1,https://www.drhorton.com/texas/dallas/crandall/cartwright-mays/qmis/4597-bonney-avenue
 2026-11-24 10:27,D.R. Horton,9524 Bently Blvd,Silverado,Aubrey,402990,427990,-25000,36,1,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/9524-bently-blvd
+2026-11-24 10:27,D.R. Horton,10625 Diamond Mine Drive,Rock Creek West,Fort Worth,292990,307990,-15000,36,1,https://www.drhorton.com/texas/fort-worth/fort-worth/rock-creek-west/qmis/10625-diamond-mine-drive
 2026-11-24 10:27,D.R. Horton,729 Hart Leaf Lane,Elevon,Lavon,320990,320990,0,20,0,https://www.drhorton.com/texas/dallas/lavon/elevon/qmis/729-hart-leaf-lane
 2026-11-24 10:27,D.R. Horton,4832 Silver Vein Ave,Silverado,Aubrey,325990,325990,0,20,0,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/4832-silver-vein-ave
 2026-11-24 10:27,D.R. Horton,4149 Woodhill Bend Drive,Sunnycreek,Crowley,303990,303990,0,19,0,https://www.drhorton.com/texas/fort-worth/crowley/sunnycreek/qmis/4149-woodhill-bend-drive
@@ -767,6 +773,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-18 15:37,Riverside Homebuilders,10000 Birchpoint Drive,,Fort Worth,434900,434900,0,30,0,https://www.riversidehomebuilders.com/quick-move-in/10000-birchpoint-drive/
 2026-11-18 15:37,Riverside Homebuilders,1237 Frio Drive,,Springtown,329900,339900,-10000,30,2,https://www.riversidehomebuilders.com/quick-move-in/1237-frio-drive/
 2026-11-18 15:37,Riverside Homebuilders,3512 Helena Street,,Gainesville,319900,319900,0,30,0,https://www.riversidehomebuilders.com/quick-move-in/3512-helena-street/
+2026-11-18 15:37,Riverside Homebuilders,820 Elmstead Drive,,Fort Worth,359900,376900,-17000,30,3,https://www.riversidehomebuilders.com/quick-move-in/820-elmstead-drive/
 2026-11-18 15:37,D.R. Horton,901 Crossvine Dr,Waterbend,Euless,450240,470240,-20000,30,1,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/901-crossvine-dr
 2026-11-18 15:37,D.R. Horton,1620 Denim Street,Hickory Grove,Denton,286990,286990,0,30,0,https://www.drhorton.com/texas/fort-worth/denton/hickory-grove/qmis/1620-denim-street
 2026-11-18 15:37,D.R. Horton,2418 Starlight Street,The Preserve at Forum,Grand Prairie,469000,469000,0,30,0,https://www.drhorton.com/texas/fort-worth/grand-prairie/the-preserve-at-forum/qmis/2418-starlight-st
