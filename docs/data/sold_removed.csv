@@ -1,4 +1,12 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-10 17:49,Trophy Signature Homes,1305 Rosaderos Road,Madero,Haslet,381990,384990,-3000,42,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/haslet/madero/1305-rosaderos-road
+2026-12-10 17:49,Century Communities,603 Landry Lane,Overland Grove,Forney,494900,519900,-25000,52,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/forney/overland-grove/estates-series---70-/lots/2m01-603-landry-lane
+2026-12-10 17:49,Century Communities,122 Annabelle Street,Courtland Place,Cleburne,315900,325900,-10000,52,2,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/cleburne/courtland-place/lots/020417-122-annabelle-street
+2026-12-10 17:49,Coventry Homes,732 Cross Oaks Road,Hillstead,Lavon,686990,749990,-63000,52,2,https://www.coventryhomes.com/new-homes/tx/lavon/hillstead/humble/732-cross-oaks-road/
+2026-12-10 17:49,Coventry Homes,4432 Brentfield Drive,Hulen Trails 50,Fort Worth,429990,449990,-20000,52,2,https://www.coventryhomes.com/new-homes/tx/fort-worth/hulen-trails-50/delta/4432-brentfield-drive/
+2026-12-10 17:49,Meritage Homes,3505 Bastrop Drive,,Farmersville,299549,313549,-14000,47,3,https://www.meritagehomes.com/state/tx/dallasft-worth/3505-bastrop-drive
+2026-12-10 17:49,David Weekley Homes,3511 Pink Petal Drive,Goodland Manor Series,Grand Prairie,534990,644990,-110000,51,3,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/grand-prairie/goodland-manor-series/19950006
+2026-12-10 17:49,M/I Homes,3300 Majesty Lane,Kings Way,Denton,376990,383990,-7000,52,2,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/denton/kings-way/pizarro-plan/3300-majesty-lane
 2026-12-10 08:45,Trophy Signature Homes,2720 Auburn Court,Lowry Trails,Princeton,284990,284990,0,52,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/lowry-trails/2720-auburn-court
 2026-12-10 08:45,D.R. Horton,1405 Wood Vine Drive,Prairie Oaks,Oak Point,364990,364990,0,52,0,https://www.drhorton.com/texas/dallas/oak-point/prairie-oaks/qmis/1405-wood-vine-dr
 2026-12-10 08:45,D.R. Horton,1624 Buckskin Road,Prairie Oaks,Oak Point,379990,379990,0,37,0,https://www.drhorton.com/texas/dallas/oak-point/prairie-oaks/qmis/1624-buckskin-road
@@ -1362,7 +1370,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-29 18:56,D.R. Horton,906 Milkweed Dr,Waterbend,Euless,484240,504240,-20000,10,1,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/906-milkweed-dr
 2026-10-29 18:56,Beazer Homes,3930 Condor Drive,Wildcat Ranch,Crandall,259990,274990,-15000,10,1,https://www.beazer.com/dallas-TX/crandall/wildcat-ranch/allegheny2/4037
 2026-10-29 18:56,Meritage Homes,2210 Windy Trail,,Princeton,438885,438885,0,10,0,https://www.meritagehomes.com/state/tx/dallasft-worth/2210-windy-trail
-2026-10-29 16:38,D.R. Horton,910 Milkweed Dr,Waterbend,Euless,429990,429990,0,10,0,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/910-milkweed-dr
 2026-10-29 16:38,David Weekley Homes,9504 Dahlia Boulevard,Talia,Mesquite,359990,359990,0,9,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/mesquite/talia/19810031
 2026-10-29 14:40,D.R. Horton,928 Jefferson Way,Hanolley Hills,Sherman,274990,274990,0,10,0,https://www.drhorton.com/texas/dallas/sherman/hanolley-hills/qmis/928-jefferson-way
 2026-10-29 14:40,D.R. Horton,205 Tall Cedar Way,Arbor Trails South,Princeton,205975,212975,-7000,10,1,https://www.drhorton.com/texas/dallas/princeton/arbor-trails-south/qmis/205-tall-cedar-way
