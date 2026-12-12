@@ -1,4 +1,15 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-11 19:47,Trophy Signature Homes,717 Pescado Way,Terra Vella,Fort Worth,329990,331990,-2000,54,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/dallas-ft-worth/terra-vella/717-pescado-way
+2026-12-11 19:47,Trophy Signature Homes,707 Knox River Drive,Eastridge,McKinney,249990,269990,-20000,54,4,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/eastridge/707-knox-river-drive
+2026-12-11 19:47,D.R. Horton,10613 Diamond Mine Drive,Rock Creek West,Fort Worth,299990,299990,0,54,0,https://www.drhorton.com/texas/fort-worth/fort-worth/rock-creek-west/qmis/10613-diamond-mine-drive
+2026-12-11 19:47,D.R. Horton,10760 Black Onyx Drive,Rock Creek West,Fort Worth,329990,335990,-6000,54,1,https://www.drhorton.com/texas/fort-worth/fort-worth/rock-creek-west/qmis/10760-black-onyx-drive
+2026-12-11 19:47,Bloomfield Homes,913 Endicott Drive,The Oaks,Red Oak,414000,425000,-11000,54,2,https://www.bloomfieldhomes.com/new-homes/tx/red-oak/the-oaks/jasmine/913-endicott-drive-1/
+2026-12-11 19:47,Meritage Homes,3217 Scorpion Lane,,Fort Worth,407990,419990,-12000,54,3,https://www.meritagehomes.com/state/tx/dallasft-worth/3217-scorpion-lane
+2026-12-11 19:47,Meritage Homes,3228 Romero Plaza,,Fort Worth,277233,279733,-2500,54,1,https://www.meritagehomes.com/state/tx/dallasft-worth/3228-romero-plaza
+2026-12-11 19:47,Meritage Homes,2105 Longchamp Lane,,Seagoville,354592,378092,-23500,54,4,https://www.meritagehomes.com/state/tx/dallasft-worth/2105-longchamp-lane
+2026-12-11 19:47,Meritage Homes,205 Decoursey Drive,,Princeton,239467,268467,-29000,54,4,https://www.meritagehomes.com/state/tx/dallasft-worth/205-decoursey-drive
+2026-12-11 19:47,M/I Homes,1275 Wild Cherry Way,Oaklawn,Van Alstyne,308990,329990,-21000,54,5,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/van-alstyne/oaklawn/rosemary-plan/1275-wild-cherry-way
+2026-12-11 19:47,M/I Homes,12512 Sasky Road,Laprelle,Haslet,399990,414990,-15000,54,4,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/fort-worth/laprelle/edmonds-plan/12512-sasky-road
 2026-12-11 15:28,Trophy Signature Homes,4736 Carina Road,Painted Tree,McKinney,584490,599490,-15000,44,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/painted-tree/4736-carina-road
 2026-12-11 15:28,Trophy Signature Homes,6004 Broadacre Drive,Eastridge,McKinney,314990,322990,-8000,43,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/eastridge/6004-broadacre-drive
 2026-12-11 15:28,Coventry Homes,1149 Hitching Post Way,Chaparral Park 50,Oak Point,464990,499990,-35000,53,3,https://www.coventryhomes.com/new-homes/tx/oak-point/chaparral-park-50/carson/1149-hitching-post-way/
@@ -1367,6 +1378,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-31 13:20,Trophy Signature Homes,1943 Paddock Lane,Stonehaven,Seagoville,354990,354990,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/1943-paddock-lane
 2026-10-31 13:20,Trophy Signature Homes,4208 Zoe Lane,Lakehaven,Farmersville,324990,324990,0,10,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/farmersville/lakehaven/4208-zoe-lane
 2026-10-31 13:20,Trophy Signature Homes,10656 Dillon Street,Cibolo Hills West,Fort Worth,315990,315990,0,8,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/fort-worth/cibolo-hills-west/10656-dillon-street
+2026-10-31 10:43,D.R. Horton,10613 Diamond Mine Drive,Rock Creek West,Fort Worth,309990,299990,10000,12,0,https://www.drhorton.com/texas/fort-worth/fort-worth/rock-creek-west/qmis/10613-diamond-mine-drive
 2026-10-31 10:43,D.R. Horton,10805 Bloodstone Drive,Rock Creek West,Fort Worth,319990,319990,0,12,0,https://www.drhorton.com/texas/fort-worth/fort-worth/rock-creek-west/qmis/10805-bloodstone-drive
 2026-10-31 10:43,Bloomfield Homes,3904 Menard Street,Painted Tree Woodland District 50,McKinney,645000,645000,0,12,0,https://www.bloomfieldhomes.com/new-homes/tx/mckinney/painted-tree-woodland-district-50/violet-iv/3904-menard-street-1/
 2026-10-31 10:43,Bloomfield Homes,561 Red Maple Road,The Retreat at North Grove 60,Waxahachie,435000,435000,0,12,0,https://www.bloomfieldhomes.com/new-homes/tx/waxahachie/the-retreat-at-north-grove-60/jasmine/561-red-maple-road/
