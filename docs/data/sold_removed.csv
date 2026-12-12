@@ -1,4 +1,12 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-12 11:12,Century Communities,716 Vineyard Way,Overland Grove,Forney,439900,449900,-10000,54,2,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/forney/overland-grove/prestige-series---60-/lots/5bmm20-716-vineyard-way
+2026-12-12 11:12,D.R. Horton,8805 Shoppers Ln,Mustang Square,Plano,444990,532360,-87370,54,2,https://www.drhorton.com/texas/dallas/plano/mustang-square/qmis/8805-shoppers-ln
+2026-12-12 11:12,D.R. Horton,2336 Vivo Rd,Royal Court,Frisco,574540,674540,-100000,54,1,https://www.drhorton.com/texas/dallas/frisco/royal-court/qmis/2336-vivo-rd
+2026-12-12 11:12,D.R. Horton,108 Oscar Bish Well Drive,The Wells,Mineral Wells,246990,246990,0,22,0,https://www.drhorton.com/texas/fort-worth/mineral-wells/the-wells/qmis/108-oscar-bish-well-drive
+2026-12-12 11:12,Coventry Homes,2907 Connerton Drive,South Pointe 75,Mansfield,599990,639990,-40000,54,1,https://www.coventryhomes.com/new-homes/tx/mansfield/south-pointe-75/double-oak-ii-1/2907-connerton-drive/
+2026-12-12 11:12,Bloomfield Homes,2101 Pennywell Drive,Somerset,Mansfield,469990,489990,-20000,54,3,https://www.bloomfieldhomes.com/new-homes/tx/mansfield/somerset/jasmine/2101-pennywell-drive/
+2026-12-12 11:12,Meritage Homes,4105 Benbrook Drive,,Farmersville,283990,307990,-24000,54,4,https://www.meritagehomes.com/state/tx/dallasft-worth/4105-benbrook-drive
+2026-12-12 11:12,M/I Homes,13049 Limestone Street,Woodstone,Providence Village,335990,343990,-8000,54,2,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/aubrey/woodstone/herrera-plan/13049-limestone-street
 2026-12-12 05:30,Trophy Signature Homes,10621 Blakely Creek Road,Ventana,Fort Worth,444990,448490,-3500,54,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/fort-worth/ventana/10621-blakely-creek-road
 2026-12-12 05:30,D.R. Horton,6885 Brahman Drive,Eden Ranch,Arlington,486360,486360,0,54,0,https://www.drhorton.com/texas/fort-worth/arlington/eden-ranch/qmis/6885-brahman-drive
 2026-12-12 05:30,M/I Homes,7623 Bent Gale Road,Mobberly Farms,Pilot Point,334990,339990,-5000,54,1,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/pilot-point/mobberly-farms/pizarro-plan/7623-bent-gale-road
@@ -1657,6 +1665,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-25 07:04,Bloomfield Homes,115 Winterwood Drive,Bear Creek Elements,Lavon,421117,421117,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/lavon/bear-creek-elements/redbud-ii/115-winterwood-drive/
 2026-10-25 07:04,Bloomfield Homes,806 Alder Drive,Bear Creek Classic 50,Lavon,424331,424331,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/lavon/bear-creek-classic-50/cypress-ii/806-alder-drive/
 2026-10-25 07:04,Bloomfield Homes,7253 Cherry Blossom Lane,Union Park Classic 55,Little Elm,575000,575000,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/little-elm/union-park-classic-55/rose-ii/7253-cherry-blossom-lane/
+2026-10-25 07:04,Bloomfield Homes,2101 Pennywell Drive,Somerset,Mansfield,489990,489990,0,6,3,https://www.bloomfieldhomes.com/new-homes/tx/mansfield/somerset/jasmine/2101-pennywell-drive/
 2026-10-25 07:04,Bloomfield Homes,2400 Christopher Road,Rockwood,Mansfield,699660,699660,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/mansfield/rockwood/daffodil/2400-christopher-road/
 2026-10-25 07:04,Bloomfield Homes,2501 Brixton Lane,Somerset Classic 70s 80s,Mansfield,861536,861536,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/mansfield/somerset-classic-70s-80s/lily-iv/2501-brixton-lane/
 2026-10-25 07:04,Bloomfield Homes,2502 Lakeway Lane,Somerset Classic 70s 80s,Mansfield,639990,639990,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/mansfield/somerset-classic-70s-80s/daffodil/2502-lakeway-lane/
