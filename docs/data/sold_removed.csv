@@ -1,4 +1,7 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-14 16:04,Meritage Homes,105 Decoursey Drive,,Princeton,288060,324560,-36500,56,4,https://www.meritagehomes.com/state/tx/dallasft-worth/105-decoursey-drive
+2026-12-14 16:04,Meritage Homes,3842 Austin Drive,,Farmersville,307378,328878,-21500,56,2,https://www.meritagehomes.com/state/tx/dallasft-worth/3842-austin-drive
+2026-12-14 16:04,M/I Homes,1048 Tarryhill Drive,Tarrytown,Crowley,339990,419733,-79743,56,2,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/crowley/tarrytown/freestone-plan/1048-tarryhill-drive
 2026-12-14 04:56,Highland Homes,901 Fallkirk Drive,Star Trail,Prosper,975400,975400,0,56,0,https://www.highlandhomes.com/dfw/prosper/star-trail/137-255
 2026-12-14 02:17,K. Hovnanian Homes,2511 Compassion Court,Heath Golf Yacht Villas,Heath,419000,445000,-26000,56,3,https://www.khov.com/new-construction-homes/texas/heath/heath-golf-yacht-villas/seagrove-2511-compassion-court-0031/
 2026-12-14 02:17,Meritage Homes,3033 Dry Brook Way,,Fort Worth,427094,431594,-4500,45,1,https://www.meritagehomes.com/state/tx/dallasft-worth/3033-dry-brook-way
@@ -905,7 +908,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-17 16:20,D.R. Horton,1227 Dry Brook Way,Winchester Crossing,Princeton,332490,327490,5000,29,0,https://www.drhorton.com/texas/dallas/princeton/winchester-crossing/qmis/1227-dry-brook-way
 2026-11-17 16:20,D.R. Horton,446 Scenic Spark Lane,Elevon,Lavon,351990,361990,-10000,29,1,https://www.drhorton.com/texas/dallas/lavon/elevon/qmis/446-scenic-spark-lane
 2026-11-17 16:20,D.R. Horton,447 Epiphany Lane,Elevon,Lavon,358490,368490,-10000,29,1,https://www.drhorton.com/texas/dallas/lavon/elevon/qmis/447-epiphany-lane
-2026-11-17 16:20,D.R. Horton,6234 Silver Maple Way,Arbor Trails,Princeton,198490,198490,0,29,0,https://www.drhorton.com/texas/dallas/princeton/arbor-trails/qmis/6234-silver-maple-way
 2026-11-17 16:20,D.R. Horton,240 Whispering Pine Drive,Wildwood,Royse City,232490,242490,-10000,29,1,https://www.drhorton.com/texas/dallas/royse-city/wildwood/qmis/240-whispering-pine-drive
 2026-11-17 16:20,D.R. Horton,244 Whispering Pine Drive,Wildwood,Royse City,243490,253490,-10000,29,1,https://www.drhorton.com/texas/dallas/royse-city/wildwood/qmis/244-whispering-pine-drive
 2026-11-17 16:20,D.R. Horton,247 Whispering Pine Drive,Wildwood,Royse City,282490,292490,-10000,29,1,https://www.drhorton.com/texas/dallas/royse-city/wildwood/qmis/247-whispering-pine-drive
@@ -1482,7 +1484,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-29 08:32,Perry Homes,273 Rosemallow Lane,Myrtle Creek 71,Waxahachie,655900,655900,0,10,0,https://www.perryhomes.com/new-homes/texas/dallas/myrtle-creek/myrtle-creek-71/273-rosemallow-lane
 2026-10-29 08:32,Perry Homes,3518 Bear Street,Meraki 50,Forney,579900,579900,0,10,0,https://www.perryhomes.com/new-homes/texas/dallas/meraki/meraki-50/3518-bear-street
 2026-10-29 08:32,Perry Homes,1493 Senkel Drive,Mantua 65,Anna,720900,714900,6000,10,0,https://www.perryhomes.com/new-homes/texas/dallas/mantua/mantua-65/1493-senkel-drive
-2026-10-29 08:32,D.R. Horton,2020 Whispering Ln,Windchime,Celina,316990,316990,0,10,0,https://www.drhorton.com/texas/dallas/celina/windchime/qmis/2020-whispering-ln
 2026-10-29 05:25,Coventry Homes,2809 Starlight Trail,Pecan Square 50,Northlake,599990,624990,-25000,10,1,https://www.coventryhomes.com/new-homes/tx/northlake/pecan-square-50/mineola/2809-starlight-trail/
 2026-10-29 05:25,D.R. Horton,10749 Black Onyx Drive,Rock Creek West,Fort Worth,367420,367420,0,10,0,https://www.drhorton.com/texas/fort-worth/fort-worth/rock-creek-west/qmis/10749-black-onyx-drive
 2026-10-29 04:35,D.R. Horton,10313 Mayhew Street,Townes Landing,Fort Worth,322990,322990,0,10,0,https://www.drhorton.com/texas/fort-worth/fort-worth/townes-landing/qmis/10313-mayhew-street
