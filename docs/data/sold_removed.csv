@@ -1,4 +1,9 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-15 10:29,Trophy Signature Homes,1532 Wild Plum Way,Lone Oak,Alvarado,312990,314990,-2000,57,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1532-wild-plum-way
+2026-12-15 10:29,Trophy Signature Homes,130 Sunset Canyon Drive,Elevon,Lavon,409990,419990,-10000,46,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/elevon/130-sunset-canyon-drive
+2026-12-15 10:29,D.R. Horton,2000 Whispering Ln,Windchime,Celina,299990,331490,-31500,57,1,https://www.drhorton.com/texas/dallas/celina/windchime/qmis/2000-whispering-ln
+2026-12-15 10:29,D.R. Horton,5336 Cormorant Grove,Wildcat Ranch,Crandall,289740,294740,-5000,39,1,https://www.drhorton.com/texas/dallas/crandall/wildcat-ranch/qmis/5336-cormorant-grove
+2026-12-15 10:29,D.R. Horton,5755 Sunshine Lane,Wildcat Ranch,Crandall,275740,275740,0,39,0,https://www.drhorton.com/texas/dallas/crandall/wildcat-ranch/qmis/5755-sunshine-lane
 2026-12-15 02:52,Trophy Signature Homes,2802 Gecko Court,Whitewing Trails,Princeton,309990,314990,-5000,57,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/whitewing-trails/2802-gecko-court
 2026-12-15 02:52,Trophy Signature Homes,3704 Valwood Drive,Southridge,McKinney,274990,299990,-25000,57,3,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/southridge/3704-valwood-drive
 2026-12-15 02:52,Trophy Signature Homes,245 Bright Alcove Court,Elevon,Lavon,404990,409990,-5000,46,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/elevon/245-bright-alcove-court
@@ -10,8 +15,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-15 02:52,D.R. Horton,8429 Bluebonnet Bend Road,Rosewood at Beltmill,Fort Worth,337990,361685,-23695,46,2,https://www.drhorton.com/texas/fort-worth/fort-worth/rosewood-at-beltmill/qmis/8429-bluebonnet-bend-road
 2026-12-15 02:52,D.R. Horton,1105 Brook Lane,Riverfield,Josephine,257490,257490,0,40,0,https://www.drhorton.com/texas/dallas/josephine/riverfield/qmis/1105-brook-lane
 2026-12-15 02:52,D.R. Horton,1006 Rustler Drive,Waverly Estates,Josephine,336490,336490,0,26,0,https://www.drhorton.com/texas/dallas/josephine/waverly-estates/qmis/1006-rustler-drive
-2026-12-15 02:52,Beazer Homes,205 Corcovado Avenue,Verandah,Royse City,339990,349990,-10000,56,2,https://www.beazer.com/dallas-TX/royse-city/verandah/cascade2/2709
-2026-12-15 02:52,Beazer Homes,802 Anthem Lane,Lovers Landing,Forney,439990,470500,-30510,56,2,https://www.beazer.com/dallas-TX/forney/lovers-landing/manor/0301
 2026-12-15 02:52,Perry Homes,2634 Brooklyn Street,Meraki 45,Forney,511900,485900,26000,57,0,https://www.perryhomes.com/new-homes/texas/dallas/meraki/meraki-45/2634-brooklyn-street
 2026-12-15 02:52,Perry Homes,2208 Atlas Drive,Ramble 60,Celina,826900,802900,24000,57,0,https://www.perryhomes.com/new-homes/texas/dallas/ramble/ramble-60/2208-atlas-drive
 2026-12-14 23:41,Highland Homes,2348 Flora Drive,Sonoma Verde,McLendon-Chisholm,475000,475000,0,57,0,https://www.highlandhomes.com/dfw/mclendon-chisholm/sonoma-verde/875-140
@@ -21,7 +24,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-14 23:41,Coventry Homes,1504 Ramble Way,Ramble 40,Celina,434990,449990,-15000,57,2,https://www.coventryhomes.com/new-homes/tx/celina/ramble-40/karnes/1504-ramble-way/
 2026-12-14 23:41,Coventry Homes,1624 Peridot Parkway,Solterra 40,Mesquite,349990,379990,-30000,57,1,https://www.coventryhomes.com/new-homes/tx/mesquite/solterra-40/morris/1624-peridot-parkway/
 2026-12-14 23:41,Coventry Homes,4429 Ramona Drive,Painted Tree 60,McKinney,824880,799880,25000,57,0,https://www.coventryhomes.com/new-homes/tx/mckinney/painted-tree-60/shepherd/4429-ramona-drive/
-2026-12-14 23:41,Beazer Homes,122 Willowbranch Drive,Woodcreek,Fate,524990,529990,-5000,56,1,https://www.beazer.com/dallas-TX/fate/woodcreek/summerfield/1809
 2026-12-14 23:41,Perry Homes,908 Lookout Drive,Terraces 82 100,Rockwall,917900,917900,0,57,0,https://www.perryhomes.com/new-homes/texas/dallas/terraces/terraces-82-100/908-lookout-drive
 2026-12-14 23:41,Perry Homes,4008 Infinity Lane,Mosaic 50,Celina,778900,778900,0,57,0,https://www.perryhomes.com/new-homes/texas/dallas/mosaic/mosaic-50/4008-infinity-lane
 2026-12-14 23:41,M/I Homes,5201 Woodway Drive,Vintage Village,Argyle,429990,449990,-20000,57,2,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/argyle/vintage-village/barbosa-plan/5201-woodway-drive
@@ -47,7 +49,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-13 12:30,Riverside Homebuilders,12421 Hornfels Drive,,Krum,524900,549900,-25000,55,4,https://www.riversidehomebuilders.com/quick-move-in/12421-hornfels-drive/
 2026-12-13 12:30,Riverside Homebuilders,608 Sand Piper Lane,,Anna,399900,399900,0,55,0,https://www.riversidehomebuilders.com/quick-move-in/608-sand-piper-lane/
 2026-12-13 12:30,Riverside Homebuilders,1030 CR 200,,,449900,459900,-10000,55,1,https://www.riversidehomebuilders.com/quick-move-in/1030-cr-200
-2026-12-13 12:30,Coventry Homes,2704 Starlight Trail,Pecan Square 50,Northlake,574990,649990,-75000,55,2,https://www.coventryhomes.com/new-homes/tx/northlake/pecan-square-50/jourdanton/2704-starlight-trail/
 2026-12-13 12:30,Coventry Homes,3509 Straw Lane,Heartland 40 Dream Series,Heartland,249990,270167,-20177,55,1,https://www.coventryhomes.com/new-homes/tx/heartland/heartland-40-dream-series/gray/3509-straw-lane/
 2026-12-13 12:30,Meritage Homes,211 Winchester Hill Lane,,Princeton,325557,345057,-19500,39,3,https://www.meritagehomes.com/state/tx/dallasft-worth/211-winchester-hill-lane
 2026-12-13 12:30,M/I Homes,7022 Winecup Lane,Lane Ranch,Sanger,323990,327990,-4000,55,2,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/sanger/lane-ranch/herrera-plan/7022-winecup-lane
@@ -114,7 +115,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-11 01:45,Highland Homes,2405 Red Hen Lane,Walsh,Aledo,794000,794000,0,53,0,https://www.highlandhomes.com/dfw/aledo/walsh/214-195
 2026-12-11 01:45,HistoryMaker Homes,3525 Fathia Lane,Bluffs at Northpointe,Fort Worth,379888,414764,-34876,45,3,https://www.historymaker.com/new-homes/dallas-fort-worth/fort-worth/bluffs-at-northpointe/3525-fathia-lane-63
 2026-12-11 01:45,K. Hovnanian Homes,208 Newman Court,Kreymer at the Park,Wylie,599000,649000,-50000,53,1,https://www.khov.com/new-construction-homes/texas/wylie/kreymer-at-the-park/santa-fe-208-newman-court-0015/
-2026-12-11 01:45,Beazer Homes,1408 Kade Avenue,Chalk Hill,Celina,389990,419990,-30000,52,1,https://www.beazer.com/dallas-TX/celina/chalk-hill/rainier/3503
 2026-12-11 01:45,Meritage Homes,3228 Dustbend Plaza,,Fort Worth,412990,419990,-7000,53,2,https://www.meritagehomes.com/state/tx/dallasft-worth/3228-dustbend-plaza
 2026-12-11 01:45,David Weekley Homes,11725 Wildwood Street,Treeline,Justin,469000,526000,-57000,51,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/justin/treeline/19460043
 2026-12-11 01:45,David Weekley Homes,7534 Anastasia Street,Goodland Garden Series,Prairie Ridge,410444,456706,-46262,51,2,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/grand-prairie/goodland-garden-series/19970025
@@ -148,7 +148,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-10 03:58,Perry Homes,1907 Vantage Drive,Terraces 82 100,Rockwall,917900,899900,18000,52,0,https://www.perryhomes.com/new-homes/texas/dallas/terraces/terraces-82-100/1907-vantage-drive
 2026-12-10 00:36,D.R. Horton,8807 Shoppers Ln,Mustang Square,Plano,449990,499990,-50000,52,2,https://www.drhorton.com/texas/dallas/plano/mustang-square/qmis/8807-shoppers-ln
 2026-12-10 00:36,D.R. Horton,1304 Wood Vine Drive,Prairie Oaks,Oak Point,319990,319990,0,28,0,https://www.drhorton.com/texas/dallas/oak-point/prairie-oaks/qmis/1304-wood-vine-drive
-2026-12-10 00:36,Beazer Homes,243 Maritime Court,Heath Golf and Yacht Club,Heath,709990,749990,-40000,51,2,https://www.beazer.com/dallas-TX/heath/heath-golf-and-yacht-club/lockhart/2725
 2026-12-10 00:36,M/I Homes,7019 Winecup Lane,Lane Ranch,Sanger,349990,357990,-8000,52,3,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/sanger/lane-ranch/barbosa-plan/7019-winecup-lane
 2026-12-09 17:38,Trophy Signature Homes,4010 Somerville Drive,Lakehaven,Farmersville,274990,289990,-15000,51,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/farmersville/lakehaven/4010-somerville-drive
 2026-12-09 17:38,Trophy Signature Homes,10600 Blakely Creek Road,Ventana,Fort Worth,462490,466490,-4000,51,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/fort-worth/ventana/10600-blakely-creek-road
@@ -156,7 +155,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-09 17:38,Trophy Signature Homes,2237 Magenta Lane,Belmont,Aubrey,357990,367990,-10000,41,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/aubrey/belmont/2237-magenta-lane
 2026-12-09 17:38,First Texas Homes,1322 Comal Drive,,Forney,456950,456950,0,51,0,https://www.firsttexashomes.com/community/forney/16533/las-lomas/1718762/1322-comal-drive-forney-tx-75126/
 2026-12-09 17:38,D.R. Horton,2860 Tranquil Ln,California Meadows,Arlington,372010,372010,0,28,0,https://www.drhorton.com/texas/fort-worth/arlington/california-meadows/qmis/2860-tranquil-ln
-2026-12-09 17:38,Beazer Homes,215 Maritime Court,Heath Golf and Yacht Club,Heath,619990,649990,-30000,51,2,https://www.beazer.com/dallas-TX/heath/heath-golf-and-yacht-club/driftwood/2718
 2026-12-09 17:38,Meritage Homes,3838 Austin Drive,,Farmersville,337898,359398,-21500,51,2,https://www.meritagehomes.com/state/tx/dallasft-worth/3838-austin-drive
 2026-12-09 17:38,David Weekley Homes,3339 Pink Petal Drive,Goodland Manor Series,Grand Prairie,521790,566900,-45110,50,2,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/grand-prairie/goodland-manor-series/19950001
 2026-12-09 17:38,M/I Homes,209 Ogden Drive,Laprelle,Haslet,419990,434990,-15000,51,1,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/fort-worth/laprelle/edmonds-plan/209-ogden-drive
@@ -166,7 +164,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-09 15:44,Coventry Homes,3021 Keenland Parkway,South Pointe 55,Mansfield,499990,539990,-40000,51,1,https://www.coventryhomes.com/new-homes/tx/mansfield/south-pointe-55/tatum/3021-keenland-parkway/
 2026-12-09 15:44,Coventry Homes,2307 Burton Street,South Pointe 55,Mansfield,494990,524990,-30000,51,1,https://www.coventryhomes.com/new-homes/tx/mansfield/south-pointe-55/tatum/2307-burton-street/
 2026-12-09 15:44,Coventry Homes,4817 Sandbrock Parkway,Sandbrock Ranch,Aubrey,539990,599990,-60000,51,4,https://www.coventryhomes.com/new-homes/tx/aubrey/sandbrock-ranch/easton/4817-sandbrock-parkway/
-2026-12-09 15:44,Beazer Homes,8604 Treeline Parkway,Treeline,Justin,430105,430105,0,51,0,https://www.beazer.com/dallas-TX/justin/treeline/brazos/2210
 2026-12-09 15:44,David Weekley Homes,7542 Epiphany Way,Goodland Garden Series,Prairie Ridge,363990,399990,-36000,50,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/grand-prairie/goodland-garden-series/19970006
 2026-12-09 10:06,Century Communities,1017 Park Oak Lane,Miraverde South,Crowley,324888,349900,-25012,51,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/crowley/miraverde-south/lots/20214-1017-park-oak-lane
 2026-12-09 10:06,D.R. Horton,1049 Standing Point Drive,Rosewood at Beltmill,Fort Worth,367250,390250,-23000,39,1,https://www.drhorton.com/texas/fort-worth/fort-worth/rosewood-at-beltmill/qmis/1049-standing-point-drive
@@ -258,7 +255,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-07 22:04,Perry Homes,2717 Norfolk Drive,Cambridge Crossing 50,Celina,658900,649900,9000,50,0,https://www.perryhomes.com/new-homes/texas/dallas/cambridge-crossing/cambridge-crossing-50/2717-norfolk-drive
 2026-12-07 22:04,Perry Homes,1300 Periwinkle Drive,Ramble 50,Celina,691900,685900,6000,50,1,https://www.perryhomes.com/new-homes/texas/dallas/ramble/ramble-50/1300-periwinkle-drive
 2026-12-07 22:04,David Weekley Homes,12320 Crape Myrtle Court,Treeline,Justin,459000,508828,-49828,48,2,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/justin/treeline/19460055
-2026-12-07 17:19,D.R. Horton,8517 Bluebonnet Bend Road,Rosewood at Beltmill,Fort Worth,365670,386670,-21000,37,1,https://www.drhorton.com/texas/fort-worth/fort-worth/rosewood-at-beltmill/qmis/8517-bluebonnet-bend-road
 2026-12-07 17:19,Meritage Homes,115 Winchester Hill Lane,,Princeton,291060,327560,-36500,49,4,https://www.meritagehomes.com/state/tx/dallasft-worth/115-winchester-hill-lane
 2026-12-07 17:19,M/I Homes,113 East Haymaker Road,Marilee,Celina,415990,417990,-2000,49,1,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/celina/marilee/arlington-plan/113-east-haymaker-road
 2026-12-07 08:50,Coventry Homes,16805 Purpurea Road,Wildflower Ranch,Fort Worth,549990,574990,-25000,49,2,https://www.coventryhomes.com/new-homes/tx/fort-worth/wildflower-ranch/bremond/16805-purpurea-road/
