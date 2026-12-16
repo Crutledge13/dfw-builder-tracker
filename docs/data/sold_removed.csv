@@ -1,9 +1,21 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-16 06:53,Century Communities,437 Landyn Street,Pennsylvania Avenue,Springtown,379900,387900,-8000,58,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/springtown/pennsylvania-avenue/lots/1123-437-landyn-street
+2026-12-16 06:53,D.R. Horton,4010 Sparrow St,Cardinal Hills,Dallas,289990,289990,0,58,1,https://www.drhorton.com/texas/dallas/dallas/cardinal-hills/qmis/4010-sparrow-st
+2026-12-16 06:53,Riverside Homebuilders,8707 CR 623,,,489900,499900,-10000,58,1,https://www.riversidehomebuilders.com/quick-move-in/8707-cr-623/
+2026-12-16 06:53,Coventry Homes,1444 Vista Run Lane,Chaparral Park 50,Oak Point,399990,449990,-50000,58,1,https://www.coventryhomes.com/new-homes/tx/oak-point/chaparral-park-50/austwell/1444-vista-run-lane/
+2026-12-16 06:53,Bloomfield Homes,107 Wild Oak Glen,Bear Creek Elements,Lavon,336430,354388,-17958,58,3,https://www.bloomfieldhomes.com/new-homes/tx/lavon/bear-creek-elements/camellia/107-wild-oak-glen/
+2026-12-16 06:53,Bloomfield Homes,4320 Red Yucca Lane,Silo Mills Classic 50,Joshua,360000,374990,-14990,49,2,https://www.bloomfieldhomes.com/new-homes/tx/joshua/silo-mills-classic-50/cypress/4320-red-yucca-lane/
+2026-12-16 06:53,Trophy Signature Homes,1116 Nora Lane,Devonshire,Forney,334990,342490,-7500,58,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/forney/devonshire/1116-nora-lane
+2026-12-16 06:53,Meritage Homes,118 Winchester Hill Lane,,Princeton,289460,325960,-36500,58,4,https://www.meritagehomes.com/state/tx/dallasft-worth/118-winchester-hill-lane
+2026-12-16 06:53,Meritage Homes,3404 Richmond Dr.,,Farmersville,333487,349987,-16500,58,3,https://www.meritagehomes.com/state/tx/dallasft-worth/3404-richmond-dr
+2026-12-16 06:53,Meritage Homes,3612 Deer Drive,,Princeton,264425,286925,-22500,58,4,https://www.meritagehomes.com/state/tx/dallasft-worth/3612-deer-drive-dns
+2026-12-16 06:53,Meritage Homes,3802 High Valley Drive,,McKinney,294755,322255,-27500,58,4,https://www.meritagehomes.com/state/tx/dallasft-worth/3802-high-valley-drive
+2026-12-16 06:53,Meritage Homes,1578 Coldwater Way,,Crandall,294630,306130,-11500,21,2,https://www.meritagehomes.com/state/tx/dallasft-worth/1578-coldwater-way
+2026-12-16 06:53,Meritage Homes,1609 Coldwater Way,,Crandall,299771,303771,-4000,21,1,https://www.meritagehomes.com/state/tx/dallasft-worth/1609-coldwater-way
+2026-12-16 06:53,M/I Homes,2709 Grapevine Way,Lilybrooke at Legacy Hills,Celina,482990,499990,-17000,58,4,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/celina/lilybrooke-at-legacy-hills/addison-plan/2709-grapevine-way
 2026-12-16 01:54,Coventry Homes,528 Donegal Drive,Hillside Village 50,Celina,544990,574990,-30000,58,3,https://www.coventryhomes.com/new-homes/tx/celina/hillside-village-50/goodlow/528-donegal-drive/
 2026-12-16 01:54,Coventry Homes,2323 Peppermill Drive,Pecan Square 60,Northlake,668990,749990,-81000,58,3,https://www.coventryhomes.com/new-homes/tx/northlake/pecan-square-60/claude/2323-peppermill-drive/
 2026-12-16 01:54,Coventry Homes,1809 Venture Drive,Pecan Square 40,Northlake,474990,474990,0,58,0,https://www.coventryhomes.com/new-homes/tx/northlake/pecan-square-40/zapata/1809-venture-drive/
-2026-12-16 01:54,Trophy Signature Homes,807 Poppleton Drive,Eastridge,McKinney,384990,407990,-23000,58,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/eastridge/807-poppleton-drive
-2026-12-16 01:54,Trophy Signature Homes,2109 Santa Anita Street,Stonehaven,Seagoville,309990,309990,0,42,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/2109-santa-anita-street
 2026-12-16 01:54,D.R. Horton,4152 Woodhill Bend Drive,Sunnycreek,Crowley,279990,279990,0,58,0,https://www.drhorton.com/texas/fort-worth/crowley/sunnycreek/qmis/4152-woodhill-bend-drive
 2026-12-16 01:54,Beazer Homes,2104 Briarbrook Drive,Stark Farms,Denton,369990,413152,-43162,26,2,https://www.beazer.com/dallas-TX/denton/stark-farms/teton/0425
 2026-12-16 01:54,Meritage Homes,821 Angel Street,,Josephine,288147,292147,-4000,32,1,https://www.meritagehomes.com/state/tx/dallasft-worth/821-angel-street
@@ -1165,6 +1177,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-11 12:04,Highland Homes,1557 Thicket Hill Drive,Thompson Farms,Van Alstyne,449990,500000,-50010,23,2,https://www.highlandhomes.com/dfw/van-alstyne/thompson-farms/895-076
 2026-11-11 06:53,Riverside Homebuilders,2105 Bluebird Lane,,Anna,425900,430900,-5000,23,1,https://www.riversidehomebuilders.com/quick-move-in/2105-bluebird-lane/
 2026-11-11 06:53,Riverside Homebuilders,3007 Leopard Lane,,Ennis,359900,367900,-8000,23,1,https://www.riversidehomebuilders.com/quick-move-in/3007-leopard-lane/
+2026-11-11 06:53,Riverside Homebuilders,8707 CR 623,,,489900,499900,-10000,23,1,https://www.riversidehomebuilders.com/quick-move-in/8707-cr-623/
 2026-11-11 06:53,Trophy Signature Homes,1886 Balfour Bend,Devonshire,Forney,324990,329990,-5000,23,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/forney/devonshire/1886-balfour-bend
 2026-11-11 06:53,Coventry Homes,1023 Coralberry Way,Dominion of Pleasant Valley 50,Wylie,519990,549990,-30000,23,2,https://www.coventryhomes.com/new-homes/tx/wylie/dominion-of-pleasant-valley-50/carson/1023-coralberry-way/
 2026-11-11 03:51,Coventry Homes,4208 Wildcat Court,Painted Tree 70,McKinney,788888,788888,0,23,0,https://www.coventryhomes.com/new-homes/tx/mckinney/painted-tree-70/crockett/4208-wildcat-court/
