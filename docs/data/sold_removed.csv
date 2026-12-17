@@ -1,4 +1,17 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-17 10:48,Riverside Homebuilders,12413 Hornfels Drive,,Krum,524900,544900,-20000,59,3,https://www.riversidehomebuilders.com/quick-move-in/12413-hornfels-drive/
+2026-12-17 10:48,Riverside Homebuilders,437 Texas Sage Trail,,Weatherford,547225,569900,-22675,59,3,https://www.riversidehomebuilders.com/quick-move-in/437-texas-sage-trail/
+2026-12-17 10:48,Riverside Homebuilders,329 Jonny Boy Way,,Springtown,534900,534900,0,59,0,https://www.riversidehomebuilders.com/quick-move-in/329-jonny-boy-way
+2026-12-17 10:48,Shaddock Homes,3322 Crosby Lane,Light Farms Grahamreagan,Celina,1199000,1199000,0,59,0,https://www.shaddockhomes.com/homes/dallas-fort-worth/celina/light-farms-grahamreagan/3322-crosby-lane
+2026-12-17 10:48,Shaddock Homes,16396 Parish Lane,Estates at Rockhill,Frisco,899000,899000,0,59,0,https://www.shaddockhomes.com/homes/dallas-fort-worth/frisco/estates-at-rockhill/16396-parish-lane
+2026-12-17 10:48,Shaddock Homes,3512 Strand Lane,Fields 40 Lots,Frisco,859000,859000,0,59,0,https://www.shaddockhomes.com/homes/dallas-fort-worth/frisco/fields-40-lots/3512-strand-lane
+2026-12-17 10:48,Shaddock Homes,940 Shady Oaks Drive,Quail Hollow,Rockwall,799000,799000,0,59,0,https://www.shaddockhomes.com/homes/dallas-fort-worth/rockwall/quail-hollow/940-shady-oaks-drive
+2026-12-17 10:48,Shaddock Homes,205 Hunters Glen Way,Custer Ridge Estates,Allen,1279000,1279000,0,59,0,https://www.shaddockhomes.com/homes/dallas-fort-worth/allen/custer-ridge-estates/205-hunters-glen-way
+2026-12-17 10:48,Shaddock Homes,1020 Hackberry Drive,Park Place 80 Lots,Prosper,1150000,1196000,-46000,59,1,https://www.shaddockhomes.com/homes/dallas-fort-worth/prosper/park-place-80-lots/1020-hackberry-drive
+2026-12-17 10:48,Shaddock Homes,2005 Diamond Cove,Solterra Texas,Mesquite,494900,494900,0,59,0,https://www.shaddockhomes.com/homes/dallas-fort-worth/mesquite/solterra-texas/2005-diamond-cove
+2026-12-17 10:48,Shaddock Homes,1509 Kinglet Place,Cottages of Celina,Celina,409900,409900,0,59,0,https://www.shaddockhomes.com/homes/dallas-fort-worth/celina/cottages-of-celina/1509-kinglet-place
+2026-12-17 10:48,Shaddock Homes,1409 Casting Ridge,Solterra Texas,Mesquite,499900,499900,0,59,0,https://www.shaddockhomes.com/homes/dallas-fort-worth/mesquite/solterra-texas/1409-casting-ridge
+2026-12-17 10:48,Shaddock Homes,472 Barcara Lane,Estates at Rockhill,Frisco,999000,999000,0,59,0,https://www.shaddockhomes.com/homes/dallas-fort-worth/frisco/estates-at-rockhill/472-barcara-lane
 2026-12-17 04:21,Bloomfield Homes,107 Tetrad Circle,Sunrise at Garden Valley,Waxahachie,513706,523706,-10000,59,1,https://www.bloomfieldhomes.com/new-homes/tx/waxahachie/sunrise-at-garden-valley/violet-iv/107-tetrad-circle/
 2026-12-17 04:21,K. Hovnanian Homes,607 Brookside Drive,Rolling Ridge,Van Alstyne,345000,399000,-54000,59,1,https://www.khov.com/new-construction-homes/texas/van-alstyne/rolling-ridge/tigris-ii-607-brookside-drive-0117
 2026-12-17 04:21,D.R. Horton,115 Mach Way,Blackbird Estates,Mineral Wells,227765,236200,-8435,30,1,https://www.drhorton.com/texas/fort-worth/mineral-wells/blackbird-estates/qmis/115-mach-way
@@ -677,7 +690,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-27 12:56,Ashlyn Homes,3221 NW 25th Street,,Fort Worth,394900,394900,0,39,0,https://www.ashlynhomes.com/house/3221-nw-25th-street-fort-worth-tx-76106/
 2026-11-27 12:56,Ashlyn Homes,121 Prairie Winds Drive,,Poolville,659900,659900,0,39,0,https://www.ashlynhomes.com/house/121-prairie-winds-drive-poolville-texas-76487/
 2026-11-27 12:56,M/I Homes,213 Glade Lane,Marilee,Celina,330000,344990,-14990,39,4,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/celina/marilee/herrera-plan/213-glade-lane
-2026-11-27 06:58,Bloomfield Homes,216 Navajo Trail,Sunset Ridge,Alvarado,509990,517900,-7910,39,2,https://www.bloomfieldhomes.com/new-homes/tx/alvarado/sunset-ridge/spring-cress-ii/216-navajo-trail/
 2026-11-27 06:58,Bloomfield Homes,11545 Panther Drive,Wildcat Ridge Phase 2 and 4,Godley,639990,639990,0,39,0,https://www.bloomfieldhomes.com/new-homes/tx/godley/wildcat-ridge-phase-2-and-4/lily-iv/11545-panther-drive/
 2026-11-27 06:58,Bloomfield Homes,3762 Brookgreen Lane,Georgetown at Kings Fort 50s,Kaufman,375000,377820,-2820,39,1,https://www.bloomfieldhomes.com/new-homes/tx/kaufman/georgetown-at-kings-fort-50s/dogwood-iii/3762-brookgreen-lane/
 2026-11-27 06:58,Bloomfield Homes,2208 Wexley Drive,Somerset,Mansfield,529990,544990,-15000,39,5,https://www.bloomfieldhomes.com/new-homes/tx/mansfield/somerset/violet-iv/2208-wexley-drive/
