@@ -1,4 +1,9 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-18 13:11,First Texas Homes,1504 Blackthorne Lane,,Denton,344950,365950,-21000,60,1,https://www.firsttexashomes.com/community/denton/17081/the-meadows/1705738/1504-blackthorne-lane-denton-tx-76249/
+2026-12-18 13:11,D.R. Horton,1040 Boll Weevil Drive,Lankford Farms,Cleburne,279970,290970,-11000,60,1,https://www.drhorton.com/texas/fort-worth/cleburne/lankford-farms/qmis/1040-boll-weevil-drive
+2026-12-18 13:11,Bloomfield Homes,4440 Copper Point Drive,Hulen Trails Classic 50,Fort Worth,499990,499990,0,60,0,https://www.bloomfieldhomes.com/new-homes/tx/fort-worth/hulen-trails-classic-50/rose/4440-copper-point-drive/
+2026-12-18 13:11,Coventry Homes,1508 Ramble Way,Ramble 40,Celina,439990,439990,0,60,0,https://www.coventryhomes.com/new-homes/tx/celina/ramble-40/zapata/1508-ramble-way/
+2026-12-18 13:11,Coventry Homes,1921 Willowhurst Lane,Meadow Vista,Anna,347990,347990,0,60,0,https://www.coventryhomes.com/new-homes/tx/anna/meadow-vista/kendalia/1921-willowhurst-lane/
 2026-12-18 12:05,D.R. Horton,1516 Lemon Tree Lane,Townes Landing,Fort Worth,319990,325685,-5695,60,1,https://www.drhorton.com/texas/fort-worth/fort-worth/townes-landing/qmis/1516-lemon-tree-lane
 2026-12-18 12:05,Bloomfield Homes,3410 Nightingale Lane,Mockingbird Heights Classic 60,Midlothian,468000,490000,-22000,60,1,https://www.bloomfieldhomes.com/new-homes/tx/midlothian/mockingbird-heights-classic-60/jasmine/3410-nightingale-lane-1/
 2026-12-18 12:05,Meritage Homes,3045 Dry Brook Way,,Fort Worth,359008,373008,-14000,60,3,https://www.meritagehomes.com/state/tx/dallasft-worth/3045-dry-brook-way
@@ -1947,6 +1952,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-25 07:04,Bloomfield Homes,837 Yellowstone Lane,Creeks of Homestead,DeSoto,511333,511333,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/desoto/creeks-of-homestead/cypress-ii/837-yellowstone-lane/
 2026-10-25 07:04,Bloomfield Homes,841 Yellowstone Lane,Creeks of Homestead,DeSoto,539979,539979,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/desoto/creeks-of-homestead/rockcress-hdf/841-yellowstone-lane/
 2026-10-25 07:04,Bloomfield Homes,2406 Drummond Street,Meraki,Forney,439226,439226,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/forney/meraki/caraway/2406-drummond-street/
+2026-10-25 07:04,Bloomfield Homes,4440 Copper Point Drive,Hulen Trails Classic 50,Fort Worth,499990,499990,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/fort-worth/hulen-trails-classic-50/rose/4440-copper-point-drive/
 2026-10-25 07:04,Bloomfield Homes,4541 Norcross Lane,Hulen Trails Elements,Fort Worth,439990,439990,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/fort-worth/hulen-trails-elements/woodrose/4541-norcross-lane/
 2026-10-25 07:04,Bloomfield Homes,16425 Boston Ivy Drive,Wildflower Ranch 60 65,Fort Worth,579165,579165,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/fort-worth/wildflower-ranch-60-65/seaberry-ii/16425-boston-ivy-drive/
 2026-10-25 07:04,Bloomfield Homes,16505 Boston Ivy Drive,Wildflower Ranch 60 65,Fort Worth,569946,569946,0,6,0,https://www.bloomfieldhomes.com/new-homes/tx/fort-worth/wildflower-ranch-60-65/spring-cress-ii/16505-boston-ivy-drive-1/
