@@ -1,4 +1,24 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-17 23:17,Trophy Signature Homes,2304 Warm Glow Way,Windmore,Princeton,299990,308990,-9000,60,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/windmore/2304-warm-glow-way
+2026-12-17 23:17,Coventry Homes,828 Birdie Drive,Lake Pointe,Little Elm,397145,397145,0,2,0,https://www.coventryhomes.com/new-homes/tx/little-elm/lake-pointe/sierra/828-birdie-drive/
+2026-12-17 23:17,Coventry Homes,2505 Stoneham Street,Enclave at Legacy Hills Overlook 60,Celina,541410,541410,0,2,0,https://www.coventryhomes.com/new-homes/tx/celina/enclave-at-legacy-hills-overlook-60/laredo/2505-stoneham-street/
+2026-12-17 23:17,Coventry Homes,3421 Cloyce Box Drive,Churchill Fields 40,Anna,359990,359990,0,2,0,https://www.coventryhomes.com/new-homes/tx/anna/churchill-fields-40/petunia/3421-cloyce-box-drive/
+2026-12-17 23:17,Coventry Homes,3758 Pinyon Pine Way,Goodland,Midlothian,452811,430530,22281,2,0,https://www.coventryhomes.com/new-homes/tx/midlothian/goodland/carson/3758-pinyon-pine-way/
+2026-12-17 23:17,Coventry Homes,2005 Bayou Glen Drive,Stark Farms,Denton,408570,407590,980,2,0,https://www.coventryhomes.com/new-homes/tx/denton/stark-farms/brooks/2005-bayou-glen-drive/
+2026-12-17 23:17,Coventry Homes,3919 Jimson Avenue,Goodland,Midlothian,552940,552940,0,2,0,https://www.coventryhomes.com/new-homes/tx/midlothian/goodland/summerfield/3919-jimson-avenue/
+2026-12-17 23:17,Coventry Homes,1110 Wheatgrass Drive,Waterbend,Euless,418990,418990,0,2,0,https://www.coventryhomes.com/new-homes/tx/euless/waterbend/harvard/1110-wheatgrass-drive/
+2026-12-17 23:17,Coventry Homes,116 National Court,Brookville Estates,Forney,392340,392340,0,2,0,https://www.coventryhomes.com/new-homes/tx/forney/brookville-estates/carson/116-national-court/
+2026-12-17 23:17,Coventry Homes,2152 Corbera Drive,Valencia on the Lake,Little Elm,627675,627675,0,2,0,https://www.coventryhomes.com/new-homes/tx/little-elm/valencia-on-the-lake/blackburn/2152-corbera-drive/
+2026-12-17 23:17,Coventry Homes,315 Bluestem Drive,Waterbend,Euless,454590,454590,0,2,0,https://www.coventryhomes.com/new-homes/tx/euless/waterbend/columbia/315-bluestem-drive/
+2026-12-17 23:17,Coventry Homes,2433 Bernham Drive,Enclave at Legacy Hills Crossings 50,Celina,482090,482090,0,2,0,https://www.coventryhomes.com/new-homes/tx/celina/enclave-at-legacy-hills-crossings-50/avalon/2433-bernham-drive/
+2026-12-17 23:17,Coventry Homes,836 Cayden Drive,Lake Pointe,Little Elm,454765,453785,980,2,0,https://www.coventryhomes.com/new-homes/tx/little-elm/lake-pointe/berkshire/836-cayden-drive/
+2026-12-17 23:17,Coventry Homes,301 Bluestem Drive,Waterbend,Euless,453990,453990,0,2,0,https://www.coventryhomes.com/new-homes/tx/euless/waterbend/columbia/301-bluestem-drive/
+2026-12-17 23:17,Coventry Homes,3320 Cloyce Box Drive,Churchill Meadows 50,Anna,360619,360619,0,2,0,https://www.coventryhomes.com/new-homes/tx/anna/churchill-meadows-50/allegheny/3320-cloyce-box-drive/
+2026-12-17 23:17,Coventry Homes,1116 Zinnia Drive,Waterbend,Princeton,425990,425990,0,2,0,https://www.coventryhomes.com/new-homes/tx/euless/waterbend/princeton/1116-zinnia-drive/
+2026-12-17 23:17,Meritage Homes,1211 Winters Way,,McKinney,451097,470597,-19500,60,3,https://www.meritagehomes.com/state/tx/dallasft-worth/1211-winters-way
+2026-12-17 23:17,Perry Homes,4872 Weeping Hollow Way,Bridgewater 60,Midlothian,775900,756900,19000,60,0,https://www.perryhomes.com/new-homes/texas/dallas/bridgewater/bridgewater-60/4872-weeping-hollow-way
+2026-12-17 23:17,Perry Homes,1112 Sunrise Vista,Terraces 72,Rockwall,969900,965900,4000,60,1,https://www.perryhomes.com/new-homes/texas/dallas/terraces/terraces-72/1112-sunrise-vista
+2026-12-17 23:17,Perry Homes,8601 Swallowtail Lane,Landmark 60,Denton,773900,773900,0,17,0,https://www.perryhomes.com/new-homes/texas/dallas/landmark/landmark-60/8601-swallowtail-lane
 2026-12-17 19:58,D.R. Horton,4917 Angus Drive,Eden Ranch,Arlington,522990,522990,0,45,0,https://www.drhorton.com/texas/fort-worth/arlington/eden-ranch/qmis/4917-angus-drive
 2026-12-17 19:58,Coventry Homes,3413 Cloyce Box Drive,Churchill Fields 40,Anna,320480,320480,0,2,0,https://www.coventryhomes.com/new-homes/tx/anna/churchill-fields-40/primrose/3413-cloyce-box-drive/
 2026-12-17 19:58,Coventry Homes,852 Cayden Drive,Lake Pointe,Little Elm,432277,431297,980,2,0,https://www.coventryhomes.com/new-homes/tx/little-elm/lake-pointe/teton/852-cayden-drive/
@@ -520,7 +540,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-05 17:14,M/I Homes,727 Grand Dale Drive,Elevon,Lavon,299990,318990,-19000,47,3,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/lavon/elevon/shipton-plan/727-grand-dale-drive
 2026-12-05 15:46,Highland Homes,2631 Harvest Lane,Star Trail,Prosper,775000,850000,-75000,47,1,https://www.highlandhomes.com/dfw/prosper/star-trail/128-223
 2026-12-05 15:46,Trophy Signature Homes,7712 Kingfisher Road,Belmont,Aubrey,349990,357990,-8000,47,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/aubrey/belmont/7712-kingfisher-road
-2026-12-05 15:46,Trophy Signature Homes,4000 Somerville Drive,Lakehaven,Farmersville,299990,306990,-7000,47,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/farmersville/lakehaven/4000-somerville-drive
 2026-12-05 15:46,M/I Homes,7628 Sapwood Drive,Sanderos,Fort Worth,365000,389990,-24990,47,2,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/fort-worth/sanderos/polo-ii-plan/7628-sapwood-drive
 2026-12-05 13:27,D.R. Horton,4320 Mill Stream Lane,Terra Trace,Crowley,322990,322990,0,47,0,https://www.drhorton.com/texas/fort-worth/crowley/terra-trace/qmis/4320-mill-stream-lane
 2026-12-05 11:12,Trophy Signature Homes,360 Millwood Road,Nicholson Ranch,Lavon,254990,274990,-20000,47,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/nicholson-ranch/360-millwood-road
@@ -1339,7 +1358,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-11 16:57,Highland Homes,822 Shadow Creek Drive,Quail Hollow,Rockwall,650000,700000,-50000,23,1,https://www.highlandhomes.com/dfw/rockwall/quail-hollow/145-086
 2026-11-11 16:57,K. Hovnanian Homes,1009 Ashcroft Lane,,Justin,479000,515000,-36000,8,1,
 2026-11-11 16:57,Meritage Homes,2112 Longchamp Lane,,Seagoville,311849,319349,-7500,23,2,https://www.meritagehomes.com/state/tx/dallasft-worth/2112-longchamp-lane
-2026-11-11 16:57,Trophy Signature Homes,1440 Companero Street,Madero,Haslet,414990,419990,-5000,23,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/haslet/madero/1440-companero-street
 2026-11-11 16:57,Trophy Signature Homes,2305 Warm Glow Way,Windmore,Princeton,404990,411490,-6500,23,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/windmore/2305-warm-glow-way
 2026-11-11 16:57,M/I Homes,14242 Marion Downs Trail,Mobberly Farms,Pilot Point,334990,339990,-5000,23,1,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/pilot-point/mobberly-farms/pizarro-plan/14242-marion-downs-trail
 2026-11-11 15:55,Meritage Homes,3050 O Pines Drive,,Farmersville,247711,250211,-2500,23,1,https://www.meritagehomes.com/state/tx/dallasft-worth/3050-o-pines-drive
@@ -1481,7 +1499,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-06 00:48,HistoryMaker Homes,767 Gentle Bird Drive,Elevon,Lavon,307900,307900,0,10,0,https://www.historymaker.com/new-homes/dallas-fort-worth/lavon/elevon/767-gentle-bird-drive-13
 2026-11-06 00:48,Beazer Homes,3422 Hillingdon Road,Churchill,Anna,274563,274563,0,17,0,https://www.beazer.com/dallas-TX/anna/churchill/daisy/2228
 2026-11-05 18:14,Trophy Signature Homes,6660 Valley Lake Lane,Tesoro at Chisholm Trail Ranch,Crowley,424990,427990,-3000,17,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/crowley/tesoro-at-chisholm-trail-ranch/6660-valley-lake-lane
-2026-11-05 18:14,Trophy Signature Homes,4000 Somerville Drive,Lakehaven,Farmersville,299990,306990,-7000,17,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/farmersville/lakehaven/4000-somerville-drive
 2026-11-05 12:44,Bloomfield Homes,1529 Soapberry Drive,Arrowbrooke 50,Aubrey,469000,478000,-9000,17,1,https://www.bloomfieldhomes.com/new-homes/tx/aubrey/arrowbrooke-50/cypress-ii/1529-soapberry-drive/
 2026-11-05 12:44,Bloomfield Homes,2111 Ash Court,Somerset,Mansfield,539990,544990,-5000,17,1,https://www.bloomfieldhomes.com/new-homes/tx/mansfield/somerset/violet-iv/2111-ash-court/
 2026-11-05 12:44,Trophy Signature Homes,348 Lacy Oak Lane,Dove Hollow,Waxahachie,415990,415990,0,17,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/waxahachie/dove-hollow/348-lacy-oak-lane
@@ -1652,7 +1669,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-31 16:54,Highland Homes,4813 Sandbrock Parkway,Sandbrock Ranch,Aubrey,620000,670000,-50000,12,1,https://www.highlandhomes.com/dfw/aubrey/sandbrock-ranch/123-225
 2026-10-31 16:54,Trophy Signature Homes,1138 Nora Lane,Devonshire,Forney,419990,419990,0,12,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/forney/devonshire/1138-nora-lane
 2026-10-31 16:54,Trophy Signature Homes,2024 Chariot Court,Stonehaven,Seagoville,362990,362990,0,12,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/2024-chariot-court
-2026-10-31 16:54,Trophy Signature Homes,2021 Steeplechase Lane,Stonehaven,Seagoville,299990,299990,0,11,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/2021-steeplechase-lane
 2026-10-31 16:54,Trophy Signature Homes,10649 Dillon Street,Cibolo Hills West,Fort Worth,315990,315990,0,8,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/fort-worth/cibolo-hills-west/10649-dillon-street
 2026-10-31 16:54,Trophy Signature Homes,10724 Dillon Street,Cibolo Hills West,Fort Worth,343990,343990,0,8,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/fort-worth/cibolo-hills-west/10724-dillon-street
 2026-10-31 14:58,Highland Homes,8409 Donaho Trail,Trinity Falls,McKinney,499787,499787,0,12,0,https://www.highlandhomes.com/dfw/mckinney/trinity-falls/841-074
