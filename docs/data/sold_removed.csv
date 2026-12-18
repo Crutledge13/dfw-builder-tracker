@@ -1,4 +1,8 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-18 12:05,D.R. Horton,1516 Lemon Tree Lane,Townes Landing,Fort Worth,319990,325685,-5695,60,1,https://www.drhorton.com/texas/fort-worth/fort-worth/townes-landing/qmis/1516-lemon-tree-lane
+2026-12-18 12:05,Bloomfield Homes,3410 Nightingale Lane,Mockingbird Heights Classic 60,Midlothian,468000,490000,-22000,60,1,https://www.bloomfieldhomes.com/new-homes/tx/midlothian/mockingbird-heights-classic-60/jasmine/3410-nightingale-lane-1/
+2026-12-18 12:05,Meritage Homes,3045 Dry Brook Way,,Fort Worth,359008,373008,-14000,60,3,https://www.meritagehomes.com/state/tx/dallasft-worth/3045-dry-brook-way
+2026-12-18 12:05,KB Home,806 Hidden Log Dr.,Elevon,Lavon,312400,320400,-8000,14,1,
 2026-12-18 01:58,D.R. Horton,2809 Hawk Drive,Eagle Creek,Denton,349990,349990,0,60,0,https://www.drhorton.com/texas/fort-worth/denton/eagle-creek/qmis/2809-hawk-drive
 2026-12-18 01:00,Trophy Signature Homes,857 Rockcloud Drive,Terra Vella,Fort Worth,349990,361990,-12000,60,3,https://trophysignaturehomes.com/homes/dallas-ft-worth/dallas-ft-worth/terra-vella/857-rockcloud-drive
 2026-12-17 23:17,Trophy Signature Homes,2304 Warm Glow Way,Windmore,Princeton,299990,308990,-9000,60,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/windmore/2304-warm-glow-way
@@ -1128,7 +1132,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-18 15:37,Trophy Signature Homes,460 Hocking Hills Drive,Dove Hollow,Waxahachie,384990,394990,-10000,30,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/waxahachie/dove-hollow/460-hocking-hills-drive
 2026-11-18 12:43,Bloomfield Homes,909 Firewood Way,West Crossing,Anna,449447,459447,-10000,30,1,https://www.bloomfieldhomes.com/new-homes/tx/anna/west-crossing/cypress/909-firewood-way/
 2026-11-18 12:43,Bloomfield Homes,1113 Chandler Drive,Hunters Ridge,Crowley,428890,428890,0,30,0,https://www.bloomfieldhomes.com/new-homes/tx/crowley/hunters-ridge/cypress-ii/1113-chandler-drive/
-2026-11-18 12:43,KB Home,1524 Shady Ln.,Cottonwood Creek,Seagoville,299849,299949,-100,30,1,
 2026-11-18 12:43,Meritage Homes,3256 Mint Springs Street,,Fort Worth,382296,389796,-7500,30,1,https://www.meritagehomes.com/state/tx/dallasft-worth/3256-mint-springs-street
 2026-11-18 12:43,Meritage Homes,2804 Nicole Drive,,Denton,381343,381343,0,30,0,https://www.meritagehomes.com/state/tx/dallasft-worth/2804-nicole-drive
 2026-11-18 12:43,Trophy Signature Homes,1128 Del Rio Drive,Nicholson Ranch,Lavon,384990,394990,-10000,30,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/nicholson-ranch/1128-del-rio-drive
@@ -1531,7 +1534,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-04 08:39,Riverside Homebuilders,8755 CR 623,,,449900,459900,-10000,16,1,https://www.riversidehomebuilders.com/quick-move-in/8755-cr-623
 2026-11-04 08:39,Century Communities,380 Declan Street,Pennsylvania Avenue,Springtown,324900,329900,-5000,16,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/springtown/pennsylvania-avenue/lots/1245-380-declan-street
 2026-11-04 08:39,Trophy Signature Homes,6657 Valley Lake Lane,Tesoro at Chisholm Trail Ranch,Crowley,342990,347990,-5000,16,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/crowley/tesoro-at-chisholm-trail-ranch/6657-valley-lake-lane
-2026-11-04 08:39,Bloomfield Homes,137 Kingfisher Lane,The Lakes at Parks of Aledo,Aledo,539990,539990,0,16,0,https://www.bloomfieldhomes.com/new-homes/tx/aledo/the-lakes-at-parks-of-aledo/cypress-ii/137-kingfisher-lane/
 2026-11-04 01:52,Riverside Homebuilders,1001 Nogalito Avenue,,Crowley,509900,519900,-10000,16,1,https://www.riversidehomebuilders.com/quick-move-in/1001-nogalito-avenue
 2026-11-04 01:52,Perry Homes,2512 Swansong Lane,Devonshire 55,Forney,540900,540900,0,16,0,https://www.perryhomes.com/new-homes/texas/dallas/devonshire/devonshire-55/2512-swansong-lane
 2026-11-04 01:52,Perry Homes,2652 Buckingham Lane,Cambridge Crossing 50,Celina,660900,660900,0,16,0,https://www.perryhomes.com/new-homes/texas/dallas/cambridge-crossing/cambridge-crossing-50/2652-buckingham-lane
