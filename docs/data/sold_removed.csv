@@ -1,4 +1,10 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-19 15:14,Meritage Homes,2122 Longchamp Lane,,Seagoville,367106,393106,-26000,61,4,https://www.meritagehomes.com/state/tx/dallasft-worth/2122-longchamp-lane
+2026-12-19 15:14,Meritage Homes,104 Decoursey Drive,,Princeton,232967,267467,-34500,56,5,https://www.meritagehomes.com/state/tx/dallasft-worth/104-decoursey-drive
+2026-12-19 15:14,Meritage Homes,110 Decoursey Drive,,Princeton,295355,331855,-36500,56,5,https://www.meritagehomes.com/state/tx/dallasft-worth/110-decoursey-drive
+2026-12-19 15:14,Meritage Homes,217 Decoursey Drive,,Princeton,273389,290389,-17000,50,3,https://www.meritagehomes.com/state/tx/dallasft-worth/217-decoursey-drive
+2026-12-19 15:14,Beazer Homes,122 Willowbranch Drive,Woodcreek,Fate,524990,529990,-5000,61,1,https://www.beazer.com/dallas-TX/fate/woodcreek/summerfield/1809
+2026-12-19 15:14,M/I Homes,5412 Polina Street,Lily Creek at Sutton Fields,Aubrey,529990,529990,0,61,0,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/celina/lily-creek-at-sutton-fields/presidio-plan/5412-polina-street
 2026-12-19 13:36,D.R. Horton,2801 Flowers Drive,Eagle Creek,Denton,359960,373630,-13670,61,2,https://www.drhorton.com/texas/fort-worth/denton/eagle-creek/qmis/2801-flowers-drive
 2026-12-19 12:42,Highland Homes,924 Shadow Creek Drive,Quail Hollow,Rockwall,800000,800000,0,3,0,https://www.highlandhomes.com/dfw/rockwall/quail-hollow/145-081
 2026-12-19 11:38,Coventry Homes,3104 Patrinia Street,Verandah Crossings 60,Royse City,430500,449990,-19490,4,1,https://www.coventryhomes.com/new-homes/tx/royse-city/verandah-crossings-60/laredo/3104-patrinia-street/
@@ -312,6 +318,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-14 23:41,Coventry Homes,1504 Ramble Way,Ramble 40,Celina,434990,449990,-15000,57,2,https://www.coventryhomes.com/new-homes/tx/celina/ramble-40/karnes/1504-ramble-way/
 2026-12-14 23:41,Coventry Homes,1624 Peridot Parkway,Solterra 40,Mesquite,349990,379990,-30000,57,1,https://www.coventryhomes.com/new-homes/tx/mesquite/solterra-40/morris/1624-peridot-parkway/
 2026-12-14 23:41,Coventry Homes,4429 Ramona Drive,Painted Tree 60,McKinney,824880,799880,25000,57,0,https://www.coventryhomes.com/new-homes/tx/mckinney/painted-tree-60/shepherd/4429-ramona-drive/
+2026-12-14 23:41,Beazer Homes,122 Willowbranch Drive,Woodcreek,Fate,524990,529990,-5000,56,1,https://www.beazer.com/dallas-TX/fate/woodcreek/summerfield/1809
 2026-12-14 23:41,Perry Homes,908 Lookout Drive,Terraces 82 100,Rockwall,917900,917900,0,57,0,https://www.perryhomes.com/new-homes/texas/dallas/terraces/terraces-82-100/908-lookout-drive
 2026-12-14 23:41,Perry Homes,4008 Infinity Lane,Mosaic 50,Celina,778900,778900,0,57,0,https://www.perryhomes.com/new-homes/texas/dallas/mosaic/mosaic-50/4008-infinity-lane
 2026-12-14 23:41,M/I Homes,5201 Woodway Drive,Vintage Village,Argyle,429990,449990,-20000,57,2,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/argyle/vintage-village/barbosa-plan/5201-woodway-drive
