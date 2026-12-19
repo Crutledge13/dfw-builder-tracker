@@ -1,4 +1,5 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-19 13:36,D.R. Horton,2801 Flowers Drive,Eagle Creek,Denton,359960,373630,-13670,61,2,https://www.drhorton.com/texas/fort-worth/denton/eagle-creek/qmis/2801-flowers-drive
 2026-12-19 12:42,Highland Homes,924 Shadow Creek Drive,Quail Hollow,Rockwall,800000,800000,0,3,0,https://www.highlandhomes.com/dfw/rockwall/quail-hollow/145-081
 2026-12-19 11:38,Coventry Homes,3104 Patrinia Street,Verandah Crossings 60,Royse City,430500,449990,-19490,4,1,https://www.coventryhomes.com/new-homes/tx/royse-city/verandah-crossings-60/laredo/3104-patrinia-street/
 2026-12-19 09:43,Coventry Homes,2708 Paddington Drive,Cambridge Crossing 60,Celina,774990,774990,0,61,0,https://www.coventryhomes.com/new-homes/tx/celina/cambridge-crossing-60/garza/2708-paddington-drive/
@@ -660,6 +661,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-03 15:50,D.R. Horton,2709 Flowers Drive,Eagle Creek,Denton,389990,412990,-23000,43,1,https://www.drhorton.com/texas/fort-worth/denton/eagle-creek/qmis/2709-flowers-drive
 2026-12-03 13:51,Highland Homes,1613 Primms Place,Wellington,,480000,494999,-14999,45,2,https://www.highlandhomes.com/dfw/ft-worth/wellington/844-034
 2026-12-03 13:51,K. Hovnanian Homes,1283 Butterfly Dale Drive,Elevon,Lavon,499000,519000,-20000,45,1,https://www.khov.com/new-construction-homes/texas/lavon/elevon/mykonos-1283-butterfly-dale-drive-0111/
+2026-12-03 13:51,D.R. Horton,2801 Flowers Drive,Eagle Creek,Denton,359960,373630,-13670,45,2,https://www.drhorton.com/texas/fort-worth/denton/eagle-creek/qmis/2801-flowers-drive
 2026-12-03 13:51,D.R. Horton,2700 Flowers Drive,Eagle Creek,Denton,369990,384990,-15000,45,1,https://www.drhorton.com/texas/fort-worth/denton/eagle-creek/qmis/2700-flowers-drive
 2026-12-03 13:51,D.R. Horton,2901 Hornbill Street,Eagle Creek,Denton,369950,386990,-17040,45,2,https://www.drhorton.com/texas/fort-worth/denton/eagle-creek/qmis/2901-hornbill-street
 2026-12-03 13:51,D.R. Horton,185 Sage Road,Springhill South,Boyd,280990,280990,0,37,0,https://www.drhorton.com/texas/fort-worth/boyd/springhill-south/qmis/185-sage-road
