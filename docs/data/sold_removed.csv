@@ -1,4 +1,6 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-21 06:43,D.R. Horton,9400 Osprey Ave,Hidden Lakes,McKinney,567990,567990,0,63,0,https://www.drhorton.com/texas/dallas/mckinney/hidden-lakes/qmis/9400-osprey-ave
+2026-12-21 06:43,D.R. Horton,910 Milkweed Dr,Waterbend,Euless,435285,435285,0,63,0,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/910-milkweed-dr
 2026-12-21 03:31,D.R. Horton,9508 Prairie View Trail,Prairie Oaks,Oak Point,348990,344990,4000,48,0,https://www.drhorton.com/texas/dallas/oak-point/prairie-oaks/qmis/9508-prairie-view-trail
 2026-12-21 03:31,Perry Homes,8136 Western Lakes Drive,Talon Hills 60 70,Dallas,805900,788900,17000,63,0,https://www.perryhomes.com/new-homes/texas/dallas/talon-hills/talon-hills-60-70/8136-western-lakes-drive
 2026-12-20 22:40,Highland Homes,4100 Meander Way,Mosaic,Celina,1245000,1295000,-50000,63,1,https://www.highlandhomes.com/dfw/celina/mosaic/121-043
@@ -1806,6 +1808,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-29 18:56,D.R. Horton,906 Milkweed Dr,Waterbend,Euless,484240,504240,-20000,10,1,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/906-milkweed-dr
 2026-10-29 18:56,Beazer Homes,3930 Condor Drive,Wildcat Ranch,Crandall,259990,274990,-15000,10,1,https://www.beazer.com/dallas-TX/crandall/wildcat-ranch/allegheny2/4037
 2026-10-29 18:56,Meritage Homes,2210 Windy Trail,,Princeton,438885,438885,0,10,0,https://www.meritagehomes.com/state/tx/dallasft-worth/2210-windy-trail
+2026-10-29 16:38,D.R. Horton,910 Milkweed Dr,Waterbend,Euless,429990,435285,-5295,10,0,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/910-milkweed-dr
 2026-10-29 16:38,David Weekley Homes,9504 Dahlia Boulevard,Talia,Mesquite,359990,359990,0,9,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/mesquite/talia/19810031
 2026-10-29 14:40,D.R. Horton,928 Jefferson Way,Hanolley Hills,Sherman,274990,274990,0,10,0,https://www.drhorton.com/texas/dallas/sherman/hanolley-hills/qmis/928-jefferson-way
 2026-10-29 14:40,D.R. Horton,205 Tall Cedar Way,Arbor Trails South,Princeton,205975,212975,-7000,10,1,https://www.drhorton.com/texas/dallas/princeton/arbor-trails-south/qmis/205-tall-cedar-way
