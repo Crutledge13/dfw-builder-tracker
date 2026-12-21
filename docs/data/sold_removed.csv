@@ -1,4 +1,15 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-21 16:37,Highland Homes,906 Montrose Drive,Quail Hollow,Rockwall,775000,775000,0,63,0,https://www.highlandhomes.com/dfw/rockwall/quail-hollow/146-009
+2026-12-21 16:37,Trophy Signature Homes,376 Millwood Road,Nicholson Ranch,Lavon,254990,284990,-30000,63,4,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/nicholson-ranch/376-millwood-road
+2026-12-21 16:37,First Texas Homes,7116 Seagrove Court,,Grand Prairie,710000,710000,0,53,0,https://www.firsttexashomes.com/community/grand-prairie/16496/mira-lagos-crossing/1675296/7116-seagrove-court-grand-prairie-tx-75054/
+2026-12-21 16:37,First Texas Homes,220 Broadmoor Ln,,Ovilla,822217,822217,0,63,0,https://www.firsttexashomes.com/community/ovilla/16519/broadmoor-estates/5000168/220-broadmoor-ln-ovilla-tx-75154/
+2026-12-21 16:37,First Texas Homes,8418 Bremerton Tr,,Frisco,767950,767950,0,63,0,https://www.firsttexashomes.com/community/frisco/16506/villages-of-creekwood/1742451/8418-bremerton-tr-frisco-tx-75036/
+2026-12-21 16:37,First Texas Homes,281 Cheyenne Mountain Dr,,Ovilla,769950,769950,0,63,0,https://www.firsttexashomes.com/community/ovilla/16519/broadmoor-estates/5000156/281-cheyenne-mountain-dr-ovilla-tx-75154/
+2026-12-21 16:37,First Texas Homes,6109 Glacier Way,,Denton,443055,443055,0,63,0,https://www.firsttexashomes.com/community/denton/18639/parkside/5000197/6109-glacier-way-denton-tx-76210/
+2026-12-21 16:37,First Texas Homes,9825 Aiken Court,,Forney,689950,689950,0,63,0,https://www.firsttexashomes.com/community/forney/16548/polo-ridge/1731293/9825-aiken-court-forney-tx-75126/
+2026-12-21 16:37,First Texas Homes,1211 Stone Cliff Dr,,Lucas,568513,568513,0,55,0,https://www.firsttexashomes.com/community/lucas/16494/inspiration/5000218/1211-stone-cliff-dr-lucas-tx-75098/
+2026-12-21 16:37,D.R. Horton,2049 Whispering Ln,Windchime,Celina,341990,361990,-20000,63,1,https://www.drhorton.com/texas/dallas/celina/windchime/qmis/2049-whispering-ln
+2026-12-21 16:37,David Weekley Homes,2120 Lakeside Drive,Northshore at Lakewood Village Estate Series,Lakewood Village,1024789,1024789,0,62,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/lakewood-village/northshore-at-lakewood-village-estate-series/19870005
 2026-12-21 15:30,Trophy Signature Homes,448 Hocking Hills Drive,Dove Hollow,Waxahachie,439990,457490,-17500,63,3,https://trophysignaturehomes.com/homes/dallas-ft-worth/waxahachie/dove-hollow/448-hocking-hills-drive
 2026-12-21 15:30,Century Communities,2204 Trailside Dr.,Hickory Hill,Sherman,319900,324900,-5000,63,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/sherman/hickory-hill/lots/1a24-2204-trailside-dr
 2026-12-21 15:30,D.R. Horton,2011 Serene Springs Rd,Windchime,Celina,358990,363990,-5000,63,1,https://www.drhorton.com/texas/dallas/celina/windchime/qmis/2011-serene-springs-rd
@@ -318,7 +329,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-15 19:34,D.R. Horton,721 Shady Elm Street,Villages on Mckinney Street,Denton,266490,266490,0,57,0,https://www.drhorton.com/texas/fort-worth/denton/villages-on-mckinney-street/qmis/721-shady-elm-street
 2026-12-15 19:34,D.R. Horton,1309 Dry Brook Way,Winchester Crossing,Princeton,301490,376490,-75000,50,1,https://www.drhorton.com/texas/dallas/princeton/winchester-crossing/qmis/1309-dry-brook-way
 2026-12-15 19:34,D.R. Horton,1437 North Carolina Avenue,Boardwalk,Lancaster,359990,359990,0,42,0,https://www.drhorton.com/texas/dallas/lancaster/boardwalk/qmis/1437-north-carolina-avenue
-2026-12-15 19:34,D.R. Horton,2824 Maple Orchard Lane,Orchard Village,Fort Worth,251990,251990,0,41,0,https://www.drhorton.com/texas/fort-worth/fort-worth/orchard-village/qmis/2824-maple-orchard-lane
 2026-12-15 19:34,D.R. Horton,6106 Silver Maple Way,Arbor Trails,Princeton,216990,216990,0,14,0,https://www.drhorton.com/texas/dallas/princeton/arbor-trails/qmis/6106-silver-maple-way
 2026-12-15 19:34,Beazer Homes,7319 Prairieside Trail,Goodland,Midlothian,569990,569990,0,8,0,https://www.beazer.com/dallas-TX/midlothian/goodland/summerfield3/0803
 2026-12-15 19:34,Beazer Homes,3408 Glorious Court,Heath Golf and Yacht Club,Heath,775713,775713,0,5,0,https://www.beazer.com/dallas-TX/heath/heath-golf-and-yacht-club/kerrville/0205
