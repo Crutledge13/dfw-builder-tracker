@@ -1,4 +1,6 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-21 09:11,Riverside Homebuilders,120 Pheasant Run Drive,,Rhome,494900,518900,-24000,63,4,https://www.riversidehomebuilders.com/quick-move-in/120-pheasant-run-drive
+2026-12-21 09:11,Riverside Homebuilders,804 Silverleaf Drive,,Ennis,379900,397950,-18050,63,1,https://www.riversidehomebuilders.com/quick-move-in/804-silverleaf-drive
 2026-12-21 06:43,D.R. Horton,9400 Osprey Ave,Hidden Lakes,McKinney,567990,567990,0,63,0,https://www.drhorton.com/texas/dallas/mckinney/hidden-lakes/qmis/9400-osprey-ave
 2026-12-21 06:43,D.R. Horton,910 Milkweed Dr,Waterbend,Euless,435285,435285,0,63,0,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/910-milkweed-dr
 2026-12-21 03:31,D.R. Horton,9508 Prairie View Trail,Prairie Oaks,Oak Point,348990,344990,4000,48,0,https://www.drhorton.com/texas/dallas/oak-point/prairie-oaks/qmis/9508-prairie-view-trail
@@ -1354,7 +1356,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-14 13:24,Trophy Signature Homes,703 Edgehurst Drive,Eastridge,McKinney,344990,344990,0,15,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/eastridge/703-edgehurst-drive
 2026-11-14 13:24,Beazer Homes,3734 Thimbleberry Trail,Goodland,Midlothian,479990,479990,0,26,0,https://www.beazer.com/dallas-TX/midlothian/goodland/richland/0513
 2026-11-14 13:24,M/I Homes,772 Grand Dale Drive,Elevon,Lavon,324990,329990,-5000,26,1,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/lavon/elevon/esparanza-plan/772-grand-dale-drive
-2026-11-14 11:05,Coventry Homes,2713 Paddington Drive,Cambridge Crossing 60,Celina,724990,724990,0,26,0,https://www.coventryhomes.com/new-homes/tx/celina/cambridge-crossing-60/lockhart/2713-paddington-drive/
 2026-11-14 11:05,Coventry Homes,2224 Birch Street,South Pointe 65,Mansfield,649990,674990,-25000,26,1,https://www.coventryhomes.com/new-homes/tx/mansfield/south-pointe-65/caddo-ii/2224-birch-street/
 2026-11-14 11:05,D.R. Horton,4113 Woodhill Bend Drive,Sunnycreek,Crowley,289990,289990,0,26,0,https://www.drhorton.com/texas/fort-worth/crowley/sunnycreek/qmis/4113-woodhill-bend-drive
 2026-11-14 11:05,Beazer Homes,2246 Zurek Lane,Heath Golf and Yacht Club,Heath,779990,834956,-54966,26,2,https://www.beazer.com/dallas-TX/heath/heath-golf-and-yacht-club/northcliffe/0203
