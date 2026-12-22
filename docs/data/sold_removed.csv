@@ -1,4 +1,20 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-22 12:55,D.R. Horton,1036 Boll Weevil Drive,Lankford Farms,Cleburne,284990,284990,0,64,0,https://www.drhorton.com/texas/fort-worth/cleburne/lankford-farms/qmis/1036-boll-weevil-drive
+2026-12-22 12:55,D.R. Horton,1647 Mantle Road,Crane Crossing,Crandall,283740,293740,-10000,64,1,https://www.drhorton.com/texas/dallas/crandall/crane-crossing/qmis/1647-mantle-road
+2026-12-22 12:55,D.R. Horton,2020 Whispering Ln,Windchime,Celina,304990,315890,-10900,64,1,https://www.drhorton.com/texas/dallas/celina/windchime/qmis/2020-whispering-ln
+2026-12-22 12:55,D.R. Horton,830 Lantana Ln,Windrose,Pilot Point,344490,339490,5000,64,0,https://www.drhorton.com/texas/dallas/pilot-point/windrose/qmis/830-lantana-ln
+2026-12-22 12:55,D.R. Horton,648 Sky Muse Drive,Elevon,Lavon,322990,322990,0,64,0,https://www.drhorton.com/texas/dallas/lavon/elevon/qmis/648-sky-muse-drive
+2026-12-22 12:55,D.R. Horton,502 Campfield Drive,Trailstone,Caddo Mills,292490,302490,-10000,54,1,https://www.drhorton.com/texas/dallas/caddo-mills/trailstone/qmis/502-campfield-drive
+2026-12-22 12:55,D.R. Horton,16817 Laguna Vista Street,Lonestar at Liberty Trails,Justin,349990,359990,-10000,52,1,https://www.drhorton.com/texas/fort-worth/fort-worth/lonestar-at-liberty-trails/qmis/16817-laguna-vista-street
+2026-12-22 12:55,D.R. Horton,1929 Jackson Street,Legado,Cleburne,304990,314990,-10000,47,1,https://www.drhorton.com/texas/fort-worth/cleburne/legado/qmis/1929-jackson-street
+2026-12-22 12:55,D.R. Horton,331 Whispering Pine Drive,Wildwood,Royse City,243490,318490,-75000,46,1,https://www.drhorton.com/texas/dallas/royse-city/wildwood/qmis/331-whispering-pine-drive
+2026-12-22 12:55,D.R. Horton,1038 Thornberry Drive,Wildcat Ranch,Crandall,256740,261740,-5000,41,1,https://www.drhorton.com/texas/dallas/crandall/wildcat-ranch/qmis/1038-thornberry-drive
+2026-12-22 12:55,D.R. Horton,5348 Cormorant Grove,Wildcat Ranch,Crandall,248740,253740,-5000,41,1,https://www.drhorton.com/texas/dallas/crandall/wildcat-ranch/qmis/5348-cormorant-grove
+2026-12-22 12:55,D.R. Horton,5751 Sunshine Lane,Wildcat Ranch,Crandall,282740,287740,-5000,41,1,https://www.drhorton.com/texas/dallas/crandall/wildcat-ranch/qmis/5751-sunshine-lane
+2026-12-22 12:55,D.R. Horton,142 Blackbrush Court,Bluestem,Rhome,369705,393205,-23500,39,1,https://www.drhorton.com/texas/fort-worth/rhome/bluestem/qmis/142-blackbrush-court
+2026-12-22 12:55,D.R. Horton,1319 Dry Brook Way,Winchester Crossing,Princeton,276490,276490,0,28,0,https://www.drhorton.com/texas/dallas/princeton/winchester-crossing/qmis/1319-dry-brook-way
+2026-12-22 12:55,D.R. Horton,2333 Crockett Way,Woods at Lindsey Place,Anna,304990,304990,0,14,0,https://www.drhorton.com/texas/dallas/anna/woods-at-lindsey-place/qmis/2333-crockett-way
+2026-12-22 12:55,D.R. Horton,1005 Rustler Drive,Waverly Estates,Josephine,297990,297990,0,5,0,https://www.drhorton.com/texas/dallas/josephine/waverly-estates/qmis/1005-rustler-drive
 2026-12-22 11:06,Trophy Signature Homes,1110 Sundog Drive,Windmore,Princeton,319990,323990,-4000,53,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/windmore/1110-sundog-drive
 2026-12-22 11:06,D.R. Horton,621 Dunham Road,Riverfield,Josephine,285990,290990,-5000,64,1,https://www.drhorton.com/texas/dallas/josephine/riverfield/qmis/621-dunham-road
 2026-12-22 11:06,D.R. Horton,816 Archer Street,Hadley Farms,Godley,289990,299490,-9500,64,1,https://www.drhorton.com/texas/fort-worth/godley/hadley-farms/qmis/816-archer-street
@@ -1755,7 +1771,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-02 05:00,David Weekley Homes,11724 Wildwood Street,Treeline,Justin,459000,499000,-40000,12,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/justin/treeline/19460039
 2026-11-02 00:52,Highland Homes,1634 Secco Way,Sonoma Verde,McLendon-Chisholm,525000,549900,-24900,14,1,https://www.highlandhomes.com/dfw/mclendon-chisholm/sonoma-verde/875-107
 2026-11-02 00:52,Perry Homes,2530 Swansong Lane,Devonshire 55,Forney,499900,496900,3000,14,0,https://www.perryhomes.com/new-homes/texas/dallas/devonshire/devonshire-55/2530-swansong-lane
-2026-11-02 00:52,D.R. Horton,4144 Woodhill Bend Drive,Sunnycreek,Crowley,303990,303990,0,14,0,https://www.drhorton.com/texas/fort-worth/crowley/sunnycreek/qmis/4144-woodhill-bend-drive
 2026-11-01 20:29,Highland Homes,3624 Barrel Lane,Sandbrock Ranch,Aubrey,449000,459990,-10990,14,1,https://www.highlandhomes.com/dfw/aubrey/sandbrock-ranch/865-655
 2026-11-01 20:29,HistoryMaker Homes,2936 Kimberwick Drive,Churchill,Anna,319990,319990,0,5,0,https://www.historymaker.com/new-homes/dallas-fort-worth/anna/churchill/2936-kimberwick-drive
 2026-11-01 20:29,HistoryMaker Homes,4869 Dee Street,Century Farms,Celina,379900,379900,0,5,0,https://www.historymaker.com/new-homes/dallas-fort-worth/celina/century-farms/4869-dee-street-61
@@ -1867,6 +1882,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-29 08:32,Perry Homes,273 Rosemallow Lane,Myrtle Creek 71,Waxahachie,655900,655900,0,10,0,https://www.perryhomes.com/new-homes/texas/dallas/myrtle-creek/myrtle-creek-71/273-rosemallow-lane
 2026-10-29 08:32,Perry Homes,3518 Bear Street,Meraki 50,Forney,579900,579900,0,10,0,https://www.perryhomes.com/new-homes/texas/dallas/meraki/meraki-50/3518-bear-street
 2026-10-29 08:32,Perry Homes,1493 Senkel Drive,Mantua 65,Anna,720900,714900,6000,10,0,https://www.perryhomes.com/new-homes/texas/dallas/mantua/mantua-65/1493-senkel-drive
+2026-10-29 08:32,D.R. Horton,2020 Whispering Ln,Windchime,Celina,316990,315890,1100,10,1,https://www.drhorton.com/texas/dallas/celina/windchime/qmis/2020-whispering-ln
 2026-10-29 05:25,Coventry Homes,2809 Starlight Trail,Pecan Square 50,Northlake,599990,624990,-25000,10,1,https://www.coventryhomes.com/new-homes/tx/northlake/pecan-square-50/mineola/2809-starlight-trail/
 2026-10-29 05:25,D.R. Horton,10749 Black Onyx Drive,Rock Creek West,Fort Worth,367420,367420,0,10,0,https://www.drhorton.com/texas/fort-worth/fort-worth/rock-creek-west/qmis/10749-black-onyx-drive
 2026-10-29 04:35,D.R. Horton,10313 Mayhew Street,Townes Landing,Fort Worth,322990,322990,0,10,0,https://www.drhorton.com/texas/fort-worth/fort-worth/townes-landing/qmis/10313-mayhew-street
