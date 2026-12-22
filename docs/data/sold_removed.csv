@@ -1,4 +1,8 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-21 19:44,Trophy Signature Homes,2008 Homestretch Drive,Stonehaven,Seagoville,309990,321990,-12000,64,3,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/2008-homestretch-drive
+2026-12-21 19:44,Bloomfield Homes,1226 Abbeygreen Road,Devonshire Classic 60 65,Forney,525000,525000,0,63,0,https://www.bloomfieldhomes.com/new-homes/tx/forney/devonshire-classic-60-65/carolina-iv/1226-abbeygreen-road-1
+2026-12-21 19:44,First Texas Homes,2108 Corbera Drive,,Little Elm,549950,549950,0,64,0,https://www.firsttexashomes.com/community/little-elm/16491/valencia-on-the-lake/1735369/2108-corbera-drive-little-elm-tx-75068/
+2026-12-21 19:44,D.R. Horton,3087 Misty Morning Lane,Maplewood Meadows,Rowlett,266490,266490,0,48,0,https://www.drhorton.com/texas/dallas/talty/maplewood-meadows/qmis/3087-misty-morning-lane
 2026-12-21 16:37,Highland Homes,906 Montrose Drive,Quail Hollow,Rockwall,775000,775000,0,63,0,https://www.highlandhomes.com/dfw/rockwall/quail-hollow/146-009
 2026-12-21 16:37,Trophy Signature Homes,376 Millwood Road,Nicholson Ranch,Lavon,254990,284990,-30000,63,4,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/nicholson-ranch/376-millwood-road
 2026-12-21 16:37,First Texas Homes,7116 Seagrove Court,,Grand Prairie,710000,710000,0,53,0,https://www.firsttexashomes.com/community/grand-prairie/16496/mira-lagos-crossing/1675296/7116-seagrove-court-grand-prairie-tx-75054/
@@ -747,7 +751,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-03 05:32,Trophy Signature Homes,209 Whitlow Drive,Southridge,McKinney,391990,405990,-14000,45,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/southridge/209-whitlow-drive
 2026-12-03 05:32,Trophy Signature Homes,4716 Carina Road,Painted Tree,McKinney,524990,539990,-15000,45,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/painted-tree/4716-carina-road
 2026-12-03 05:32,Trophy Signature Homes,3211 Dahlia Lane,Sunset Ranch,Gunter,433490,437490,-4000,45,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/gunter/sunset-ranch/3211-dahlia-lane
-2026-12-03 05:32,Trophy Signature Homes,4206 Fork Drive,Lakehaven,Farmersville,264990,264990,0,45,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/farmersville/lakehaven/4206-fork-drive
 2026-12-03 05:32,Trophy Signature Homes,4210 Zoe Lane,Lakehaven,Farmersville,287490,287490,0,45,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/farmersville/lakehaven/4210-zoe-lane
 2026-12-03 05:32,Trophy Signature Homes,1100 Old Stead Drive,Eastridge,McKinney,364990,365990,-1000,37,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/eastridge/1100-old-stead-drive
 2026-12-03 05:32,Trophy Signature Homes,4712 Carina Road,Painted Tree,McKinney,644490,649490,-5000,35,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/painted-tree/4712-carina-road
@@ -1180,9 +1183,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-19 16:22,Trophy Signature Homes,1509 Wild Plum Way,Lone Oak,Alvarado,309990,314990,-5000,31,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1509-wild-plum-way
 2026-11-19 16:22,Trophy Signature Homes,1114 Sagebrush Lane,Nicholson Ranch,Lavon,314990,314990,0,29,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/nicholson-ranch/1114-sagebrush-lane
 2026-11-19 14:59,D.R. Horton,17140 Manzanilla Drive,Wildflower Ranch,Justin,449990,449990,0,31,0,https://www.drhorton.com/texas/fort-worth/justin/wildflower-ranch/qmis/17140-manzanilla-drive
-2026-11-19 14:59,Trophy Signature Homes,3512 Brompton Drive,Southridge,McKinney,399990,409990,-10000,31,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/southridge/3512-brompton-drive
 2026-11-19 14:59,Trophy Signature Homes,516 Green Gables Drive,Southridge,McKinney,259990,268990,-9000,31,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/southridge/516-green-gables-drive
-2026-11-19 14:59,Trophy Signature Homes,3610 Valwood Drive,Southridge,McKinney,335990,335990,0,31,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/southridge/3610-valwood-drive
 2026-11-19 14:59,Trophy Signature Homes,2007 Steeplechase Lane,Stonehaven,Seagoville,339990,339990,0,31,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/seagoville/stonehaven/2007-steeplechase-lane
 2026-11-19 14:59,Trophy Signature Homes,1501 Hemlock Drive,Lone Oak,Alvarado,306990,306990,0,31,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1501-hemlock-drive
 2026-11-19 14:59,Trophy Signature Homes,740 Pescado Way,Terra Vella,Fort Worth,359990,359990,0,21,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/dallas-ft-worth/terra-vella/740-pescado-way
@@ -1369,7 +1370,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-14 17:16,Trophy Signature Homes,2707 Delevan Drive,Lowry Trails,Princeton,334990,342490,-7500,22,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/lowry-trails/2707-delevan-drive
 2026-11-14 15:28,First Texas Homes,1728 Willow Patch Drive,,Denton,308950,308950,0,26,0,https://www.firsttexashomes.com/community/denton/17081/the-meadows/1703126/1728-willow-patch-drive-denton-tx-76249/
 2026-11-14 15:28,Trophy Signature Homes,6648 Valley Lake Lane,Tesoro at Chisholm Trail Ranch,Crowley,327990,332990,-5000,26,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/crowley/tesoro-at-chisholm-trail-ranch/6648-valley-lake-lane
-2026-11-14 15:28,Trophy Signature Homes,728 Pescado Way,Terra Vella,Fort Worth,321990,321990,0,16,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/dallas-ft-worth/terra-vella/728-pescado-way
 2026-11-14 13:24,Trophy Signature Homes,201 Fairlawn Drive,Southridge,McKinney,309990,319990,-10000,26,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/southridge/201-fairlawn-drive
 2026-11-14 13:24,Trophy Signature Homes,2308 Warm Glow Way,Windmore,Princeton,363990,363990,0,26,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/windmore/2308-warm-glow-way
 2026-11-14 13:24,Trophy Signature Homes,703 Edgehurst Drive,Eastridge,McKinney,344990,344990,0,15,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/eastridge/703-edgehurst-drive
@@ -1745,7 +1745,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-01 13:54,Trophy Signature Homes,732 Brightstar Drive,Morningstar,Aledo,364990,364990,0,13,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/aledo/morningstar/732-brightstar-drive
 2026-11-01 13:54,Trophy Signature Homes,3208 Dahlia Drive,Sunset Ranch,Gunter,319990,319990,0,13,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/gunter/sunset-ranch/3208-dahlia-drive
 2026-11-01 13:54,Trophy Signature Homes,2301 Warm Glow Way,Windmore,Princeton,298990,298990,0,13,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/windmore/2301-warm-glow-way
-2026-11-01 13:54,Trophy Signature Homes,10608 Blakely Creek Road,Ventana,Fort Worth,405990,405990,0,13,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/fort-worth/ventana/10608-blakely-creek-road
 2026-11-01 13:54,Trophy Signature Homes,4701 Carina Road,Painted Tree,McKinney,571990,581990,-10000,13,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/painted-tree/4701-carina-road
 2026-11-01 13:54,Trophy Signature Homes,6007 Broadacre Drive,Eastridge,McKinney,447990,447990,0,5,0,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/eastridge/6007-broadacre-drive
 2026-11-01 13:54,David Weekley Homes,2105 Sandlin Drive,Walsh Cottage,Fort Worth,489093,550675,-61582,12,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/fort-worth/walsh-cottage/18960165
