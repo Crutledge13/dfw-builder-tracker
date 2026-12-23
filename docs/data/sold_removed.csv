@@ -1,4 +1,9 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-23 12:04,Coventry Homes,3917 River Rock Avenue,Chalk Hill,Celina,328990,328990,0,8,0,https://www.coventryhomes.com/new-homes/tx/celina/chalk-hill/sierra/3917-river-rock-avenue/
+2026-12-23 12:04,D.R. Horton,1644 Mantle Road,Crane Crossing,Crandall,279740,279740,0,65,0,https://www.drhorton.com/texas/dallas/crandall/crane-crossing/qmis/1644-mantle-road
+2026-12-23 12:04,Bloomfield Homes,1625 Community Drive,Addison Hills Classic 60s,Cedar Hill,550000,555000,-5000,65,1,https://www.bloomfieldhomes.com/new-homes/tx/cedar-hill/addison-hills-classic-60s/spring-cress-ii/1625-community-drive/
+2026-12-23 12:04,Bloomfield Homes,12728 Rocky Top Road,Coyote Crossing,Godley,529990,529990,0,65,0,https://www.bloomfieldhomes.com/new-homes/tx/godley/coyote-crossing/daffodil/12728-rocky-top-road/
+2026-12-23 12:04,M/I Homes,7625 Spicebush Drive,Meadow Park,Ponder,286990,287990,-1000,65,1,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/denton/meadow-park/periwinkle-plan/7625-spicebush-drive
 2026-12-23 08:52,D.R. Horton,909 Milkweed Dr,Waterbend,Euless,474990,523485,-48495,65,1,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/909-milkweed-dr
 2026-12-23 08:52,D.R. Horton,911 Milkweed Dr,Waterbend,Euless,424990,469240,-44250,65,2,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/911-milkweed-dr
 2026-12-23 08:52,D.R. Horton,10409 Sarasota Street,Lakeview Pointe,Grand Prairie,458490,463780,-5290,65,2,https://www.drhorton.com/texas/fort-worth/grand-prairie/lakeview-pointe/qmis/10409-sarasota-street
@@ -596,7 +601,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-09 15:44,David Weekley Homes,7542 Epiphany Way,Goodland Garden Series,Prairie Ridge,363990,399990,-36000,50,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/grand-prairie/goodland-garden-series/19970006
 2026-12-09 10:06,Century Communities,1017 Park Oak Lane,Miraverde South,Crowley,324888,349900,-25012,51,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/crowley/miraverde-south/lots/20214-1017-park-oak-lane
 2026-12-09 10:06,D.R. Horton,1049 Standing Point Drive,Rosewood at Beltmill,Fort Worth,367250,390250,-23000,39,1,https://www.drhorton.com/texas/fort-worth/fort-worth/rosewood-at-beltmill/qmis/1049-standing-point-drive
-2026-12-09 10:06,Bloomfield Homes,215 Navajo Trail,Sunset Ridge,Alvarado,397990,404900,-6910,51,2,https://www.bloomfieldhomes.com/new-homes/tx/alvarado/sunset-ridge/rockcress/215-navajo-trail/
 2026-12-09 10:06,Bloomfield Homes,3309 Creekhollow Court,Glenwood Meadows,Denton,609990,619990,-10000,51,1,https://www.bloomfieldhomes.com/new-homes/tx/denton/glenwood-meadows/magnolia-ii/3309-creekhollow-court/
 2026-12-09 10:06,Bloomfield Homes,321 Atlas Cedar Drive,Maplewood,Glenn Heights,504990,509990,-5000,51,1,https://www.bloomfieldhomes.com/new-homes/tx/glenn-heights/maplewood/violet-iv/321-atlas-cedar-drive/
 2026-12-09 10:06,Bloomfield Homes,550 Pearly Top Drive,Maplewood,Glenn Heights,449990,458990,-9000,51,1,https://www.bloomfieldhomes.com/new-homes/tx/glenn-heights/maplewood/cypress-ii/550-pearly-top-drive/
@@ -1121,6 +1125,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-23 23:59,Highland Homes,3333 Pink Petal Drive,Goodland,Venus,645000,660000,-15000,36,1,https://www.highlandhomes.com/dfw/venus/goodland/8003-018
 2026-11-23 23:59,Highland Homes,4444 Lamplights Drive,Mosaic,Celina,669998,669998,0,36,0,https://www.highlandhomes.com/dfw/celina/mosaic/8009-013
 2026-11-23 23:59,D.R. Horton,1640 Mantle Road,Crane Crossing,Crandall,313740,313740,0,36,0,https://www.drhorton.com/texas/dallas/crandall/crane-crossing/qmis/1640-mantle-road
+2026-11-23 23:59,D.R. Horton,1644 Mantle Road,Crane Crossing,Crandall,279740,279740,0,36,0,https://www.drhorton.com/texas/dallas/crandall/crane-crossing/qmis/1644-mantle-road
 2026-11-23 23:59,D.R. Horton,3310 Twilight Trail,Maplewood Meadows,Rowlett,238490,238490,0,36,0,https://www.drhorton.com/texas/dallas/talty/maplewood-meadows/qmis/3310-twilight-trail
 2026-11-23 23:59,D.R. Horton,3344 Pier View Street,Lakeview Pointe,Grand Prairie,454340,454340,0,36,0,https://www.drhorton.com/texas/fort-worth/grand-prairie/lakeview-pointe/qmis/3344-pier-view-street
 2026-11-23 23:59,D.R. Horton,125 Lantern Road,Trailstone,Caddo Mills,339590,339590,0,36,0,https://www.drhorton.com/texas/dallas/caddo-mills/trailstone/qmis/125-lantern-road
