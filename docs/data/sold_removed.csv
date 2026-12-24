@@ -1,4 +1,13 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-24 05:50,D.R. Horton,1505 Sheldon Drive,Parkerville Meadows,DeSoto,367340,377340,-10000,55,2,https://www.drhorton.com/texas/dallas/desoto/parkerville-meadows/qmis/1505-sheldon-drive
+2026-12-24 05:50,D.R. Horton,4078 Sparrow St,Cardinal Hills,Dallas,297360,297360,0,50,0,https://www.drhorton.com/texas/dallas/dallas/cardinal-hills/qmis/4078-sparrow-st
+2026-12-24 05:50,Bloomfield Homes,4105 Miscellany Lane,Mosaic,Celina,669990,674990,-5000,66,1,https://www.bloomfieldhomes.com/new-homes/tx/celina/mosaic/rose-ii/4105-miscellany-lane/
+2026-12-24 05:50,Bloomfield Homes,4112 Miscellany Lane,Mosaic,Celina,679990,689990,-10000,66,1,https://www.bloomfieldhomes.com/new-homes/tx/celina/mosaic/spring-cress-ii/4112-miscellany-lane/
+2026-12-24 05:50,Bloomfield Homes,2405 Drummond Street,Meraki,Forney,449750,479750,-30000,66,1,https://www.bloomfieldhomes.com/new-homes/tx/forney/meraki/carolina-iv/2405-drummond-street/
+2026-12-24 05:50,Bloomfield Homes,4436 Norcross Lane,Hulen Trails Elements,Fort Worth,334990,342990,-8000,66,1,https://www.bloomfieldhomes.com/new-homes/tx/fort-worth/hulen-trails-elements/camellia/4436-norcross-lane/
+2026-12-24 05:50,Bloomfield Homes,4333 Silage Lane,Silo Mills Classic 60,Joshua,474990,493990,-19000,66,4,https://www.bloomfieldhomes.com/new-homes/tx/joshua/silo-mills-classic-60/magnolia-ii/4333-silage-lane/
+2026-12-24 05:50,Bloomfield Homes,790 Alder Drive,Bear Creek Classic 50,Lavon,375777,385777,-10000,66,1,https://www.bloomfieldhomes.com/new-homes/tx/lavon/bear-creek-classic-50/cypress/790-alder-drive/
+2026-12-24 05:50,Bloomfield Homes,2310 Meek Woods Lane,Rockwood,Mansfield,844450,864450,-20000,66,2,https://www.bloomfieldhomes.com/new-homes/tx/mansfield/rockwood/primrose-vi/2310-meek-woods-lane/
 2026-12-24 04:56,D.R. Horton,435 Sunday Silence Way,Saratoga,Granbury,285600,284990,610,66,0,https://www.drhorton.com/texas/fort-worth/granbury/saratoga/qmis/435-sunday-silence-way
 2026-12-24 04:56,David Weekley Homes,5841 Water Bridge Lane,Trails at Waterside Garden Series,Fort Worth,672483,665138,7345,64,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/fort-worth/trails-at-waterside-garden-series/19480008
 2026-12-24 02:48,Trophy Signature Homes,6003 Broadacre Drive,Eastridge,McKinney,389990,407990,-18000,61,3,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/eastridge/6003-broadacre-drive
@@ -1072,6 +1081,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-25 14:12,Highland Homes,3036 Craftsman Way,Pecan Square,Northlake,549990,599990,-50000,37,1,https://www.highlandhomes.com/dfw/northlake/pecan-square/815-144
 2026-11-25 14:12,D.R. Horton,3621 Bedrock Way,Silverado,Aubrey,343990,338990,5000,37,0,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/3621-bedrock-way
 2026-11-25 14:12,D.R. Horton,3628 Bedrock Way,Silverado,Aubrey,348990,343990,5000,37,0,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/3628-bedrock-way
+2026-11-25 14:12,D.R. Horton,4078 Sparrow St,Cardinal Hills,Dallas,297360,297360,0,21,0,https://www.drhorton.com/texas/dallas/dallas/cardinal-hills/qmis/4078-sparrow-st
 2026-11-25 14:12,D.R. Horton,917 Milkweed Dr,Waterbend,Euless,474535,474535,0,3,0,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/917-milkweed-dr
 2026-11-25 14:12,D.R. Horton,4845 Silver Chute Ave,Silverado,Aubrey,377990,377990,0,8,0,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/4845-silver-chute-ave
 2026-11-25 14:12,Beazer Homes,3316 Cloyce Box Drive,Churchill,Anna,379990,399990,-20000,25,1,https://www.beazer.com/dallas-TX/anna/churchill/cascade/1607
