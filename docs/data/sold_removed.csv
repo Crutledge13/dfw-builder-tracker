@@ -1,4 +1,8 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-24 17:16,Century Communities,372 Declan Street,Pennsylvania Avenue,Springtown,324888,354900,-30012,66,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/springtown/pennsylvania-avenue/lots/1243-372-declan-street
+2026-12-24 17:16,Century Communities,709 Vineyard Way,Overland Grove,Forney,404900,429900,-25000,66,2,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/forney/overland-grove/prestige-series---60-/lots/5bnn03-709-vineyard-way
+2026-12-24 17:16,Beazer Homes,3125 Patrinia Street,Verandah,Royse City,434990,461110,-26120,66,2,https://www.beazer.com/dallas-TX/royse-city/verandah/parker/5630
+2026-12-24 17:16,Beazer Homes,802 Anthem Lane,Lovers Landing,Forney,439990,470500,-30510,66,2,https://www.beazer.com/dallas-TX/forney/lovers-landing/manor/0301
 2026-12-24 15:58,D.R. Horton,4144 Woodhill Bend Drive,Sunnycreek,Crowley,299225,299225,0,66,0,https://www.drhorton.com/texas/fort-worth/crowley/sunnycreek/qmis/4144-woodhill-bend-drive
 2026-12-24 11:56,Riverside Homebuilders,10116 Oakstone Drive,,Fort Worth,403125,403125,0,66,0,https://www.riversidehomebuilders.com/quick-move-in/10116-oakstone-drive
 2026-12-24 10:28,D.R. Horton,111 Cicero Smith Court,The Wells,Mineral Wells,218990,218990,0,34,0,https://www.drhorton.com/texas/fort-worth/mineral-wells/the-wells/qmis/111-cicero-smith-court
@@ -479,6 +483,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-15 02:52,D.R. Horton,8429 Bluebonnet Bend Road,Rosewood at Beltmill,Fort Worth,337990,361685,-23695,46,2,https://www.drhorton.com/texas/fort-worth/fort-worth/rosewood-at-beltmill/qmis/8429-bluebonnet-bend-road
 2026-12-15 02:52,D.R. Horton,1105 Brook Lane,Riverfield,Josephine,257490,257490,0,40,0,https://www.drhorton.com/texas/dallas/josephine/riverfield/qmis/1105-brook-lane
 2026-12-15 02:52,D.R. Horton,1006 Rustler Drive,Waverly Estates,Josephine,336490,336490,0,26,0,https://www.drhorton.com/texas/dallas/josephine/waverly-estates/qmis/1006-rustler-drive
+2026-12-15 02:52,Beazer Homes,802 Anthem Lane,Lovers Landing,Forney,439990,470500,-30510,56,2,https://www.beazer.com/dallas-TX/forney/lovers-landing/manor/0301
 2026-12-15 02:52,Perry Homes,2634 Brooklyn Street,Meraki 45,Forney,511900,485900,26000,57,0,https://www.perryhomes.com/new-homes/texas/dallas/meraki/meraki-45/2634-brooklyn-street
 2026-12-15 02:52,Perry Homes,2208 Atlas Drive,Ramble 60,Celina,826900,802900,24000,57,0,https://www.perryhomes.com/new-homes/texas/dallas/ramble/ramble-60/2208-atlas-drive
 2026-12-14 23:41,Highland Homes,2348 Flora Drive,Sonoma Verde,McLendon-Chisholm,475000,475000,0,57,0,https://www.highlandhomes.com/dfw/mclendon-chisholm/sonoma-verde/875-140
