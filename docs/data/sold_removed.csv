@@ -1,4 +1,5 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-24 15:58,D.R. Horton,4144 Woodhill Bend Drive,Sunnycreek,Crowley,299225,299225,0,66,0,https://www.drhorton.com/texas/fort-worth/crowley/sunnycreek/qmis/4144-woodhill-bend-drive
 2026-12-24 11:56,Riverside Homebuilders,10116 Oakstone Drive,,Fort Worth,403125,403125,0,66,0,https://www.riversidehomebuilders.com/quick-move-in/10116-oakstone-drive
 2026-12-24 10:28,D.R. Horton,111 Cicero Smith Court,The Wells,Mineral Wells,218990,218990,0,34,0,https://www.drhorton.com/texas/fort-worth/mineral-wells/the-wells/qmis/111-cicero-smith-court
 2026-12-24 10:28,D.R. Horton,117 Cicero Smith Court,The Wells,Mineral Wells,238990,238990,0,22,0,https://www.drhorton.com/texas/fort-worth/mineral-wells/the-wells/qmis/117-cicero-smith-court
@@ -1849,6 +1850,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-02 05:00,David Weekley Homes,11724 Wildwood Street,Treeline,Justin,459000,499000,-40000,12,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/justin/treeline/19460039
 2026-11-02 00:52,Highland Homes,1634 Secco Way,Sonoma Verde,McLendon-Chisholm,525000,549900,-24900,14,1,https://www.highlandhomes.com/dfw/mclendon-chisholm/sonoma-verde/875-107
 2026-11-02 00:52,Perry Homes,2530 Swansong Lane,Devonshire 55,Forney,499900,496900,3000,14,0,https://www.perryhomes.com/new-homes/texas/dallas/devonshire/devonshire-55/2530-swansong-lane
+2026-11-02 00:52,D.R. Horton,4144 Woodhill Bend Drive,Sunnycreek,Crowley,303990,299225,4765,14,0,https://www.drhorton.com/texas/fort-worth/crowley/sunnycreek/qmis/4144-woodhill-bend-drive
 2026-11-01 20:29,Highland Homes,3624 Barrel Lane,Sandbrock Ranch,Aubrey,449000,459990,-10990,14,1,https://www.highlandhomes.com/dfw/aubrey/sandbrock-ranch/865-655
 2026-11-01 20:29,HistoryMaker Homes,2936 Kimberwick Drive,Churchill,Anna,319990,319990,0,5,0,https://www.historymaker.com/new-homes/dallas-fort-worth/anna/churchill/2936-kimberwick-drive
 2026-11-01 20:29,HistoryMaker Homes,4869 Dee Street,Century Farms,Celina,379900,379900,0,5,0,https://www.historymaker.com/new-homes/dallas-fort-worth/celina/century-farms/4869-dee-street-61
