@@ -1,4 +1,10 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-24 20:32,Coventry Homes,3125 Patrinia Street,Verandah Crossings 60,Parker,434990,434990,0,9,0,https://www.coventryhomes.com/new-homes/tx/royse-city/verandah-crossings-60/parker/3125-patrinia-street/
+2026-12-24 20:32,Beazer Homes,215 Maritime Court,Heath Golf and Yacht Club,Heath,619990,649990,-30000,66,2,https://www.beazer.com/dallas-TX/heath/heath-golf-and-yacht-club/driftwood/2718
+2026-12-24 20:32,Beazer Homes,243 Maritime Court,Heath Golf and Yacht Club,Heath,709990,749990,-40000,66,2,https://www.beazer.com/dallas-TX/heath/heath-golf-and-yacht-club/lockhart/2725
+2026-12-24 20:32,Beazer Homes,8604 Treeline Parkway,Treeline,Justin,430105,430105,0,66,0,https://www.beazer.com/dallas-TX/justin/treeline/brazos/2210
+2026-12-24 20:32,Meritage Homes,2119 Longchamp Lane,,Seagoville,354466,380466,-26000,67,4,https://www.meritagehomes.com/state/tx/dallasft-worth/2119-longchamp-lane
+2026-12-24 20:32,M/I Homes,9333 Rolling Meadow Way,Landmark,Denton,419990,429990,-10000,67,4,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/denton/landmark/camellia-plan/9333-rolling-meadow-way
 2026-12-24 17:16,Century Communities,372 Declan Street,Pennsylvania Avenue,Springtown,324888,354900,-30012,66,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/springtown/pennsylvania-avenue/lots/1243-372-declan-street
 2026-12-24 17:16,Century Communities,709 Vineyard Way,Overland Grove,Forney,404900,429900,-25000,66,2,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/forney/overland-grove/prestige-series---60-/lots/5bnn03-709-vineyard-way
 2026-12-24 17:16,Beazer Homes,3125 Patrinia Street,Verandah,Royse City,434990,461110,-26120,66,2,https://www.beazer.com/dallas-TX/royse-city/verandah/parker/5630
@@ -618,6 +624,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-10 03:58,Perry Homes,1907 Vantage Drive,Terraces 82 100,Rockwall,917900,899900,18000,52,0,https://www.perryhomes.com/new-homes/texas/dallas/terraces/terraces-82-100/1907-vantage-drive
 2026-12-10 00:36,D.R. Horton,8807 Shoppers Ln,Mustang Square,Plano,449990,499990,-50000,52,2,https://www.drhorton.com/texas/dallas/plano/mustang-square/qmis/8807-shoppers-ln
 2026-12-10 00:36,D.R. Horton,1304 Wood Vine Drive,Prairie Oaks,Oak Point,319990,319990,0,28,0,https://www.drhorton.com/texas/dallas/oak-point/prairie-oaks/qmis/1304-wood-vine-drive
+2026-12-10 00:36,Beazer Homes,243 Maritime Court,Heath Golf and Yacht Club,Heath,709990,749990,-40000,51,2,https://www.beazer.com/dallas-TX/heath/heath-golf-and-yacht-club/lockhart/2725
 2026-12-10 00:36,M/I Homes,7019 Winecup Lane,Lane Ranch,Sanger,349990,357990,-8000,52,3,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/sanger/lane-ranch/barbosa-plan/7019-winecup-lane
 2026-12-09 17:38,Trophy Signature Homes,4010 Somerville Drive,Lakehaven,Farmersville,274990,289990,-15000,51,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/farmersville/lakehaven/4010-somerville-drive
 2026-12-09 17:38,Trophy Signature Homes,10600 Blakely Creek Road,Ventana,Fort Worth,462490,466490,-4000,51,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/fort-worth/ventana/10600-blakely-creek-road
@@ -625,6 +632,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-09 17:38,Trophy Signature Homes,2237 Magenta Lane,Belmont,Aubrey,357990,367990,-10000,41,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/aubrey/belmont/2237-magenta-lane
 2026-12-09 17:38,First Texas Homes,1322 Comal Drive,,Forney,456950,456950,0,51,0,https://www.firsttexashomes.com/community/forney/16533/las-lomas/1718762/1322-comal-drive-forney-tx-75126/
 2026-12-09 17:38,D.R. Horton,2860 Tranquil Ln,California Meadows,Arlington,372010,372010,0,28,0,https://www.drhorton.com/texas/fort-worth/arlington/california-meadows/qmis/2860-tranquil-ln
+2026-12-09 17:38,Beazer Homes,215 Maritime Court,Heath Golf and Yacht Club,Heath,619990,649990,-30000,51,2,https://www.beazer.com/dallas-TX/heath/heath-golf-and-yacht-club/driftwood/2718
 2026-12-09 17:38,Meritage Homes,3838 Austin Drive,,Farmersville,337898,359398,-21500,51,2,https://www.meritagehomes.com/state/tx/dallasft-worth/3838-austin-drive
 2026-12-09 17:38,David Weekley Homes,3339 Pink Petal Drive,Goodland Manor Series,Grand Prairie,521790,566900,-45110,50,2,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/grand-prairie/goodland-manor-series/19950001
 2026-12-09 17:38,M/I Homes,209 Ogden Drive,Laprelle,Haslet,419990,434990,-15000,51,1,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/fort-worth/laprelle/edmonds-plan/209-ogden-drive
@@ -634,6 +642,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-09 15:44,Coventry Homes,3021 Keenland Parkway,South Pointe 55,Mansfield,499990,539990,-40000,51,1,https://www.coventryhomes.com/new-homes/tx/mansfield/south-pointe-55/tatum/3021-keenland-parkway/
 2026-12-09 15:44,Coventry Homes,2307 Burton Street,South Pointe 55,Mansfield,494990,524990,-30000,51,1,https://www.coventryhomes.com/new-homes/tx/mansfield/south-pointe-55/tatum/2307-burton-street/
 2026-12-09 15:44,Coventry Homes,4817 Sandbrock Parkway,Sandbrock Ranch,Aubrey,539990,599990,-60000,51,4,https://www.coventryhomes.com/new-homes/tx/aubrey/sandbrock-ranch/easton/4817-sandbrock-parkway/
+2026-12-09 15:44,Beazer Homes,8604 Treeline Parkway,Treeline,Justin,430105,430105,0,51,0,https://www.beazer.com/dallas-TX/justin/treeline/brazos/2210
 2026-12-09 15:44,David Weekley Homes,7542 Epiphany Way,Goodland Garden Series,Prairie Ridge,363990,399990,-36000,50,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/grand-prairie/goodland-garden-series/19970006
 2026-12-09 10:06,Century Communities,1017 Park Oak Lane,Miraverde South,Crowley,324888,349900,-25012,51,1,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/crowley/miraverde-south/lots/20214-1017-park-oak-lane
 2026-12-09 10:06,D.R. Horton,1049 Standing Point Drive,Rosewood at Beltmill,Fort Worth,367250,390250,-23000,39,1,https://www.drhorton.com/texas/fort-worth/fort-worth/rosewood-at-beltmill/qmis/1049-standing-point-drive
