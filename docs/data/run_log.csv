@@ -1,26 +1,4 @@
 run_at,builder,pages,homes_seen,new_homes,price_cuts,price_increases,offers_seen,offer_changes,status,note
-2026-11-25 21:09,Perry Homes,120,117,0,0,0,0,0,ok,
-2026-11-25 21:09,KB Home,2,0,0,0,0,0,0,blocked,HTTP 503 on https://www.kbhome.com/new-homes-dallas-fort-worth; seed 503: https://www.kbhome.com/new-homes-dallas-fort-worth
-2026-11-25 21:09,David Weekley Homes,122,167,0,2,0,0,0,ok,
-2026-11-25 21:09,M/I Homes,122,118,0,0,0,0,0,ok,
-2026-11-25 21:09,Shaddock Homes,89,85,0,0,0,3,0,ok,
-2026-11-25 21:09,Ashlyn Homes,70,32,0,0,0,0,0,ok,
-2026-11-25 22:00,Bloomfield Homes,122,472,0,1,0,0,0,ok,
-2026-11-25 22:00,D.R. Horton,123,457,0,0,0,0,0,ok,
-2026-11-25 22:00,First Texas Homes,122,282,0,0,0,5,0,ok,
-2026-11-25 22:00,Riverside Homebuilders,2,0,0,0,0,0,0,blocked,HTTP 403 on https://www.riversidehomebuilders.com/quick-move-in/; seed 403: https://www.riversidehomebuilders.com/quick-move-in/
-2026-11-25 22:00,Trophy Signature Homes,123,448,0,0,0,2,0,ok,
-2026-11-25 22:00,Highland Homes,122,118,0,0,0,0,0,ok,
-2026-11-25 22:00,Graham Hart Home Builder,36,33,0,0,0,0,0,ok,
-2026-11-25 22:00,Pyvot Homes,4,0,0,0,0,0,0,blocked,HTTP 403 on https://www.pyvothomes.com/; seed 403: https://pyvothomes.com/available-homes/
-2026-11-25 22:00,Century Communities,65,62,0,0,0,2,0,ok,
-2026-11-25 22:00,HistoryMaker Homes,109,105,0,0,0,2,0,ok,
-2026-11-25 22:00,K. Hovnanian Homes,122,101,0,0,0,0,0,ok,
-2026-11-25 22:00,Pacesetter Homes Texas,122,119,0,0,0,0,0,ok,
-2026-11-25 22:00,Beazer Homes,122,132,0,0,0,1,0,ok,
-2026-11-25 22:00,Coventry Homes,122,260,0,0,0,2,0,ok,
-2026-11-25 22:00,DRB Homes,2,0,0,0,0,0,0,blocked,HTTP 403 on https://www.drbhomes.com/drbhomes/find-your-home/texas/dallas-fort-worth; seed 403: https://www.drbhomes.com/drbhomes/find-your-home/texas/dallas-fort-worth
-2026-11-25 22:00,Meritage Homes,2,0,0,0,0,0,0,blocked,HTTP 403 on https://www.meritagehomes.com/state/tx/dallasft-worth/2117-longchamp-lane
 2026-11-25 22:00,Perry Homes,121,120,0,0,0,0,0,ok,
 2026-11-25 22:00,KB Home,11,19,0,0,0,2,0,ok,
 2026-11-25 22:00,David Weekley Homes,122,187,0,0,1,0,0,ok,
@@ -4999,3 +4977,25 @@ run_at,builder,pages,homes_seen,new_homes,price_cuts,price_increases,offers_seen
 2026-12-25 00:47,M/I Homes,122,119,0,0,0,0,0,ok,
 2026-12-25 00:47,Shaddock Homes,99,96,0,0,0,1,0,ok,
 2026-12-25 00:47,Ashlyn Homes,52,34,0,0,0,0,0,ok,
+2026-12-25 04:26,Bloomfield Homes,121,474,0,0,0,0,0,ok,
+2026-12-25 04:26,D.R. Horton,123,464,0,3,0,0,0,ok,
+2026-12-25 04:26,First Texas Homes,2,0,0,0,0,0,0,blocked,HTTP 403 on https://www.firsttexashomes.com/include/ajax/qmi.php; seed 403: https://www.firsttexashomes.com/include/ajax/qmi.php; seed skipped: https://www.firsttexashomes.com/quick-move-in-homes/
+2026-12-25 04:26,Riverside Homebuilders,2,0,0,0,0,0,0,blocked,HTTP 403 on https://www.riversidehomebuilders.com/quick-move-in/; seed 403: https://www.riversidehomebuilders.com/quick-move-in/
+2026-12-25 04:26,Trophy Signature Homes,122,97,0,0,0,1,0,ok,
+2026-12-25 04:26,Highland Homes,122,118,0,0,0,0,0,ok,
+2026-12-25 04:26,Graham Hart Home Builder,50,42,0,0,0,0,0,ok,
+2026-12-25 04:26,Pyvot Homes,4,0,0,0,0,0,0,blocked,HTTP 403 on https://www.pyvothomes.com/sitemap.xml; seed 403: https://pyvothomes.com/available-homes/
+2026-12-25 04:26,Century Communities,49,45,0,0,0,2,0,ok,
+2026-12-25 04:26,HistoryMaker Homes,96,90,0,0,0,0,0,ok,
+2026-12-25 04:26,K. Hovnanian Homes,122,102,0,0,0,0,0,ok,
+2026-12-25 04:26,Pacesetter Homes Texas,122,111,0,0,0,0,0,ok,
+2026-12-25 04:26,Beazer Homes,122,106,0,0,0,2,0,ok,
+2026-12-25 04:26,Coventry Homes,122,354,0,0,0,2,0,ok,
+2026-12-25 04:26,DRB Homes,2,0,0,0,0,0,0,blocked,HTTP 403 on https://www.drbhomes.com/drbhomes/find-your-home/texas/dallas-fort-worth; seed 403: https://www.drbhomes.com/drbhomes/find-your-home/texas/dallas-fort-worth
+2026-12-25 04:26,Meritage Homes,121,116,0,0,0,0,0,ok,
+2026-12-25 04:26,Perry Homes,120,118,0,0,0,0,0,ok,
+2026-12-25 04:26,KB Home,13,19,0,0,0,2,0,ok,
+2026-12-25 04:26,David Weekley Homes,122,44,0,0,0,0,0,ok,
+2026-12-25 04:26,M/I Homes,122,118,0,0,0,0,0,ok,
+2026-12-25 04:26,Shaddock Homes,100,96,0,0,0,1,0,ok,
+2026-12-25 04:26,Ashlyn Homes,72,34,0,0,0,0,0,ok,
