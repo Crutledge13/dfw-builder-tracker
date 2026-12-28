@@ -1,4 +1,6 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-28 12:44,D.R. Horton,2932 Maple Orchard Lane,Orchard Village,Fort Worth,249990,249990,0,62,0,https://www.drhorton.com/texas/fort-worth/fort-worth/orchard-village/qmis/2932-maple-orchard-lane
+2026-12-28 12:44,D.R. Horton,400 Campfield Drive,Trailstone,Caddo Mills,293490,303490,-10000,60,1,https://www.drhorton.com/texas/dallas/caddo-mills/trailstone/qmis/400-campfield-drive
 2026-12-27 14:27,Highland Homes,2641 Archgate Court,Star Trail,Prosper,1550000,1499000,51000,69,2,https://www.highlandhomes.com/dfw/prosper/star-trail/138-149
 2026-12-27 02:26,First Texas Homes,712 South Hidden Lakes Drive,,DeSoto,494950,494950,0,69,0,https://www.firsttexashomes.com/community/desoto/16537/hidden-lakes-estates/1738230/712-south-hidden-lakes-drive-desoto-tx-75115/
 2026-12-27 00:19,Meritage Homes,13108 Piney Woods Drive,,Rowlett,412382,412382,0,32,0,https://www.meritagehomes.com/state/tx/dallasft-worth/13108-piney-woods-drive
@@ -1165,7 +1167,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-24 17:13,Meritage Homes,1212 Winters Way,,McKinney,420490,439990,-19500,36,2,https://www.meritagehomes.com/state/tx/dallasft-worth/1212-winters-way
 2026-11-24 17:13,M/I Homes,3604 Water Lily Way,Lilyana,Celina,512990,519990,-7000,36,2,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/prosper/lilyana/addison-plan/3604-water-lily-way
 2026-11-24 17:13,M/I Homes,7910 Marion Downs Trail,Mobberly Farms,Pilot Point,329990,329990,0,14,0,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/pilot-point/mobberly-farms/shipton-plan/7910-marion-downs-trail
-2026-11-24 11:39,D.R. Horton,4002 Thistle Dr,Sanger Circle Phase 7,Sanger,286990,281990,5000,36,0,http://www.drhorton.com/texas/dallas/sanger/sanger-circle-phase-7/qmis/4002-thistle-dr
 2026-11-24 11:39,D.R. Horton,1206 Breezy Oak Drive,Waverly Estates,Josephine,288990,293990,-5000,36,1,https://www.drhorton.com/texas/dallas/josephine/waverly-estates/qmis/1206-breezy-oak-drive
 2026-11-24 11:39,D.R. Horton,4812 Silver Chute Ave,Silverado,Aubrey,290990,285990,5000,36,0,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/4812-silver-chute-ave
 2026-11-24 11:39,D.R. Horton,10737 Black Onyx Drive,Rock Creek West,Fort Worth,329990,341120,-11130,36,1,https://www.drhorton.com/texas/fort-worth/fort-worth/rock-creek-west/qmis/10737-black-onyx-drive
@@ -1804,7 +1805,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-03 13:43,Highland Homes,937 Pelotazo Avenue,Wildflower Ranch,Fort Worth,649990,674990,-25000,15,1,https://www.highlandhomes.com/dfw/ft-worth/wildflower-ranch/818-066
 2026-11-03 13:43,D.R. Horton,3620 Bedrock Way,Silverado,Aubrey,388990,388990,0,15,0,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/3620-bedrock-way
 2026-11-03 13:43,D.R. Horton,9516 Bently Blvd,Silverado,Aubrey,440990,470990,-30000,15,1,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/9516-bently-blvd
-2026-11-03 13:43,D.R. Horton,1908 Crockett Way,Woods at Lindsey Place,Anna,357990,357990,0,15,0,https://www.drhorton.com/texas/dallas/anna/woods-at-lindsey-place/qmis/1908-crockett-way
 2026-11-03 13:43,D.R. Horton,2220 Chloe Ln,Woods at Lindsey Place,Anna,331990,331990,0,15,0,https://www.drhorton.com/texas/dallas/anna/woods-at-lindsey-place/qmis/2220-chloe-ln
 2026-11-03 13:43,D.R. Horton,462 Sweet Spring Drive,Elevon,Lavon,242140,252140,-10000,15,1,https://www.drhorton.com/texas/dallas/lavon/elevon/qmis/462-sweet-spring-drive
 2026-11-03 13:43,D.R. Horton,212 Whispering Pine Drive,Wildwood,Royse City,243490,253490,-10000,15,1,https://www.drhorton.com/texas/dallas/royse-city/wildwood/qmis/212-whispering-pine-drive
