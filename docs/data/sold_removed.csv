@@ -1,4 +1,8 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-28 16:52,Trophy Signature Homes,284 Bright Alcove Court,Elevon,Lavon,317490,324490,-7000,70,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/elevon/284-bright-alcove-court
+2026-12-28 16:52,D.R. Horton,1335 Taggart Street,Liberty Crossing,Royse City,352490,362490,-10000,70,1,https://www.drhorton.com/texas/dallas/royse-city/liberty-crossing/qmis/1335-taggart-street
+2026-12-28 16:52,M/I Homes,1513 Vista Run Lane,Chaparral Park,Oak Point,414990,425990,-11000,70,4,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/oak-point/chaparral-park/edmonds-plan/1513-vista-run-lane
+2026-12-28 16:52,M/I Homes,3208 Kingdom Drive,Kings Way,Denton,361990,369990,-8000,70,3,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/denton/kings-way/shipton-plan/3208-kingdom-drive
 2026-12-28 12:44,D.R. Horton,2932 Maple Orchard Lane,Orchard Village,Fort Worth,249990,249990,0,62,0,https://www.drhorton.com/texas/fort-worth/fort-worth/orchard-village/qmis/2932-maple-orchard-lane
 2026-12-28 12:44,D.R. Horton,400 Campfield Drive,Trailstone,Caddo Mills,293490,303490,-10000,60,1,https://www.drhorton.com/texas/dallas/caddo-mills/trailstone/qmis/400-campfield-drive
 2026-12-27 14:27,Highland Homes,2641 Archgate Court,Star Trail,Prosper,1550000,1499000,51000,69,2,https://www.highlandhomes.com/dfw/prosper/star-trail/138-149
@@ -238,7 +242,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-18 16:59,Beazer Homes,840 Cayden Drive,Lake Pointe at Paloma Creek,Little Elm,399970,419990,-20020,48,4,https://www.beazer.com/dallas-TX/little-elm/lake-pointe-at-paloma-creek/teton/0311
 2026-12-18 16:59,David Weekley Homes,,Tavolo Park 50,Fort Worth,765690,765690,0,1,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/fort-worth/tavolo-park-50/19000175
 2026-12-18 15:57,Highland Homes,1613 Royal Oaks Drive,Quail Hollow,Rockwall,800000,844553,-44553,60,2,https://www.highlandhomes.com/dfw/rockwall/quail-hollow/146-030
-2026-12-18 15:57,D.R. Horton,1317 Tin Roof Road,Hickory Grove,Denton,299460,309460,-10000,60,1,https://www.drhorton.com/texas/fort-worth/denton/hickory-grove/qmis/1317-tin-roof-road
 2026-12-18 15:57,D.R. Horton,137 Tumbleweed Drive,The Hills at Reunion,Newark,328990,328990,0,60,0,https://www.drhorton.com/texas/fort-worth/newark/the-hills-at-reunion/qmis/137-tumbleweed-drive
 2026-12-18 15:57,Bloomfield Homes,9113 Wood Duck Drive,Paloma Ranch,New Fairview,599000,615000,-16000,60,1,https://www.bloomfieldhomes.com/new-homes/tx/new-fairview/paloma-ranch/caraway/9113-wood-duck-drive/
 2026-12-18 15:57,Meritage Homes,3400 Richmond Dr.,,Farmersville,347468,363968,-16500,60,4,https://www.meritagehomes.com/state/tx/dallasft-worth/3400-richmond-dr
