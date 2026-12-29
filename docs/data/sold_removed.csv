@@ -1,4 +1,8 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-29 15:27,Bloomfield Homes,2300 Legacy Oaks Lane,Grace Park,Bedford,774888,828888,-54000,71,2,https://www.bloomfieldhomes.com/new-homes/tx/bedford/grace-park/violet-iv/2300-legacy-oaks-lane/
+2026-12-29 15:27,D.R. Horton,806 Markenna Ln,The Hills of Sherman,Sherman,257490,257490,0,71,0,https://www.drhorton.com/texas/dallas/sherman/the-hills-of-sherman/qmis/806-markenna-ln
+2026-12-29 15:27,David Weekley Homes,,Karis Cottage Series,Crowley,563108,563108,0,1,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/crowley/karis-cottage-series/19840037
+2026-12-29 15:27,David Weekley Homes,4413 Silver Spur Court,Sandbrock Ranch,Aubrey,499990,499990,0,70,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/aubrey/sandbrock-ranch/19080313
 2026-12-29 11:58,Trophy Signature Homes,1512 Hemlock Drive,Lone Oak,Alvarado,269990,279990,-10000,71,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/alvarado/lone-oak/1512-hemlock-drive
 2026-12-29 11:58,D.R. Horton,4178 Waldron Trl,Lakewood Trails,Forney,339590,339590,0,71,0,https://www.drhorton.com/texas/dallas/forney/lakewood-trails/qmis/4178-waldron-trl
 2026-12-29 11:58,D.R. Horton,3112 Larry Lott Boulevard,Clearview Ranch,Royse City,350000,378260,-28260,71,2,https://www.drhorton.com/texas/dallas/royse-city/clearview-ranch/qmis/3112-larry-lott-boulevard
@@ -110,7 +114,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-23 12:04,M/I Homes,7625 Spicebush Drive,Meadow Park,Ponder,286990,287990,-1000,65,1,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/denton/meadow-park/periwinkle-plan/7625-spicebush-drive
 2026-12-23 08:52,D.R. Horton,909 Milkweed Dr,Waterbend,Euless,474990,523485,-48495,65,1,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/909-milkweed-dr
 2026-12-23 08:52,D.R. Horton,911 Milkweed Dr,Waterbend,Euless,424990,469240,-44250,65,2,https://www.drhorton.com/texas/fort-worth/euless/waterbend/qmis/911-milkweed-dr
-2026-12-23 08:52,D.R. Horton,10409 Sarasota Street,Lakeview Pointe,Grand Prairie,458490,463780,-5290,65,2,https://www.drhorton.com/texas/fort-worth/grand-prairie/lakeview-pointe/qmis/10409-sarasota-street
 2026-12-23 07:19,Trophy Signature Homes,1202 Honey Falls Lane,Elevon,Lavon,323490,339990,-16500,54,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/elevon/1202-honey-falls-lane
 2026-12-23 07:19,Coventry Homes,1601 Blackbird Lane,Whitewing Trails,Princeton,527852,527852,0,7,0,https://www.coventryhomes.com/new-homes/tx/princeton/whitewing-trails/summerfield/1601-blackbird-lane/
 2026-12-23 07:19,D.R. Horton,2028 Whispering Ln,Windchime,Celina,313990,328990,-15000,65,0,https://www.drhorton.com/texas/dallas/celina/windchime/qmis/2028-whispering-ln
@@ -524,7 +527,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-12-15 19:34,D.R. Horton,3012 Carrington Hill Dr,The Hills of Sherman,Sherman,224990,224990,0,58,0,https://www.drhorton.com/texas/dallas/sherman/the-hills-of-sherman/qmis/3012-carrington-hill-dr
 2026-12-15 19:34,D.R. Horton,212 Jockey Drive,Saddlebrook,Waxahachie,379990,399990,-20000,57,2,https://www.drhorton.com/texas/dallas/waxahachie/saddlebrook/qmis/212-jockey-drive
 2026-12-15 19:34,D.R. Horton,621 Newland Ct,Crossmill,Princeton,321490,321490,0,57,0,https://www.drhorton.com/texas/dallas/princeton/crossmill/qmis/621-newland-ct
-2026-12-15 19:34,D.R. Horton,721 Shady Elm Street,Villages on Mckinney Street,Denton,266490,266490,0,57,0,https://www.drhorton.com/texas/fort-worth/denton/villages-on-mckinney-street/qmis/721-shady-elm-street
 2026-12-15 19:34,D.R. Horton,1309 Dry Brook Way,Winchester Crossing,Princeton,301490,376490,-75000,50,1,https://www.drhorton.com/texas/dallas/princeton/winchester-crossing/qmis/1309-dry-brook-way
 2026-12-15 19:34,D.R. Horton,1437 North Carolina Avenue,Boardwalk,Lancaster,359990,359990,0,42,0,https://www.drhorton.com/texas/dallas/lancaster/boardwalk/qmis/1437-north-carolina-avenue
 2026-12-15 19:34,D.R. Horton,6106 Silver Maple Way,Arbor Trails,Princeton,216990,216990,0,14,0,https://www.drhorton.com/texas/dallas/princeton/arbor-trails/qmis/6106-silver-maple-way
