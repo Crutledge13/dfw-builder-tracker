@@ -1,4 +1,12 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-29 17:34,D.R. Horton,4836 Silver Strike Rd,Silverado,Aubrey,330990,325990,5000,71,2,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/4836-silver-strike-rd
+2026-12-29 17:34,D.R. Horton,2113 Crockett Way,Woods at Lindsey Place,Anna,268990,283990,-15000,71,1,https://www.drhorton.com/texas/dallas/anna/woods-at-lindsey-place/qmis/2113-crockett-way
+2026-12-29 17:34,D.R. Horton,750 Hart Leaf Lane,Elevon,Lavon,351990,361990,-10000,71,1,https://www.drhorton.com/texas/dallas/lavon/elevon/qmis/750-hart-leaf-lane
+2026-12-29 17:34,D.R. Horton,2129 Chloe Ln,Woods at Lindsey Place,Anna,321990,406990,-85000,70,2,https://www.drhorton.com/texas/dallas/anna/woods-at-lindsey-place/qmis/2129-chloe-ln
+2026-12-29 17:34,D.R. Horton,2117 Chloe Ln,Woods at Lindsey Place,Anna,321990,341990,-20000,55,1,https://www.drhorton.com/texas/dallas/anna/woods-at-lindsey-place/qmis/2117-chloe-ln
+2026-12-29 17:34,D.R. Horton,9713 Silver Nugget St,Silverado,Aubrey,393990,393990,0,42,0,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/9713-silver-nugget-st
+2026-12-29 17:34,Meritage Homes,201 Winchester Hill Lane,,Princeton,312057,331557,-19500,71,3,https://www.meritagehomes.com/state/tx/dallasft-worth/201-winchester-hill-lane
+2026-12-29 17:34,Meritage Homes,3041 Dry Brook Way,,Fort Worth,338862,345862,-7000,71,3,https://www.meritagehomes.com/state/tx/dallasft-worth/3041-dry-brook-way
 2026-12-29 15:27,Bloomfield Homes,2300 Legacy Oaks Lane,Grace Park,Bedford,774888,828888,-54000,71,2,https://www.bloomfieldhomes.com/new-homes/tx/bedford/grace-park/violet-iv/2300-legacy-oaks-lane/
 2026-12-29 15:27,D.R. Horton,806 Markenna Ln,The Hills of Sherman,Sherman,257490,257490,0,71,0,https://www.drhorton.com/texas/dallas/sherman/the-hills-of-sherman/qmis/806-markenna-ln
 2026-12-29 15:27,David Weekley Homes,,Karis Cottage Series,Crowley,563108,563108,0,1,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/crowley/karis-cottage-series/19840037
@@ -1136,7 +1144,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-26 09:11,D.R. Horton,744 Soaring Hawk Drive,Morningstar,Aledo,449990,458580,-8590,38,1,https://www.drhorton.com/texas/fort-worth/aledo/morningstar/qmis/744-soaring-hawk-drive
 2026-11-26 09:11,D.R. Horton,10445 Palmetto Street,Lakeview Pointe,Grand Prairie,484390,484390,0,38,0,https://www.drhorton.com/texas/fort-worth/grand-prairie/lakeview-pointe/qmis/10445-palmetto-street
 2026-11-26 09:11,D.R. Horton,3666 Saguaro Dr,The Preserve at Forum,Grand Prairie,498990,498990,0,38,0,https://www.drhorton.com/texas/fort-worth/grand-prairie/the-preserve-at-forum/qmis/3666-saguaro-dr
-2026-11-26 07:11,Bloomfield Homes,4433 Misty Shadows Drive,Hulen Trails Classic 50,Fort Worth,419166,434990,-15824,38,1,https://www.bloomfieldhomes.com/new-homes/tx/fort-worth/hulen-trails-classic-50/hawthorne/4433-misty-shadows-drive/
 2026-11-26 07:11,Bloomfield Homes,188 Ponce De Leon Road,El Dorado,Granbury,570000,559000,11000,38,0,https://www.bloomfieldhomes.com/new-homes/tx/granbury/el-dorado/magnolia-ii-1/188-ponce-de-leon-road/
 2026-11-26 07:11,Bloomfield Homes,840 Blue Fescue Road,Wildflower Ranch 60 65,Justin,584749,591749,-7000,38,1,https://www.bloomfieldhomes.com/new-homes/tx/justin/wildflower-ranch-60-65/rose-ii/840-blue-fescue-road/
 2026-11-26 07:11,Bloomfield Homes,796 Foxtail Bend,Bear Creek Classic 50,Lavon,385117,399117,-14000,38,2,https://www.bloomfieldhomes.com/new-homes/tx/lavon/bear-creek-classic-50/jasmine/796-foxtail-bend/
@@ -1678,6 +1685,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-10 16:32,M/I Homes,201 Ogden Drive,Laprelle,Haslet,509990,519990,-10000,22,1,https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/fort-worth/laprelle/addison-plan/201-ogden-drive
 2026-11-10 07:11,D.R. Horton,624 Edge Hill Lane,Riverfield,Josephine,274490,279490,-5000,22,1,https://www.drhorton.com/texas/dallas/josephine/riverfield/qmis/624-edge-hill-lane
 2026-11-10 07:11,D.R. Horton,406 American Elm Drive,Waverly Estates,Josephine,270490,275490,-5000,22,1,https://www.drhorton.com/texas/dallas/josephine/waverly-estates/qmis/406-american-elm-drive
+2026-11-10 07:11,D.R. Horton,4836 Silver Strike Rd,Silverado,Aubrey,330990,325990,5000,22,2,https://www.drhorton.com/texas/dallas/aubrey/silverado/qmis/4836-silver-strike-rd
 2026-11-10 07:11,D.R. Horton,10769 Black Onyx Drive,Rock Creek West,Fort Worth,330765,329990,775,22,0,https://www.drhorton.com/texas/fort-worth/fort-worth/rock-creek-west/qmis/10769-black-onyx-drive
 2026-11-10 07:11,D.R. Horton,208 Rita Dr,Morning Ridge,Princeton,408490,403490,5000,22,0,https://www.drhorton.com/texas/dallas/princeton/morning-ridge/qmis/208-rita-dr
 2026-11-10 07:11,D.R. Horton,1224 Wolfcity Dr,Winchester Crossing,Princeton,320490,315490,5000,22,0,https://www.drhorton.com/texas/dallas/princeton/winchester-crossing/qmis/1224-wolfcity-dr
