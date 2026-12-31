@@ -1,4 +1,10 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-31 04:22,Highland Homes,7566 Anastasia Street,Goodland,Venus,424000,450000,-26000,73,1,https://www.highlandhomes.com/dfw/venus/goodland/8001-017
+2026-12-31 04:22,Trophy Signature Homes,2112 Rowan Drive,Sunset Ranch,Gunter,389990,419990,-30000,73,3,https://trophysignaturehomes.com/homes/dallas-ft-worth/gunter/sunset-ranch/2112-rowan-drive
+2026-12-31 04:22,Trophy Signature Homes,1110 Sagebrush Lane,Nicholson Ranch,Lavon,394990,404990,-10000,70,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/nicholson-ranch/1110-sagebrush-lane
+2026-12-31 04:22,HistoryMaker Homes,3112 Hawkview Drive,Burgess Meadows,Cleburne,299900,319990,-20090,65,2,https://www.historymaker.com/new-homes/dallas-fort-worth/cleburne/burgess-meadows/3112-hawkview-drive-88
+2026-12-31 04:22,D.R. Horton,316 Trail Court,The Canyons,Fort Worth,244990,244990,0,73,0,https://www.drhorton.com/texas/fort-worth/keene/the-canyons/qmis/316-trail-court
+2026-12-31 04:22,David Weekley Homes,9809 Flourishing Way,Talia,Mesquite,314990,324990,-10000,71,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/mesquite/talia/19810012
 2026-12-31 01:05,Highland Homes,7812 Switchwood Lane,Tavolo Park,,546000,549000,-3000,73,3,https://www.highlandhomes.com/dfw/ft-worth/tavolo-park/8007-014
 2026-12-31 01:05,Trophy Signature Homes,1114 Sundog Drive,Windmore,Princeton,429990,433990,-4000,73,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/windmore/1114-sundog-drive
 2026-12-31 01:05,Trophy Signature Homes,1105 Bermuda Drive,Nicholson Ranch,Lavon,324990,349990,-25000,73,3,https://trophysignaturehomes.com/homes/dallas-ft-worth/lavon/nicholson-ranch/1105-bermuda-drive
@@ -2360,6 +2366,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-10-22 19:05,Meritage Homes,3057 O Pines Drive,,Farmersville,241690,241690,0,4,0,https://www.meritagehomes.com/state/tx/dallasft-worth/3057-o-pines-drive
 2026-10-22 19:05,Meritage Homes,6002 Timberhurst Drive,,McKinney,350688,350688,0,3,0,https://www.meritagehomes.com/state/tx/dallasft-worth/6002-timberhurst-drive
 2026-10-22 17:19,David Weekley Homes,7542 Epiphany Way,Goodland Garden Series,Prairie Ridge,399990,399990,0,2,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/grand-prairie/goodland-garden-series/19970006
+2026-10-22 17:19,David Weekley Homes,9809 Flourishing Way,Talia,Mesquite,324990,324990,0,2,1,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/mesquite/talia/19810012
 2026-10-22 15:45,Highland Homes,1951 Benedetto Way,Sonoma Verde,McLendon-Chisholm,575000,575000,0,3,0,https://www.highlandhomes.com/dfw/mclendon-chisholm/sonoma-verde/807-112
 2026-10-22 15:45,D.R. Horton,2233 Johnny Cash Drive,Longhorn Estates,Fort Worth,325290,325290,0,3,0,https://www.drhorton.com/texas/fort-worth/fort-worth/longhorn-estates/qmis/2233-johnny-cash-drive
 2026-10-22 15:45,D.R. Horton,1312 Denim Street,Hickory Grove,Denton,269990,269990,0,3,0,https://www.drhorton.com/texas/fort-worth/denton/hickory-grove/qmis/1312-denim-street
