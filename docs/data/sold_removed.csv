@@ -1,4 +1,14 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2026-12-31 12:30,Trophy Signature Homes,4720 Carina Road,Painted Tree,McKinney,589490,594490,-5000,64,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/painted-tree/4720-carina-road
+2026-12-31 12:30,Trophy Signature Homes,4724 Carina Road,Painted Tree,McKinney,554990,564990,-10000,64,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/painted-tree/4724-carina-road
+2026-12-31 12:30,Trophy Signature Homes,1333 Companero Street,Madero,Haslet,344990,359990,-15000,73,3,https://trophysignaturehomes.com/homes/dallas-ft-worth/haslet/madero/1333-companero-street
+2026-12-31 12:30,Century Communities,2209 Trailside Dr.,Hickory Hill,Sherman,294888,334900,-40012,73,2,https://www.centurycommunities.com/find-your-new-home/texas/dallas-fort-worth-metro/sherman/hickory-hill/lots/1c20-2209-trailside-dr
+2026-12-31 12:30,Riverside Homebuilders,390 Cobb Road,,,559900,599900,-40000,73,2,https://www.riversidehomebuilders.com/quick-move-in/390-cobb-road/
+2026-12-31 12:30,Riverside Homebuilders,413 Texas Sage Trail,,Weatherford,524900,549900,-25000,73,4,https://www.riversidehomebuilders.com/quick-move-in/413-texas-sage-trail/
+2026-12-31 12:30,Riverside Homebuilders,1006 Alconberry Drive,,Crowley,508299,511749,-3450,73,1,https://www.riversidehomebuilders.com/quick-move-in/1006-alconberry-drive
+2026-12-31 12:30,Riverside Homebuilders,125 Pheasant Run Drive,,Rhome,549900,569900,-20000,73,3,https://www.riversidehomebuilders.com/quick-move-in/125-pheasant-run-drive
+2026-12-31 12:30,Riverside Homebuilders,137 Pheasant Run Drive,,New Fairview,529900,544900,-15000,20,2,https://www.riversidehomebuilders.com/quick-move-in/137-pheasant-run-drive/
+2026-12-31 12:30,Meritage Homes,10508 Dillon Street,,Fort Worth,346608,373108,-26500,41,2,https://www.meritagehomes.com/state/tx/dallasft-worth/10508-dillon-street
 2026-12-31 09:37,Trophy Signature Homes,709 Knox River Drive,Eastridge,McKinney,279990,294490,-14500,73,3,https://trophysignaturehomes.com/homes/dallas-ft-worth/mckinney/eastridge/709-knox-river-drive
 2026-12-31 09:37,Trophy Signature Homes,905 Summer Sun Lane,Windmore,Princeton,409990,424990,-15000,62,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/princeton/windmore/905-summer-sun-lane
 2026-12-31 09:37,D.R. Horton,328 Trail Court,The Canyons,Fort Worth,249990,266990,-17000,73,2,https://www.drhorton.com/texas/fort-worth/keene/the-canyons/qmis/328-trail-court
@@ -1466,7 +1476,6 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-19 12:02,Bloomfield Homes,4317 Red Yucca Lane,Silo Mills Classic 50,Joshua,344990,358990,-14000,31,2,https://www.bloomfieldhomes.com/new-homes/tx/joshua/silo-mills-classic-50/dogwood/4317-red-yucca-lane/
 2026-11-19 12:02,Bloomfield Homes,3112 Quail Meadow Drive,Ridge Ranch,Mesquite,499990,499990,0,31,0,https://www.bloomfieldhomes.com/new-homes/tx/mesquite/ridge-ranch/magnolia/3112-quail-meadow-drive/
 2026-11-19 12:02,Bloomfield Homes,1229 Summer Grove Drive,Villages of Walnut Grove,Midlothian,529000,539000,-10000,31,1,https://www.bloomfieldhomes.com/new-homes/tx/midlothian/villages-of-walnut-grove/daffodil/1229-summer-grove-drive/
-2026-11-19 12:02,Bloomfield Homes,14457 Mietner Street,Creekview Meadows,Pilot Point,509000,514000,-5000,31,1,https://www.bloomfieldhomes.com/new-homes/tx/pilot-point/creekview-meadows/rose-ii/14457-mietner-street/
 2026-11-19 12:02,Bloomfield Homes,1252 Amberwood Lane,The Oaks,Red Oak,448000,455000,-7000,31,1,https://www.bloomfieldhomes.com/new-homes/tx/red-oak/the-oaks/jasmine/1252-amberwood-lane/
 2026-11-19 12:02,Meritage Homes,1200 Morrell Drive,,McKinney,412116,417116,-5000,31,1,https://www.meritagehomes.com/state/tx/dallasft-worth/1200-morrell-drive
 2026-11-19 12:02,Meritage Homes,2222 Currents Road,,Princeton,349987,353987,-4000,31,1,https://www.meritagehomes.com/state/tx/dallasft-worth/2222-currents-road
