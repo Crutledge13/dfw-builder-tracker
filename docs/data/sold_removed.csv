@@ -1,4 +1,11 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2027-01-01 12:33,D.R. Horton,1707 Sabina Dr,Morning Ridge,Princeton,431490,431490,0,74,0,https://www.drhorton.com/texas/dallas/princeton/morning-ridge/qmis/1707-sabina-dr
+2027-01-01 12:33,D.R. Horton,1801 Patricia Dr,Morning Ridge,Princeton,417490,417490,0,74,0,https://www.drhorton.com/texas/dallas/princeton/morning-ridge/qmis/1801-patricia-dr
+2027-01-01 12:33,D.R. Horton,3324 Pier View Street,Lakeview Pointe,Grand Prairie,436840,444340,-7500,74,1,https://www.drhorton.com/texas/fort-worth/grand-prairie/lakeview-pointe/qmis/3324-pier-view-street
+2027-01-01 12:33,D.R. Horton,15917 Stableford Road,Trails of Elizabeth Creek,Fort Worth,349990,374990,-25000,74,2,https://www.drhorton.com/texas/fort-worth/fort-worth/trails-of-elizabeth-creek/qmis/15917-stableford-road
+2027-01-01 12:33,Coventry Homes,9009 Saratoga Street,Saratoga Fields 40,Aubrey,299990,299990,0,17,0,https://www.coventryhomes.com/new-homes/tx/aubrey/saratoga-fields-40/daisy/9009-saratoga-street/
+2027-01-01 12:33,Bloomfield Homes,3401 Olden Drive,Lewis Ranch,Wylie,545000,579000,-34000,74,4,https://www.bloomfieldhomes.com/new-homes/tx/wylie/lewis-ranch/violet-iv/3401-olden-drive/
+2027-01-01 12:33,Meritage Homes,4012 Benbrook Drive,,Farmersville,395597,420597,-25000,74,3,https://www.meritagehomes.com/state/tx/dallasft-worth/4012-benbrook-drive
 2027-01-01 10:27,Trophy Signature Homes,705 Pescado Way,Terra Vella,Fort Worth,329990,336990,-7000,63,2,https://trophysignaturehomes.com/homes/dallas-ft-worth/dallas-ft-worth/terra-vella/705-pescado-way
 2027-01-01 10:27,D.R. Horton,2000 Dogwood Dr,Cottonwood,Rowlett,334490,334490,0,74,0,https://www.drhorton.com/texas/dallas/dorchester/cottonwood/qmis/2000-dogwood-dr
 2027-01-01 10:27,D.R. Horton,2005 Shumard Dr,Cottonwood,Rowlett,310990,310990,0,74,0,https://www.drhorton.com/texas/dallas/dorchester/cottonwood/qmis/2005-shumard-dr
