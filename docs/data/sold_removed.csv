@@ -1,4 +1,8 @@
 at,builder,address,community,city,last_price,first_price,total_change,days_listed,cuts,url
+2027-01-02 05:11,D.R. Horton,336 Wayland Street,The Canyons,Fort Worth,294990,294990,0,66,0,https://www.drhorton.com/texas/fort-worth/keene/the-canyons/qmis/336-wayland-street
+2027-01-02 05:11,Meritage Homes,2829 Nicole Drive,,Denton,456947,456947,0,27,0,https://www.meritagehomes.com/state/tx/dallasft-worth/2829-nicole-drive
+2027-01-02 05:11,David Weekley Homes,1106 Sunrise Vista,The Terraces Classics,Rockwall,729990,740148,-10158,73,2,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/rockwall/the-terraces-classics/19770034
+2027-01-02 05:11,David Weekley Homes,1505 Cedarberry Drive,The Ridge at Northlake,Northlake,733436,733436,0,46,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/northlake/the-ridge-at-northlake/19620075
 2027-01-01 21:10,Trophy Signature Homes,728 Pescado Way,Terra Vella,Fort Worth,314990,321990,-7000,64,1,https://trophysignaturehomes.com/homes/dallas-ft-worth/dallas-ft-worth/terra-vella/728-pescado-way
 2027-01-01 21:10,KB Home,116 Hudson Ln.,The Preserve Estates,Justin,387308,399825,-12517,75,2,
 2027-01-01 18:13,Trophy Signature Homes,1108 Bermuda Drive,Cedar,Lavon,249990,259990,-10000,28,2,https://trophysignaturehomes.com/new-homes/tx/lavon/nicholson-ranch-40/cedar/1108-bermuda-drive
@@ -1389,6 +1393,7 @@ at,builder,address,community,city,last_price,first_price,total_change,days_liste
 2026-11-23 23:59,D.R. Horton,125 Lantern Road,Trailstone,Caddo Mills,339590,339590,0,36,0,https://www.drhorton.com/texas/dallas/caddo-mills/trailstone/qmis/125-lantern-road
 2026-11-23 23:59,D.R. Horton,1413 Arthur Blvd,Royal Court,Frisco,693990,693990,0,36,0,https://www.drhorton.com/texas/dallas/frisco/royal-court/qmis/1413-arthur-blvd-model
 2026-11-23 23:59,D.R. Horton,3095 Misty Morning Lane,Maplewood Meadows,Rowlett,256990,247500,9490,27,0,https://www.drhorton.com/texas/dallas/talty/maplewood-meadows/qmis/3095-misty-morning-lane
+2026-11-23 23:59,D.R. Horton,336 Wayland Street,The Canyons,Fort Worth,294990,294990,0,27,0,https://www.drhorton.com/texas/fort-worth/keene/the-canyons/qmis/336-wayland-street
 2026-11-23 23:59,David Weekley Homes,5624 Legacy Park,Whyburn 100,Flower Mound,1468761,1468761,0,7,0,https://www.davidweekleyhomes.com/homes-ready-soon/tx/dallas-ft-worth/flower-mound/whyburn-100/19740016
 2026-11-23 22:59,HistoryMaker Homes,613 Wicklow Court,Hillside Village,Celina,388900,389990,-1090,36,1,https://www.historymaker.com/new-homes/dallas-fort-worth/celina/hillside-village/613-wicklow-court
 2026-11-23 22:59,D.R. Horton,4931 Simmental Drive,Eden Ranch,Arlington,479990,487990,-8000,36,1,https://www.drhorton.com/texas/fort-worth/arlington/eden-ranch/qmis/4931-simmental-drive
